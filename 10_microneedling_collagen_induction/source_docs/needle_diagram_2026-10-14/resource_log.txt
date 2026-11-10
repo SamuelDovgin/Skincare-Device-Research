@@ -1,0 +1,68 @@
+NEEDLE SIZE, DEPTH AND DENSITY DIAGRAM — 2026-10-14 America/Chicago
+User request: visually inspect Tria fractional diagram and create microneedling counterpart for needle size/depth/density.
+Used in: document17 and needle_density_diagram.html, linked across12/13/14/16 and topic/root navigation.
+Implementation: newpuremodeldrawings buildoncoverage-model.js; no changetofullmodel equations. Shaft/channelrelationship andanatomy/actualdepthareexplicitassumptions. No safe/optimaldensity asserted.
+
+[ND01] Local Tria fractional-laser simulator
+URL: http://127.0.0.1:8773/03_fractional_laser_resurfacing/beam_coverage_simulator.html
+Accessed: 2026-10-14 America/Chicago
+Class: local archive/interface / primary human observation / illustrative model as stated
+Used in: doc17; diagram and source/methods block
+Supports / finding: Local authored UI; visually inspected TriaL3pairedskin/map views. Layoutonly; no laserwidth,energy,heatdepthorcourse-equivalence data imported.
+Limits: No clinical calibration, exactneedle-gauge measurement, histology reconstruction or laser-needling injuryequivalence.
+Local preservation: 03_fractional_laser_resurfacing/beam_coverage_simulator.html; sha256 22fe4fa67a3e06df989dd8a5ad2c10a3718f64efe6a74cea31e844e7e346ab08
+Status/recheck: Source-access limitation retained; clinical/device inputs require independent documentation or measurement.
+
+[ND02] Existing microneedling geometric model
+URL: index.html#doc12
+Accessed: 2026-10-14 America/Chicago
+Class: local archive/interface / primary human observation / illustrative model as stated
+Used in: doc17; diagram and source/methods block
+Supports / finding: Existing fixedpassdensity andrandomsite/depth model reused. Density3375/cm²default arithmetic, not measuredM8Srate.
+Limits: No clinical calibration, exactneedle-gauge measurement, histology reconstruction or laser-needling injuryequivalence.
+Local preservation: 10_microneedling_collagen_induction/coverage-model.js; sha256 66cfa34ea35a169df788e312e7402032497417afde59b69b6ae8d74cb0967538
+Status/recheck: Source-access limitation retained; clinical/device inputs require independent documentation or measurement.
+
+[ND03] Sasaki human histology/TEWL study
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7671250/
+Accessed: 2026-10-14 America/Chicago
+Class: local archive/interface / primary human observation / illustrative model as stated
+Used in: doc17; diagram and source/methods block
+Supports / finding: Primary human source previously preserved unchanged. Livewebbrowsercheck screen thispass. Smallhistologysamplemotivatesuncertainty; notshaft/channelratio orM8Scalibration.
+Limits: No clinical calibration, exactneedle-gauge measurement, histology reconstruction or laser-needling injuryequivalence.
+Local preservation: 10_microneedling_collagen_induction/source_docs/clinician_2026-10-14/PMC7671250.xml; sha256 07e4f26bc740060b189032ef34ced7cb4fa87ee4698c25744a53042554e29378
+Status/recheck: Source-access limitation retained; clinical/device inputs require independent documentation or measurement.
+
+[ND04] Setterfield supplied-book arithmetic crosswalk
+URL: index.html#doc13
+Accessed: 2026-10-14 America/Chicago
+Class: local archive/interface / primary human observation / illustrative model as stated
+Used in: doc17; diagram and source/methods block
+Supports / finding: Previously analyzed user-supplied book; linear-arrayattemptdensity arithmetic only. No newclinicalprotocol fromdiagram.
+Limits: No clinical calibration, exactneedle-gauge measurement, histology reconstruction or laser-needling injuryequivalence.
+Local preservation: 10_microneedling_collagen_induction/13_setterfield_book_analysis_and_protocol_crosswalk.md; sha256 6acca58ac635bb88d69a4457d9340e0a4c954d279bf3684b1e051ef11be7c096
+Status/recheck: Source-access limitation retained; clinical/device inputs require independent documentation or measurement.
+
+[ND05] Sasaki depth histology PMID27530764
+URL: https://pubmed.ncbi.nlm.nih.gov/27530764/
+Accessed: 2026-10-14 America/Chicago
+Class: local archive/interface / primary human observation / illustrative model as stated
+Used in: doc17; diagram and source/methods block
+Supports / finding: LivePubMed toolreturnedminimalpage thispass. Existingdoc12abstractanalysis retained asbackground; no newnumericparameter imported.
+Limits: No clinical calibration, exactneedle-gauge measurement, histology reconstruction or laser-needling injuryequivalence.
+Local preservation: URL-only — live content unavailable; existing archive analysis reused where indicated.
+Status/recheck: Source-access limitation retained; clinical/device inputs require independent documentation or measurement.
+
+[ND06] Needle diameter/channel diagram geometry
+URL: needle_density_diagram.html
+Accessed: 2026-10-14 America/Chicago
+Class: local archive/interface / primary human observation / illustrative model as stated
+Used in: doc17; diagram and source/methods block
+Supports / finding: Newillustrativegeometry:shaft250µm,channelratio40%,100µmchannel;2mmmap0.04cm²;2×0.1mmstrip0.002cm²;12kdotcap,180²raster,8mvisitbudget;constantwidth/randomsites/periodicedges; nooutcomeorcelllossmodel.
+Limits: No clinical calibration, exactneedle-gauge measurement, histology reconstruction or laser-needling injuryequivalence.
+Local preservation: 10_microneedling_collagen_induction/needle-diagram-model.js; sha256 7c488033d1388c3a9357cb120bf71e934fe80279632e43e1fbb4484e6987d510
+Status/recheck: Source-access limitation retained; clinical/device inputs require independent documentation or measurement.
+
+Reference screenshot: tria-diagram-reference.png; SHA256 74ba88c4a5d9c1f053778b046382f205cbff65dad216de2b805cb11626f6f7d8. CapturedfromservedlocalarchiveviaChrome; primaryUIlayoutreference,notasourcemodelmeasurement.
+
+Verification: 519 new geometry/drawing checks plus2435existinggeometry checks passed. Desktop/mobile andserved/offline diagramandmethods runs passed; exportedJSON download, limits/errors/recovery andbodyoverflow checked. Report: ../../data/needle_diagram_qa_2026-10-14.json. Whole-siteauditretains9knownunrelatedbaselineerrors.

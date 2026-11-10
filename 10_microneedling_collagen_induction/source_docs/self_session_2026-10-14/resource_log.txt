@@ -1,0 +1,322 @@
+SELF-SESSION RESEARCH AND OFFER REGISTER — 2026-10-14
+User profile: MD self-treatment; M8S then generalization; flat PIH, no indented scars, approximately three sunspots. Phototype/medications/irritation response unknown.
+Decision: topical/photoprotection foundation, optional mechanical texture adjunct. 4–6weeks is conservative planning, not optimal M8S PIH evidence. No purchases or vendor contact.
+Prior reused source detail: ../clinician_2026-10-14/resource_log.txt; ../setterfield_2026-10-14/resource_log.txt; ../research_resource_log_2026-10-14.txt.
+Failed/unused access checks: guessed Target A80139693 not used; AAD /public/diseases/a-z/acne-dark-spots-treatment inaccessible, replaced with P12; Acesouthern LMX4 direct403; CNA Medical category offered30g$58.80 but no adopted exactproduct listing; EU sleeves alternative not established as selectedUS source. PDI manufacturer Amazon store503.
+
+[P01] SkinPen Precision US IFU 2021
+URL: ../skinpen-precision-us-ifu-2021.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: local archive
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Historical professional setup, horizontal/vertical pattern and monthly acne-scar study; not an M8S PIH optimum.
+Local preservation: ../skinpen-precision-us-ifu-2021.pdf (sha256 3c14e8fdd6f9b1dc5447733b50dff160416cb100eac259451d3c5d178426d6c3, 2276241 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P02] Setterfield third medical edition
+URL: ../setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: user-supplied expert textbook
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Technique, delayed erythema and interval reasoning; qualified expert proposals, not device calibration.
+Local preservation: ../setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf (sha256 2a448148fefc1f97cdefcaba95938a529be600eced4124054f3ae4edeff83ae6, 23574540 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P04] M8S reseller-hosted manual
+URL: https://drpen.net/cdn/shop/files/M8S_manual.pdf?v=6543814949741044850
+Accessed: 2026-10-14 America/Chicago
+Class: seller-hosted manual
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 12 pages. Setup, six gears without Hz map; chart forehead .25–.5 mm, cheek/chin .5–1.0 mm. Provenance/revision unresolved. Alcohol soak is not sterilization and ordinary trash is not clinical sharps disposal.
+Local preservation: m8s-reseller-hosted-manual.pdf (sha256 98c23b73ce8a0334304e118f369cfc5f21cc2138cbd80247e8434192ada55dfb, 6385899 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P05] CDC Chemical Disinfectants
+URL: https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html
+Accessed: 2026-10-14 America/Chicago
+Class: primary public-health guidance
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Alcohol is not sporicidal or a chemical sterilant. Does not name a validated M8S reprocessing method.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P06] PDI Sani-Cloth AF3
+URL: https://pdihc.com/products/environment-of-care/sani-cloth-af3-germicidal-disposable-wipe/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Hard nonporous surfaces; 3-minute labeled contact. Exact M8S compatibility not established; direct capture 403.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P07] L.M.X.4 US label
+URL: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f0e7c92f-8b0b-4045-b659-af9f6e81260f
+Accessed: 2026-10-14 America/Chicago
+Class: primary drug label
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 4% lidocaine; revised December 2025. OTC minor-cut/burn pain/itch indication, not procedural approval. Avoid near eyes/large raw areas; no whole-face dose inferred.
+Local preservation: lmx4_label.pdf (sha256 0c34de7b447cd84bf1362bf5b95dd5540531d702ecf61aa1a17010754a1e4437, 286984 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P08] FDA topical analgesic warning 2024
+URL: https://www.fda.gov/news-events/press-announcements/fda-warns-consumers-avoid-certain-topical-pain-relief-products-due-potential-dangerous-health
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Absorption risk with inappropriate products, area, duration and disrupted skin. Not a universal prescription concentration cap.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P09] SkinPen Elite patient label 2024
+URL: ../skinpen-elite-us-patient-label-2024.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: local primary-label archive
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: System-specific recovery/activity/UV instructions; not automatically an M8S label.
+Local preservation: ../skinpen-elite-us-patient-label-2024.pdf (sha256 ce093d24fce6da8fb0205d90cfccc976942c2917a7d071eff2799fedf0e256f4, 181331 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P10a] DMC SupraGel specification
+URL: https://www.dmcmedical.net/supragel-2/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Sterile wound hydrogel with CMC, propylene glycol, complex carbohydrates and water. No M8S compatibility established.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P10b] Zemits SupraGel offer
+URL: https://zemits.us/products/supragel
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Public product JSON $9.99 available. Product volume, exact DMC identity and M8S compatibility not verified.
+Local preservation: supragel_offers.json (sha256 3c85868ebbc31ec243b0c24b6211e2bf91cca8e8ad4059693ce326593ca11686, 3349 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P12] AAD How to fade dark spots in darker skin tones
+URL: https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots?pp=1
+Accessed: 2026-10-14 America/Chicago
+Class: professional society guidance
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Cause control, gentle care and iron-oxide tinted SPF30+ photoprotection; context is darker skin tones. User phototype unknown. No M8S protocol.
+Local preservation: aad-pih.html (sha256 a474ca831aa02f7a5542df08f1303c09323fd983854741e679535cfd0e07f517, 154850 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P13] Dr Pen Official M8S offer
+URL: https://drpenofficial.com/products/dr-pen-m8s-microneedling-pen
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Public product data $169 available. Included-tip descriptions conflict; seller authorization unconfirmed.
+Local preservation: m8s_offers.json (sha256 7854e61af0a7ea827308b5982c7f8909c0a38c671ac0d206d7e3a82317b2066c, 14587 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P14] Dr Pen Direct M8S offer
+URL: https://www.drpendirect.com/products/dr-pen-ultima-m8s-microneedling-pen
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Public product data $89.50 all plug variants available; indexed sold-out wording conflict. Checkout and authorization unresolved.
+Local preservation: m8s_direct_offers.json (sha256 87c46eda63af5cb485d6c99c236e5174e0c45a683011f946baa9e5bf567aa47f, 9360 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P15] M8S/A11/A8S/A9 cartridge offer
+URL: https://drpenofficial.com/products/dr-pen-m8s-a11-a8s-a9-replacement-cartridges
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 18-pin/10pcs $49.90; 20 $89.90; 30 $124.90; 50 $189.90. Shared-family claim conflicts with M8S-only manual wording; confirm revision/sterile lot.
+Local preservation: m8s_tip_offers.json (sha256 8ab6e0c74e91efd7834a65a04aef3485b59ece1ddd4b08942326456ae17684ab, 19179 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P16] Medline nitrile exam gloves medium 100
+URL: https://ab1supply.com/products/medline-nitrile-exam-gloves-powder-free-medium-100-bx-miimg6112
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Live data $16.25 available versus indexed $16.75. Nonsterile exam gloves, not sterile gloves.
+Local preservation: gloves_medline_offers.json (sha256 167502ffa6744e817b8e59ee5f30767bad038615a401658e0b64663bb1d8af2f, 2427 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P17] McKesson 16-42442 sterile gauze
+URL: https://medexsupply.com/gauze-sponge-mckesson-4-x-4-inch-12-ply-sterile-16-42442-2-per-pack/
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 4x4 inch,12-ply,2/pack; box/case range $13.95–198.95. Quantity ambiguity prevents uniform per-piece pricing.
+Local preservation: gauze_medex.html (sha256 ffc39457b94ab3f8aae4ad5ee930bc794ced017f617a5bfc77b5a05646888f2a, 434206 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P18] Dynarex sterile alcohol prep pads
+URL: https://www.binsons.com/product/alcohol-prep-pad
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 70% isopropyl, $6.64 listed box; confirm box count. Conditional skin-prep lead, not a full-face protocol.
+Local preservation: alcohol_binsons.html (sha256 5dedf79eeba673f5fd339bdd6be68ffca3df589adb26b8cfc838596aa2a79b05, 89600 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P19] PDI alcohol prep pads
+URL: https://pdihc.com/products/interventional-care/pdi-alcohol-prep-pads/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Sterile 70%v/v isopropyl skin-prep specification; not aftercare or needle sterilization.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P20] PDI AF3 160 wipes Medex
+URL: https://medexsupply.com/pdi-sani-cloth-af3-alcohol-free-6-x-6-75-wipes-160-wipes-can/
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Buying lead for work surfaces; no confirmed price or pen compatibility.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P21] Sterile 15x26 utility drape
+URL: https://medexsupply.com/15x26-sterile-utility-drape/
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Henry Schein5701684,50/case $96.95 snapshot; optional if clinical protocol requires.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P22] Post Medical 1qt sharps container
+URL: https://postmedical.com/product/1-qt-sharps-container/
+Accessed: 2026-10-14 America/Chicago
+Class: official supplier offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Price range $9–126.60 across lids/quantities; select option, opening and clinical waste pathway.
+Local preservation: sharps_post.html (sha256 8ebb797d605df041523701a53328c4f7e7df2400ab206692c63c6ee809f7b2b4, 703191 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P23] M8S illustrated pen protective sleeve
+URL: https://drpen.com.au/collections/accessories/products/microneedling-pen-protective-sleeve
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 200-piece AU listing, no verified USD price. Exact fit, contamination-control role and US shipping unresolved.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P24] A20-only sleeve
+URL: https://drpenstore.com/products/dr-pen-a20-microneedling-pen-protective-sleeve-10pcs
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 10pcs $14.95; explicitly A20, not assumed M8S-compatible.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P25] LMX4 Pearson Dental listing
+URL: https://www.pearsondental.com/catalog/product.asp?catid=16268&majcatid=4995&pid=42306&subcatid=64302
+Accessed: 2026-10-14 America/Chicago
+Class: seller lead
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Search-indexed 30g listing; live web access failed. No stock/price verification or procedural dose.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P26] Vanicream cleanser Target
+URL: https://www.target.com/p/-/A-17425434
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 8fl oz $9.99 snapshot; intact-skin cleansing, not sterile procedural glide.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P27] Vanicream cleanser brand
+URL: https://www.vanicream.com/product/vanicream-facial-cleanser
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Gentle cleanser formulation/directions; no immediate channel-use role.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P28] Vanicream daily moisturizer Target
+URL: https://www.target.com/p/-/A-80038093
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 3fl oz $13.99 snapshot. Nonsterile ordinary cosmetic, later use when permitted.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P29] Vanicream daily moisturizer brand
+URL: https://www.vanicream.com/product/vanicream-daily-facial-moisturizer
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Intact-skin moisturizer context; not sterile early wound product.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P30] Anthelios mineral tinted sunscreen official shop
+URL: https://www.laroche-posay.us/our-products/sunscreen/tinted-sunscreen/anthelios-mineral-tinted-sunscreen-for-face-with-spf-antheliosmineraltintedsunscreen.html
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Current title SPF40–50; shade-specific labeling, price at checkout. No quantitative visible-light performance equivalence to a trial inferred.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P31] McKesson 37-6240 saline irrigation
+URL: https://medexsupply.com/irrigation-solution-sodium-chloride-0-9-solution-bottle/
+Accessed: 2026-10-14 America/Chicago
+Class: seller offer reused from clinician pass
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 100mL sterile0.9% irrigation $1.95 snapshot; verify lot/expiry and historical recall in doc11. Not optimal glide established.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P32] The Ordinary azelaic10%
+URL: https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html
+Accessed: 2026-10-14 America/Chicago
+Class: official product reused
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Cosmetic intact-skin option; not equivalent to20% clinical-study formulation or a channel-use product.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P33] FDA DP4 K221070
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221070.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory consulted
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: 3sessions4weeks apart; DP4 gear4=120Hz only. Not used to map M8S gears; direct download404, no local copy.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P34] Candela Exceed guidance
+URL: https://candelamedical.com/resources/aesthetic-blogs/how-to-perform-an-exceed-medical-microneedling-treatment/
+Accessed: 2026-10-14 America/Chicago
+Class: official device guidance reused
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Exact-system treatment protocol, not M8S transferable settings.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P35] FDA A20 K230420
+URL: ../fda-k230420-dr-pen-microneedling-system.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: local primary regulatory archive
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Cleared14-pin single-speed configuration; retail6-speed discrepancy remains.
+Local preservation: ../fda-k230420-dr-pen-microneedling-system.pdf (sha256 4e44cff5045d718157d8722041eb1cc18f2554f55b0a95a3210aed6496db89d8, 3267854 bytes)
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+[P36] Dr Pen M8/A6S cartridge update
+URL: https://drpen.com/dr-pen-m8-a6s-cartridge-update-important-product-notice
+Accessed: 2026-10-14 America/Chicago
+Class: manufacturer notice reused
+Used in: doc14 / doc15; device, actives and glide cross-links
+Supports / key record / limits: Revision/packaging notice, not independent performance validation.
+Local preservation: URL-only — no lawful durable local copy preserved; reused-source logs hold earlier captures where noted.
+Status/recheck: Merchant prices/availability unstable; exact selected pack and checkout must be verified. Primary labels/manuals require current exact-system revision.
+
+Change note: M8S reseller manual now located; no longer described as entirely unavailable. Sterility/disposal conflict and missing validated cleaning/glide specification remain. Chapter14 tailored to supplied PIH profile; chapter15 separates transferable workflow from model-specific substitutions.

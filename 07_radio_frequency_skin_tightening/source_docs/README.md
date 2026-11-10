@@ -41,3 +41,9 @@ The2026Wang/YOUMAGICPDF is CC BY-NC-ND4.0, preserved unchanged with attribution 
 ## October 9 power and OEM audit
 
 [Rendered new source register](../index.html#doc21) · [Verbose research log](research_resource_log_2026-10-09.txt) · [Capture-folder guide](power_audit_2026-10-09/README.md). 78 dated sources, 74 captures, and all four supplied text files. The two patent/FDA reports are exact duplicates, retained without double counting. Blocked or unavailable captures remain explicitly labeled.
+
+## October 11 conversation integration
+
+[Rendered intake and complete conversations](../index.html#doc27) · [verbose source log](research_resource_log_2026-10-11.txt) · [intake manifest](../data/rf_conversation_intake_2026-10-11.json) · [paragraph recovery index](../data/rf_conversation_paragraphs_2026-10-11.json).
+
+Five supplied text exports are preserved byte for byte in the dated conversation-intake folder. Two are exact duplicates; all originals remain, and the four unique complete exports are readable in the rendered intake page. The original listing photos, PDF/DOCX guide, diagrams and most stripped citation URLs were not included. They remain explicit gaps. Existing FDA/IFU/abstract captures are reused with original dates and source IDs. [US8206381B2 phase-control patent](conversation_intake_2026-10-11/US8206381B2_phase_control.pdf) is preserved as an unchanged issued-patent PDF; it does not establish consumer-device clinical superiority.

@@ -1,0 +1,860 @@
+{
+  "source_id": "B01",
+  "title": "The Concise Guide to Dermal Needling, Third Medical Edition — Revised and Expanded",
+  "author": "Lance Setterfield, MD",
+  "isbn": "9780992060411",
+  "publication_date": "2017-12",
+  "listed_printings": [
+    "2019-05",
+    "2020-09"
+  ],
+  "pdf_pages": 300,
+  "printed_to_pdf_offset": 16,
+  "sha256": "2a448148fefc1f97cdefcaba95938a529be600eced4124054f3ae4edeff83ae6",
+  "review_method": {
+    "full_file_text_indexed": true,
+    "focused_page_review": true,
+    "all_references_independently_verified": false,
+    "visually_checked_printed_pages": [
+      58,
+      152,
+      176
+    ],
+    "ocr_warning": "Word splits/exponents can be wrong; no new molecular-weight cutoff extracted into model."
+  },
+  "claims": [
+    {
+      "id": "BK01",
+      "topic": "Device purchasing priorities",
+      "printed_pages": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "pdf_pages": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "classification": "expert engineering discussion",
+      "disposition": "Retain questions about fluid ingress, loaded performance, material/needle quality and traceability; historical preferences are not current model validation.",
+      "integrated_docs": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "BK02",
+      "topic": "Dyed-fluid cartridge demonstration",
+      "printed_pages": [
+        55
+      ],
+      "pdf_pages": [
+        71
+      ],
+      "classification": "author bench suggestion",
+      "disposition": "Sacrificial bench demonstration only, not certification or a test performed on a clinical cartridge.",
+      "integrated_docs": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "BK03",
+      "topic": "Motor rate and wattage",
+      "printed_pages": [
+        56
+      ],
+      "pdf_pages": [
+        72
+      ],
+      "classification": "historical recommendation",
+      "disposition": "100–150Hz and4–5W are author preferences; no M8S gear or force calibration.",
+      "integrated_docs": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "BK04",
+      "topic": "Force-sharing and needle count",
+      "printed_pages": [
+        56,
+        57,
+        59
+      ],
+      "pdf_pages": [
+        72,
+        73,
+        75
+      ],
+      "classification": "mechanical hypothesis",
+      "disposition": "Qualitative question; no deterministic pin-count penetration correction.",
+      "integrated_docs": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "BK05",
+      "topic": "Linear-array density arithmetic",
+      "printed_pages": [
+        58
+      ],
+      "pdf_pages": [
+        74
+      ],
+      "classification": "source-derived arithmetic",
+      "disposition": "10 needles,1cm width,120Hz,5cm/s gives240 attempts/cm²;1cm/s gives1200. Unit benchmark only.",
+      "integrated_docs": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "BK06",
+      "topic": "Regional depth variability",
+      "printed_pages": [
+        58,
+        59,
+        130,
+        131,
+        132
+      ],
+      "pdf_pages": [
+        74,
+        75,
+        146,
+        147,
+        148
+      ],
+      "classification": "expert anatomical observations",
+      "disposition": "Retain site/device variability; no universal facial depth map.",
+      "integrated_docs": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "BK07",
+      "topic": "Roller versus pen evidence",
+      "printed_pages": [
+        61,
+        62,
+        63
+      ],
+      "pdf_pages": [
+        77,
+        78,
+        79
+      ],
+      "classification": "expert comparison",
+      "disposition": "Do not transfer outcomes or rate claims automatically between systems; proportional inflammation assertions not calibrated.",
+      "integrated_docs": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "id": "BK08",
+      "topic": "Historical US regulation",
+      "printed_pages": [
+        64,
+        65,
+        66
+      ],
+      "pdf_pages": [
+        80,
+        81,
+        82
+      ],
+      "classification": "historical regulatory discussion",
+      "disposition": "Use current regulatory sources and exact-device records; no numeric cosmetic-safe depth shortcut.",
+      "integrated_docs": [
+        13
+      ]
+    },
+    {
+      "id": "BK09",
+      "topic": "Pigment pathophysiology",
+      "printed_pages": [
+        82,
+        83
+      ],
+      "pdf_pages": [
+        98,
+        99
+      ],
+      "classification": "mechanistic hypotheses",
+      "disposition": "Useful diagnostic questions; pigment-normalization mechanisms not proof of clinical clearance.",
+      "integrated_docs": [
+        2,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "BK10",
+      "topic": "Clinical intake and contraindications",
+      "printed_pages": [
+        91,
+        92,
+        93,
+        94,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "pdf_pages": [
+        107,
+        108,
+        109,
+        110,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "classification": "expert clinical assessment",
+      "disposition": "Retain careful diagnosis and history; verify medications individually; internal rosacea/active-disease advice differs.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK11",
+      "topic": "Ingredient avoidance lists",
+      "printed_pages": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        102,
+        103,
+        104,
+        105,
+        150
+      ],
+      "pdf_pages": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        118,
+        119,
+        120,
+        121,
+        166
+      ],
+      "classification": "expert ingredient interpretation",
+      "disposition": "Route/formulation-specific assessment; do not replace intact-skin evidence with broad blacklist or hazard score.",
+      "integrated_docs": [
+        9,
+        11,
+        13
+      ]
+    },
+    {
+      "id": "BK12",
+      "topic": "Anesthetic pre-rolling",
+      "printed_pages": [
+        126,
+        128,
+        129
+      ],
+      "pdf_pages": [
+        142,
+        144,
+        145
+      ],
+      "classification": "author procedure",
+      "disposition": "Not a default step; medication label and exposure modifiers control clinician-selected anesthesia.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK13",
+      "topic": "Shallow-needle preference",
+      "printed_pages": [
+        127,
+        128,
+        151
+      ],
+      "pdf_pages": [
+        143,
+        144,
+        167
+      ],
+      "classification": "expert synthesis",
+      "disposition": "Author recommendation, not universal optimum.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK14",
+      "topic": "44-patient comparison",
+      "printed_pages": [
+        127
+      ],
+      "pdf_pages": [
+        143
+      ],
+      "classification": "author-reported uncontrolled series",
+      "disposition": "Author-reported retrospective data; conference/educational source, ref270; not verified optimal depth.",
+      "integrated_docs": [
+        2,
+        13
+      ]
+    },
+    {
+      "id": "BK15",
+      "topic": "Schwarz/Laaff collagen data",
+      "printed_pages": [
+        127,
+        270
+      ],
+      "pdf_pages": [
+        143,
+        286
+      ],
+      "classification": "secondary report of primary study",
+      "disposition": "Paper identity verified, no PubMed abstract or full results retrieved. Book-reported20subjects/206% not independently verified here.",
+      "integrated_docs": [
+        2,
+        13
+      ]
+    },
+    {
+      "id": "BK16",
+      "topic": "Motion and delayed erythema",
+      "printed_pages": [
+        130,
+        133,
+        134,
+        207,
+        208
+      ],
+      "pdf_pages": [
+        146,
+        149,
+        150,
+        223,
+        224
+      ],
+      "classification": "operator advice",
+      "disposition": "Retain evenness and reassessment; no universal ten-pass or circular-motion superiority.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK17",
+      "topic": "Saline passage",
+      "printed_pages": [
+        130
+      ],
+      "pdf_pages": [
+        146
+      ],
+      "classification": "specific procedural role",
+      "disposition": "Skin wipe and roller rinse, not best pen lubricant evidence.",
+      "integrated_docs": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "BK18",
+      "topic": "Sensitive-site techniques",
+      "printed_pages": [
+        130,
+        131,
+        132
+      ],
+      "pdf_pages": [
+        146,
+        147,
+        148
+      ],
+      "classification": "specialized expert techniques",
+      "disposition": "Do not generalize eyelid/vermilion/oblique scar techniques to M8S; exact current IFU applies.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK19",
+      "topic": "General versus scar endpoints",
+      "printed_pages": [
+        132,
+        133,
+        134
+      ],
+      "pdf_pages": [
+        148,
+        149,
+        150
+      ],
+      "classification": "expert endpoint guidance",
+      "disposition": "Pinkness preference and scar purpura/stamping examples are context-dependent; not one universal endpoint.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK20",
+      "topic": "Postprocedure first-day products",
+      "printed_pages": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "pdf_pages": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "classification": "expert aftercare proposals",
+      "disposition": "Simple procedural products retained; broad phase charts not automatic approval of actives/adjuncts.",
+      "integrated_docs": [
+        9,
+        11,
+        13
+      ]
+    },
+    {
+      "id": "BK21",
+      "topic": "Conduit closure and barrier recovery",
+      "printed_pages": [
+        135,
+        244,
+        270
+      ],
+      "pdf_pages": [
+        151,
+        260,
+        286
+      ],
+      "classification": "secondary interpretation plus primary abstract",
+      "disposition": "Bal study concerns300µm array/six subjects, not universal barrier recovery after deeper powered needling.",
+      "integrated_docs": [
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "BK22",
+      "topic": "Five-part planning framework",
+      "printed_pages": [
+        140,
+        141,
+        150,
+        151,
+        152,
+        153
+      ],
+      "pdf_pages": [
+        156,
+        157,
+        166,
+        167,
+        168,
+        169
+      ],
+      "classification": "expert training framework",
+      "disposition": "Patient,product,pen,penetration,period used as operator review structure.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK23",
+      "topic": "Timing schematic",
+      "printed_pages": [
+        152
+      ],
+      "pdf_pages": [
+        168
+      ],
+      "classification": "mechanistic/expert schedule",
+      "disposition": "28day rejuvenation,14day hypertrophic-scar,2month depressed-scar proposals not interval-comparison results.",
+      "integrated_docs": [
+        7,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "BK24",
+      "topic": "Treatment count",
+      "printed_pages": [
+        153,
+        228
+      ],
+      "pdf_pages": [
+        169,
+        244
+      ],
+      "classification": "expert expectation",
+      "disposition": "No unbounded series recommendation; response and complications require review.",
+      "integrated_docs": [
+        7,
+        13
+      ]
+    },
+    {
+      "id": "BK25",
+      "topic": "Parabens",
+      "printed_pages": [
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "pdf_pages": [
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "classification": "mechanistic extrapolation",
+      "disposition": "Cancer cell and animal findings do not establish human cosmetic cancer risk; FDA usual-use context distinct from channel exposure.",
+      "integrated_docs": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "BK26",
+      "topic": "HA molecular size",
+      "printed_pages": [
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "pdf_pages": [
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "classification": "mechanistic synthesis",
+      "disposition": "Strong universal claims qualified; purified-fragment/endotoxin primary experiment and human exposure gaps retained. Superscript visually checked.",
+      "integrated_docs": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "BK27",
+      "topic": "PRP discussion",
+      "printed_pages": [
+        182,
+        183,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "pdf_pages": [
+        198,
+        199,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214
+      ],
+      "classification": "expert review",
+      "disposition": "Heterogeneity and study quality are relevant; no standardized new PRP protocol adopted.",
+      "integrated_docs": [
+        13
+      ]
+    },
+    {
+      "id": "BK28",
+      "topic": "Outcome case photographs",
+      "printed_pages": [
+        199,
+        200,
+        201,
+        202,
+        203
+      ],
+      "pdf_pages": [
+        215,
+        216,
+        217,
+        218,
+        219
+      ],
+      "classification": "clinical illustrations",
+      "disposition": "Multiple co-treatments/durations; descriptive cases not isolated device efficacy.",
+      "integrated_docs": [
+        2,
+        13
+      ]
+    },
+    {
+      "id": "BK29",
+      "topic": "Adverse-reaction table",
+      "printed_pages": [
+        204
+      ],
+      "pdf_pages": [
+        220
+      ],
+      "classification": "expert qualitative table",
+      "disposition": "Qualitative symbols do not establish event incidence or rates.",
+      "integrated_docs": [
+        2,
+        13
+      ]
+    },
+    {
+      "id": "BK30",
+      "topic": "Complication cases",
+      "printed_pages": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214
+      ],
+      "pdf_pages": [
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "classification": "expert case narratives",
+      "disposition": "Retain documentation/differential questions; no photo-only diagnosis, guaranteed prognosis or legal immunity.",
+      "integrated_docs": [
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "BK31",
+      "topic": "Combination modalities",
+      "printed_pages": [
+        215,
+        216,
+        227
+      ],
+      "pdf_pages": [
+        231,
+        232,
+        243
+      ],
+      "classification": "expert combination guidance",
+      "disposition": "Proposed synergy and fixed timing need separate exact-procedure evidence.",
+      "integrated_docs": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "BK32",
+      "topic": "FAQ conflict and absorption rates",
+      "printed_pages": [
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249
+      ],
+      "pdf_pages": [
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265
+      ],
+      "classification": "expert FAQ/historical correspondence",
+      "disposition": "Do not combine older FAQ rolling/active routines with updated first-day regimen or infer universal absorption percentages.",
+      "integrated_docs": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "BK33",
+      "topic": "Melasma correspondence",
+      "printed_pages": [
+        247,
+        248,
+        249
+      ],
+      "pdf_pages": [
+        263,
+        264,
+        265
+      ],
+      "classification": "case correspondence",
+      "disposition": "Closing patient reply is understanding/hope, not measured treatment outcome; blanket hydroquinone objections not adopted.",
+      "integrated_docs": [
+        2,
+        9,
+        13
+      ]
+    },
+    {
+      "id": "BK34",
+      "topic": "Bibliographic trail",
+      "printed_pages": [
+        256,
+        260,
+        264,
+        265,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281
+      ],
+      "pdf_pages": [
+        272,
+        276,
+        280,
+        281,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297
+      ],
+      "classification": "reference review",
+      "disposition": "Hundreds of heterogeneous references; selected primary records checked, not entire bibliography.",
+      "integrated_docs": [
+        13
+      ]
+    }
+  ]
+}

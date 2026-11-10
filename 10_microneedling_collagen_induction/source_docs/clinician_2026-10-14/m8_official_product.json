@@ -1,0 +1,344 @@
+{
+  "id": 9075819380964,
+  "title": "Dr. Pen M8 Professional Microneedling Pen for Home Use",
+  "handle": "dr-pen-m8-microneedling-pen",
+  "description": "<p>Experience professional-grade skincare at home with the Dr. Pen Ultima M8. Designed for precision and comfort, this wireless microneedling pen features an intuitive LED screen and ultra-fine needle cartridges to safely target fine lines, acne scars, and uneven texture, gently stimulating your skin's natural rejuvenation for a smoother, firmer, and more radiant complexion.</p>",
+  "published_at": "2026-06-08T04:36:38-03:00",
+  "created_at": "2026-06-08T04:36:36-03:00",
+  "vendor": "Drpen_OfficialGlobal",
+  "type": "",
+  "tags": [
+    "M8",
+    "USA stock"
+  ],
+  "price": 10990,
+  "price_min": 10990,
+  "price_max": 10990,
+  "available": true,
+  "price_varies": false,
+  "compare_at_price": 13900,
+  "compare_at_price_min": 13900,
+  "compare_at_price_max": 13900,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 49102146535652,
+      "title": "Default Title",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "sku": "260600M8",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8 Professional Microneedling Pen for Home Use",
+      "public_title": null,
+      "options": [
+        "Default Title"
+      ],
+      "price": 10990,
+      "weight": 0,
+      "compare_at_price": 13900,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-7.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/6_752dc09e-3c48-4502-b8dd-7f2d1ae44613.jpg?v=1784354186",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-3.jpg?v=1782975273",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-4_1dc03522-e483-4279-9472-702e03d9f1d5.jpg?v=1785468033",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/3_429e4ccd-a98f-493a-ad91-1eecc165265e.jpg?v=1784354186",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-3_2.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/4_a407c5b7-a735-4283-bce7-0c9b7758e1f0.jpg?v=1784354186",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-4.jpg?v=1782975272",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-2.jpg?v=1782975361",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-2_2a33af83-e7d9-4d41-9672-0360d1ff6ccd.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-2_2.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-3_6e4ea610-8f01-4e8e-bf05-0a9940861ac5.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_6f843524-bdb3-43eb-bc89-61a519b379af.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-6_b83098de-085c-4f85-a48d-cb2ba5edf0c2.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-8.jpg?v=1780904027",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/12-4.jpg?v=1782975450"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-7.jpg?v=1780904027",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "url": "/products/dr-pen-m8-microneedling-pen",
+  "media": [
+    {
+      "alt": null,
+      "id": 70375838122212,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-7.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-7.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 71233162707172,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/6_752dc09e-3c48-4502-b8dd-7f2d1ae44613.jpg?v=1784354186"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/6_752dc09e-3c48-4502-b8dd-7f2d1ae44613.jpg?v=1784354186",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 70837530886372,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-3.jpg?v=1782975273"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-3.jpg?v=1782975273",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 71550146052324,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-4_1dc03522-e483-4279-9472-702e03d9f1d5.jpg?v=1785468033"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-4_1dc03522-e483-4279-9472-702e03d9f1d5.jpg?v=1785468033",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71233162674404,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/3_429e4ccd-a98f-493a-ad91-1eecc165265e.jpg?v=1784354186"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/3_429e4ccd-a98f-493a-ad91-1eecc165265e.jpg?v=1784354186",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 70375837991140,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-3_2.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-3_2.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 71233162641636,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/4_a407c5b7-a735-4283-bce7-0c9b7758e1f0.jpg?v=1784354186"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/4_a407c5b7-a735-4283-bce7-0c9b7758e1f0.jpg?v=1784354186",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 70837530853604,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-4.jpg?v=1782975272"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-4.jpg?v=1782975272",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 70837560967396,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-2.jpg?v=1782975361"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-2.jpg?v=1782975361",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 70375837958372,
+      "position": 10,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-2_2a33af83-e7d9-4d41-9672-0360d1ff6ccd.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-2_2a33af83-e7d9-4d41-9672-0360d1ff6ccd.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70375837925604,
+      "position": 11,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-2_2.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-2_2.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70375838023908,
+      "position": 12,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-3_6e4ea610-8f01-4e8e-bf05-0a9940861ac5.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-3_6e4ea610-8f01-4e8e-bf05-0a9940861ac5.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70375838056676,
+      "position": 13,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_6f843524-bdb3-43eb-bc89-61a519b379af.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_6f843524-bdb3-43eb-bc89-61a519b379af.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70375838089444,
+      "position": 14,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-6_b83098de-085c-4f85-a48d-cb2ba5edf0c2.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-6_b83098de-085c-4f85-a48d-cb2ba5edf0c2.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70375838154980,
+      "position": 15,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-8.jpg?v=1780904027"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-8.jpg?v=1780904027",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70837593178340,
+      "position": 16,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/12-4.jpg?v=1782975450"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/12-4.jpg?v=1782975450",
+      "width": 1000
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

@@ -1,5 +1,7 @@
 # Home RF wattage atlas: rated, measured and inferred power
 
+> **October 11 model supplement:** [Silk’n / NEWA model atlas](index.html#doc23) retains all supplied model/SKU leads and 10/12 W or 15/20 W revision conflicts. [Weekly time versus energy](index.html#doc25) explains why nominal watts and minutes cannot establish matched dermal dose. Imported claims do not overwrite this atlas’s primary-source rows.
+
 *Updated 2026-10-09. 135 comparison records, including model families, regional revisions, accessories and professional modes; this is not 135 unique devices or an exhaustive worldwide census.*
 
 The largest number in a listing is often the wrong number to compare. **The clearest numeric home RF bench result in this corpus is original wired NEWA: 10 W into 360 Ω.** A manufacturer manual specifies 20 W for EU Silk’n FaceTite MultiPlatform H2501; the current North American H2502/HA2502 manual specifies 15 W. Higher advertised generic outputs exist, but load, duty cycle and facial applicability are generally missing.

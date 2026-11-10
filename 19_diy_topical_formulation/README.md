@@ -30,6 +30,7 @@ It covers efficacy, solubility, pH, oxidation, water activity, contamination, pa
 | 05 | [Evidence map and open questions](index.html#doc5) | Claim-to-source map, confidence, what is inferred, and what future testing would change the rankings |
 | 06 | [PWPAM manual boundary](index.html#doc6) | Why the supplied salt-only sodium-hypochlorite cleaning unit is preserved as a manual record and excluded from the vinegar-based HOCl workflow |
 | 07 | [Raw-material COA and supplier quality gate](index.html#doc7) | Exact identity, lot matching, actual assay/method results, risk-specific contaminant fields, traceability, and why a COA is not independent identity proof |
+| 08 | [20% vitamin C + 5% glycerin and Booster glide](index.html#doc8) | Same default finished mass, glycerin/pH research, commercial texture evidence, and unverified post–Air Shot use |
 | Tool | [DIY candidate explorer](diy_candidate_explorer.html) | Adjust the ingredient, goal, batch format, preservation status, pH, and storage choices; see why the recommendation changes |
 | Tool | [Vitamin C recipe scaler](vitamin_c_recipe_scaler.html) | Select target pH 3.00–3.50, then scale batch size, strength, water, and the initial baking-soda estimate to 0.01 g |
 | Topic | [Hypochlorous Acid: pH-controlled generation](../21_hypochlorous_acid_generation/index.html) | Dedicated acidified-brine source boundary, scale-based reference, pH/FAC bands, and PWPAM separation |
@@ -76,3 +77,7 @@ It covers efficacy, solubility, pH, oxidation, water activity, contamination, pa
 6. U.S. FDA. *GMP Guidelines/Inspection Checklist for Cosmetics.* https://www.fda.gov/cosmetics/cosmetics-guidance-documents/good-manufacturing-practice-gmp-guidelinesinspection-checklist-cosmetics — raw-material, water, microbial, packaging, batch, and preservative/challenge-testing expectations.
 
 - [2026-09-06 pH and formula audit source notes](source_docs/research_resource_log_2026-09-06.txt) — concentration corrections, pKa assumptions, chlorine units, and verification limits; bibliographic/support notes, not archived full texts.
+
+## 2026-10-11 glycerin recipe update
+
+[The glycerin recipe and device-use review](index.html#doc8) chooses a 5% w/w texture trial, replacing water by mass in the 20% default. It does not establish enough Booster glide or endorse immediate post–Air Shot use. [Dated source notes](source_docs/research_resource_log_2026-10-11.txt).

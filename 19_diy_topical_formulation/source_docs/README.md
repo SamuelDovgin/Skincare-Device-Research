@@ -35,3 +35,7 @@
 - The evidence map preserves the distinction between human clinical outcomes, regulatory safety guidance, supplier/formulation inference, and unknown home-batch behavior.
 
 - [2026-09-06 pH and formula audit source notes](research_resource_log_2026-09-06.txt) — concentration corrections, pKa assumptions, chlorine units, and verification limits; bibliographic/support notes, not archived full texts.
+
+## 2026-10-11 vegetable glycerin and Booster research
+
+[Dated resource log](research_resource_log_2026-10-11.txt) records consulted primary labels, supplier formulas and human friction research. The supplier SDS was browser-readable but its direct download returned 404; short support notes are retained. Other evidence is preserved as bibliographic/support notes and canonical URLs, not redistributed full texts. [Read the recipe and findings](../index.html#doc8).

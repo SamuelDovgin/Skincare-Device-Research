@@ -1,0 +1,579 @@
+MICRONEEDLING RESEARCH RESOURCE LOG — 2026-10-14 (America/Chicago)
+Scope: pigmentation, dark marks and overall texture; professional mechanical needling and intact-skin routines.
+Source hierarchy: exact labels/regulatory records and human outcomes control recommendations; community accounts are anecdotal.
+No unauthorized complete textbook copied. Public preview contains opening pages only, not printed page123.
+Recovery planner: qualitative checklist, no needle settings/dose/outcome model; day7 is a conservative planning assumption.
+Prices/stock not represented as current recommendations. Product snapshots document formula/label only.
+
+[S01] FDA consumer microneedling explanation
+URL: https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: No OTC medical microneedling authorization; cosmetic/medical boundary.
+Limits: Not a comparative device trial or patient-specific recommendation.
+Status/recheck: live via web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S02] FDA Microneedling Devices patient/provider information
+URL: https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 07,09,10
+Supports / key record / finding: Single-use cartridge and unknown off-label combination risks; risk/candidacy prompts.
+Limits: Does not establish a universal depth, restart date, or safest brand.
+Status/recheck: live via web; July local capture retained; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S03] AAD Microneedling can fade scars, uneven skin tone, and more
+URL: https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars
+Accessed: 2026-10-14 America/Chicago
+Class: professional society guidance
+Used in: 07
+Supports / key record / finding: Clinician preparation over 2–4 weeks; home injury/overuse concerns.
+Limits: General guidance differs from some exact-device labels on isotretinoin; label/clinician controls.
+Status/recheck: live via web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S04] SkinPen Precision Elite US patient label P5SP223.00, 2024-09-05
+URL: https://elite.skinpen.com/wp-content/uploads/2024/11/P5SP223.00_SP_Elite_System_Patient_Labeling_11x13.5_20240905_lowres.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: official product labeling
+Used in: 07,08,10,planner
+Supports / key record / finding: Rx; facial acne scars 22+, all FST; neck wrinkles II–IV. Precision study: 20 device subjects within 41 incl prototype; 11/20 scar-scale responders at 6 months. Scar treatments days 1/30/60; first 72h no sweaty exercise/sun.
+Limits: Sponsor-associated evidence; response proportion is not percent scar reduction; label describes Precision data for Elite.
+Status/recheck: live; captured skinpen-elite-us-patient-label-2024.pdf; verify current IFU, formula and availability before use.
+Local preservation: skinpen-elite-us-patient-label-2024.pdf; pdf; captured 2026-10-14; sha256=ce093d24fce6da8fb0205d90cfccc976942c2917a7d071eff2799fedf0e256f4
+
+[S05] Crown Skinfuse post-procedure protocol (older commercial page)
+URL: https://crownaesthetics.com/skinfuse-microneedling-post-procedure-protocol/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 07,08,planner
+Supports / key record / finding: LIFT HG first-day support; staged kit directions; about four-week appointment interval.
+Limits: Marketing/older page; does not establish sterility of LIFT HG or need for every branded product; current kit instructions required.
+Status/recheck: live via web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S06] FDA SkinPen DEN160029 De Novo decision summary
+URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160029.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: Original Rx facial acne-scar authorization and clinical outcome/depth boundaries.
+Limits: Original Precision record; not all later models or indications; small study.
+Status/recheck: local archive consulted; existing fda-den160029-skinpen-precision-system-de-novo-summary.pdf; verify current IFU, formula and availability before use.
+Local preservation: fda-den160029-skinpen-precision-system-de-novo-summary.pdf; pdf; captured prior archive; sha256=0ed3dd4e69dc85c05aaac9d7634343eaa92c65cb203febc5598e10fa6036ff22
+
+[S07] FDA Exceed K180778 facial wrinkle clearance
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf18/K180778.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: Wrinkle indication with FST I–III, adults 22+; original device scope.
+Limits: Not all skin types, melasma or similarly named new variants.
+Status/recheck: local archive consulted; existing fda-k180778-exceed-facial-wrinkles.pdf; verify current IFU, formula and availability before use.
+Local preservation: fda-k180778-exceed-facial-wrinkles.pdf; pdf; captured prior archive; sha256=d70bb438708a90ab38cabb7e5de758c1ab1c7a622ea7022943b6f2494a092161
+
+[S08] FDA Exceed K182407 acne-scar clearance, 2019-07-19
+URL: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K182407 ; https://www.accessdata.fda.gov/cdrh_docs/pdf18/K182407.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: Rx facial acne scars in FST I–IV, adults 22+; sterile single-use safety cartridge.
+Limits: Summary not current IFU or head-to-head superiority. PDF available in web reader; direct shell download returned 404; use database record as durable link.
+Status/recheck: live via web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S09] Candela How to perform an Exceed medical microneedling treatment, 2020-12-04
+URL: https://candelamedical.com/resources/aesthetic-blogs/how-to-perform-an-exceed-medical-microneedling-treatment/
+Accessed: 2026-10-14 America/Chicago
+Class: official product/operator guidance
+Used in: 07,08
+Supports / key record / finding: Names SupraGel/equivalent sterile hydrogel and exact-device treatment parameters.
+Limits: Commercial operator article, not latest IFU; does not justify copying endpoints to SkinPen or DIY.
+Status/recheck: live via web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S10] Dermalogica professional PRO Pen page
+URL: https://pro.dermalogica.com/dermalogica-pro-pen/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08
+Supports / key record / finding: Professional product information; medical needling and nanoinfusion must remain distinct.
+Limits: Marketing, not independent comparative outcomes.
+Status/recheck: live/indexed via web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S11] FDA PRO Pen K243800 model 6883, 2025-08-25
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243800.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: Facial acne-scar indication age 22+; Rx; sterile single-use 14-pin cartridge in summary.
+Limits: No clearance inheritance by older or superficially similar devices; not every branded serum combination.
+Status/recheck: local archive consulted; existing fda-k243800-dermalogica-pro-pen.pdf; verify current IFU, formula and availability before use.
+Local preservation: fda-k243800-dermalogica-pro-pen.pdf; pdf; captured prior archive; sha256=e8ef5d2c10e04d3c7f2b9509b1a15cb14fc47cdfbe4a927fafea86579f4952a2
+
+[S12] FDA Dr.pen K230420 A20, 2023-08-11
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230420.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: Summary explicitly identifies A20, Rx facial acne scars age 22+.
+Limits: Does not certify M8/M8S, a seller or home use.
+Status/recheck: local PDF text directly inspected; existing fda-k230420-dr-pen-microneedling-system.pdf; verify current IFU, formula and availability before use.
+Local preservation: fda-k230420-dr-pen-microneedling-system.pdf; pdf; captured prior archive; sha256=4e44cff5045d718157d8722041eb1cc18f2554f55b0a95a3210aed6496db89d8
+
+[S13] Reddit Some MN guides if anyone has not come across these yet, post 1qv5b1k
+URL: https://www.reddit.com/r/Microneedling/comments/1qv5b1k/some_mn_guides_if_anyone_hasnt_come_across_these/ ; https://www.reddit.com/r/Microneedling/comments/1qv5b1k/.json
+Accessed: 2026-10-14 America/Chicago
+Class: community anecdote/resource sharing
+Used in: 10
+Supports / key record / finding: Post links Eternal Beauty module, Permanent Perfection sample and Stoeber on Scribd; retrieved comments mainly thanks.
+Limits: No controlled outcomes, complication denominator or verified credentials. No consensus inferred.
+Status/recheck: normal page 429; public JSON text accessible via web; direct shell JSON 403; no full forum copy retained; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S14] Eternal Beauty Institute microneedling training module
+URL: https://eternalbeautyinstitute.com/wp-content/uploads/microneedling-training-module.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: marketing/consumer education
+Used in: 10
+Supports / key record / finding: Contradictory spacing, reuse/disinfection and topical/inflammation claims merit critique.
+Limits: Not an exact-device IFU or primary efficacy trial. No home depth/technique instructions adopted.
+Status/recheck: live web PDF parsed; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S15] Permanent Perfection Micro Needling 101 student sample, 20 pages
+URL: https://permanentperfection.co.za/wp-content/uploads/2024/10/Sample-Micro-Needling-Student-Training-Manual.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: marketing/consumer education
+Used in: 10
+Supports / key record / finding: Additional guide in requested thread; educational scope, incomplete course.
+Limits: Initial web text accessible; subsequent openings failed. No full curriculum or sterile compatibility evidence established.
+Status/recheck: public sample partially inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S16] Stoeber/Sivamani/Maibach eds Microneedling in Clinical Practice, CRC Press 2021, DOI 10.1201/9781315265612
+URL: https://www.routledge.com/Microneedling-in-Clinical-Practice/Stoeber-Sivamani-Maibach/p/book/9781315265612 ; https://api.pageplace.de/preview/DT0400.9781351967709_A39581872/preview-9781351967709_A39581872.pdf ; https://www.scribd.com/document/642807712/Microneedling-in-clinical-practice-Stoeber-2021#page=123
+Accessed: 2026-10-14 America/Chicago
+Class: secondary clinical textbook
+Used in: 09,10
+Supports / key record / finding: Printed p123 section 11.6.6 discusses vitamin-C-related granuloma/hypersensitivity; nearby interval text lacks standard protocol. Preview verifies bibliography and opening material.
+Limits: Selected public Scribd passages inspected, not complete book or AI summaries. Preserved preview DOES NOT contain p123. Professional content predates FDA RF warning.
+Status/recheck: publisher listing search-indexed/open blocked; lawful distributor preview captured stoeber-2021-publisher-preview.pdf; no full Scribd book copied; verify current IFU, formula and availability before use.
+Local preservation: stoeber-2021-publisher-preview.pdf; pdf; captured 2026-10-14; sha256=13d08664011ca092f469ec2ca3288187cc47e67658022665cf19c77f14bbe6e9
+
+[S17] Alam et al 2014 randomized acne-scar trial, PMID 24919799, DOI 10.1001/jamadermatol.2013.8687
+URL: https://pubmed.ncbi.nlm.nih.gov/24919799/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: 07,10
+Supports / key record / finding: Single-center blinded split-face placebo trial; 20 enrolled, 15 completed; three sessions every two weeks; scar-score improvement at six months, not statistically significant at three.
+Limits: Small study; no reported adverse events does not prove risk absent; not flat pigment or home pen trial. Funding/conflict not verified from abstract.
+Status/recheck: abstract inspected through web/index; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S18] Soltani-Arabshahi et al 2014 granulomatous/hypersensitivity case series, PMID 24258303
+URL: https://pubmed.ncbi.nlm.nih.gov/24258303/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human case series
+Used in: 09,10
+Supports / key record / finding: Three patients; cosmeceutical exposure during needling implicated; supports rare-reaction concern.
+Limits: No incidence denominator; later reports cite vitamin-C positive patch tests in two patients; causation/ingredient specificity uncertain. Funding/conflict not verified.
+Status/recheck: indexed abstract plus cross-check through S19; direct PubMed opening returned minimal page; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S19] Delayed facial granulomatous reaction following microneedling, 2022, PMCID PMC9178993
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC9178993/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human case report
+Used in: 10
+Supports / key record / finding: Delayed reaction; discussion reviews three earlier cases and possible antigen deposition.
+Limits: Single report cannot quantify risk; foreign-body versus allergic mechanisms not fully resolved.
+Status/recheck: web article/excerpts inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S20] Sarcoidal granulomatous reaction with vitamin C serum, 2023, PMCID PMC10220215
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10220215/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human case report
+Used in: 10
+Supports / key record / finding: Another reported inflammatory complication involving needling with vitamin C.
+Limits: Case report, not incidence or proof every topical vitamin C is unsafe on intact skin.
+Status/recheck: web excerpts inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S21] Vanicream Gentle Facial Cleanser official product
+URL: https://www.vanicream.com/product/vanicream-facial-cleanser
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08
+Supports / key record / finding: Soap-free daily facial cleanser; INCI and normal-use directions.
+Limits: Not antiseptic or sterile procedural product; no microneedling recovery trial.
+Status/recheck: live via web; direct HTML capture rejected as challenge content; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S22] Vanicream Moisturizing Cream official product
+URL: https://www.vanicream.com/product/vanicream-moisturizing-cream
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08
+Supports / key record / finding: Moisturizer with petrolatum, normal facial use; no ceramides in this particular cream.
+Limits: Not sterile dressing or evidence of immediate post-needling compatibility.
+Status/recheck: live via web; direct HTML capture rejected as challenge content; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S23] Vanicream Facial Moisturizer Broad Spectrum SPF30
+URL: https://www.vanicream.com/product/facial-moisturizer-with-spf
+Accessed: 2026-10-14 America/Chicago
+Class: official product/OTC sunscreen label
+Used in: 08,09
+Supports / key record / finding: Zinc oxide 19.5%; broad-spectrum SPF30; reapply at least q2h; directions advise water-resistant product for swimming/sweating.
+Limits: Untinted; visible-light protection not quantified. Page has potentially confusing FAQ water-resistance language; follow actual carton.
+Status/recheck: live via web; direct HTML capture rejected as challenge content; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S24] LRP Anthelios Mineral Tinted Sunscreen US current variants
+URL: https://www.laroche-posay.us/our-products/sunscreen/tinted-sunscreen/anthelios-mineral-tinted-sunscreen-for-face-with-spf-antheliosmineraltintedsunscreen.html
+Accessed: 2026-10-14 America/Chicago
+Class: official product/OTC sunscreen label
+Used in: 08,09
+Supports / key record / finding: Page describes four shades, SPF40–50 variation and iron oxides in ingredient lists.
+Limits: Not the formulation in S30 melasma RCT; no equivalence or visible-light transmission value inferred.
+Status/recheck: live via web; direct capture 403; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S25] The Ordinary Azelaic Acid Suspension10% SKU100407
+URL: https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08,09,planner
+Supports / key record / finding: 10% cosmetic suspension; use only on unbroken skin; patch testing and irritation stop directions.
+Limits: Not prescription20% equivalence; lower-frequency tolerance example is an archive planning assumption.
+Status/recheck: live; captured ordinary-azelaic-official-2026-10-14.html; verify current IFU, formula and availability before use.
+Local preservation: ordinary-azelaic-official-2026-10-14.html; html; captured 2026-10-14; sha256=6fc125ec6774cee595079e7f79b33b7be89024e2d9b674694eae2d63978c85d1
+
+[S26] Geek and Gorgeous C-Glow
+URL: https://geekandgorgeous.com/products/c-glow
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08,09
+Supports / key record / finding: 15% L-ascorbic acid, pH3–3.4; sensitivity/redness warning; short shelf-life/region store routing.
+Limits: Optional intact-skin antioxidant, not procedural lubricant or tested needling-recovery product.
+Status/recheck: live; captured c-glow-official-2026-10-14.html; verify current IFU, formula and availability before use.
+Local preservation: c-glow-official-2026-10-14.html; html; captured 2026-10-14; sha256=b3d7ae9598a2d88c27389a09b33b184560ff1046cd90fa6ec18dffbb7a544852
+
+[S27] The Ordinary Multi-Peptide+HA SKU100613
+URL: https://theordinary.com/en-us/multi-peptide-ha-serum-100613.html
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08,09
+Supports / key record / finding: Cosmetic peptide/HA serum; manufacturer separates from direct acids/vitaminC.
+Limits: Marketing test not independent microneedling recovery evidence; not sterile hydrogel.
+Status/recheck: live; captured ordinary-peptides-official-2026-10-14.html; verify current IFU, formula and availability before use.
+Local preservation: ordinary-peptides-official-2026-10-14.html; html; captured 2026-10-14; sha256=8c8df360365aaa903b5ee338eafc8d52ba107eb876a593336df8a5db7b0a6185
+
+[S28] Differin Gel adapalene0.1% official product
+URL: https://differin.com/shop/differin-gel/3029949.html
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08,09
+Supports / key record / finding: Acne product and purchasing information.
+Limits: No inheritance of tretinoin PIH/photoaging trial; not for fresh channels.
+Status/recheck: live redirected from /shop/differin-gel; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S29] Differin US OTC DailyMed setid0739d631-171b-42a8-bd55-0022b8df2d8a
+URL: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0739d631-171b-42a8-bd55-0022b8df2d8a
+Accessed: 2026-10-14 America/Chicago
+Class: primary drug label
+Used in: 08,09,planner
+Supports / key record / finding: Adapalene0.1% for acne; damaged-skin exclusion; ordinary label directions, not procedural dosing.
+Limits: No exact active-restart day after needling.
+Status/recheck: web label indexed/inspected; direct capture ConnectionError; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S30] Castanedo-Cazares et al2014 visible-light photoprotection RCT, PMID24313385 DOI10.1111/phpp.12086
+URL: https://pubmed.ncbi.nlm.nih.gov/24313385/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: 07,09
+Supports / key record / finding: Melasma; n68 randomized/61 completed; eight weeks; SPF>=50 both arms and HQ4% all; UV/VL iron-oxide protection gave greater MASI/colorimetry improvement.
+Limits: Not sunscreen-alone or needling trial; exact linked retail SPF variant not evaluated. Abstract only; funding/conflict not verified.
+Status/recheck: web abstract inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S31] Balina and Graupe1991 azelaic20% vs HQ4%, PMID1816137 DOI10.1111/j.1365-4362.1991.tb04362.x
+URL: https://pubmed.ncbi.nlm.nih.gov/1816137/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: 09
+Supports / key record / finding: Double-blind; 329 women; melasma; 24weeks with broad-spectrum sunscreen; no significant overall difference; azelaic65% good/excellent ratings.
+Limits: Not proof of formal equivalence, OTC10% performance, PIH-specific results or rapid benefit. Abstract only; funding/conflict not verified.
+Status/recheck: web abstract inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S32] Bulengo-Ransby et al1993 tretinoin for PIH in Black patients, DOI10.1056/NEJM199305203282002
+URL: https://www.nejm.org/doi/full/10.1056/NEJM199305203282002
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: 09
+Supports / key record / finding: Vehicle-controlled; 54reported participants; 40weeks; tretinoin0.1% lesions lightened versus vehicle.
+Limits: Trial strength not a starting prescription or needling combination; irritation matters. Publisher indexed text inspected; full unrestricted access not established.
+Status/recheck: URL-only; no full article redistributed; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S33] FDA topical pain-relief warning, 2024-03-26
+URL: https://content.govdelivery.com/accounts/USFDA/bulletins/392c186
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 07
+Supports / key record / finding: High-concentration lidocaine/large area/broken-skin/occlusion can increase systemic toxicity.
+Limits: Not a clinician anesthesia protocol; do not create shopping/dosing instructions from it.
+Status/recheck: official FDA bulletin live; attempted fda.gov drug-safety endpoint unavailable; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S34] FDA RF microneedling safety communication, 2025-10-15
+URL: https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08,10
+Supports / key record / finding: Reports burns/scarring/fat loss/nerve injury; no home RF microneedling.
+Limits: Warning not a measured complication incidence or risk comparison against mechanical needling.
+Status/recheck: live via web; existing local 2025capture retained; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S35] FDA regulatory considerations for microneedling2020
+URL: https://www.fda.gov/media/107708/download
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory
+Used in: 08
+Supports / key record / finding: Actual penetration/intended claims define device status; numeric home needle setting alone insufficient.
+Limits: No universal cosmetic-safe depth.
+Status/recheck: existing local fda-guidance-regulatory-considerations-microneedling-products-2020.pdf; verify current IFU, formula and availability before use.
+Local preservation: fda-guidance-regulatory-considerations-microneedling-products-2020.pdf; pdf; captured prior archive; sha256=23d423e0b100ec3887274b53c741a300d85cc45805785a6527df6bc71f9c8736
+
+[S36] SkinPen Precision US manual/IFU PN P5SP064.00 official2021-hosted copy
+URL: https://crownaesthetics.com/wp-content/uploads/2021/04/SkinPen-IFU-User-Manual.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: official product labeling
+Used in: 08,10,planner
+Supports / key record / finding: Sterile EO single-use cartridge; nonsterile disposable BioSheath; LIFT HG hydrogel wound dressing; anatomical assessment and indication-specific instructions.
+Limits: Older Precision revision, not a verified latest Elite IFU. Do not apply it to other devices or use hardware maxima as a routine.
+Status/recheck: live; captured skinpen-precision-us-ifu-2021.pdf; verify current IFU, formula and availability before use.
+Local preservation: skinpen-precision-us-ifu-2021.pdf; pdf; captured 2026-10-14; sha256=3c14e8fdd6f9b1dc5447733b50dff160416cb100eac259451d3c5d178426d6c3
+
+[S37] Houshmand/Gold eds Microneedling Global Perspectives in Aesthetic Medicine Wiley2021 DOI10.1002/9781119431817 ISBN9781119431923
+URL: https://onlinelibrary.wiley.com/doi/book/10.1002/9781119431817 ; https://www.wiley-vch.de/de/fachgebiete/medizin-und-gesundheit/microneedling-978-1-119-43192-3
+Accessed: 2026-10-14 America/Chicago
+Class: secondary clinical textbook
+Used in: 10
+Supports / key record / finding: Publisher description/TOC: skincare41–51, pigment52–80, acne/scars81–97, PRP98–112.
+Limits: Only public metadata/contents inspected; paywalled chapters not read and no protocol claims attributed.
+Status/recheck: live public metadata; URL-only — no lawful local full-text copy available for redistribution; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S38] amiea med official manufacturer site
+URL: https://amieamed.com/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08
+Supports / key record / finding: Brand of MT.DERM; current homepage promotes Exceed Unlimited.
+Limits: New variant claims not inherited from K180778/K182407; old /exceed path failed; current IFU/clearance must be checked.
+Status/recheck: live web homepage; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S39] Crown Aesthetics homepage/portfolio
+URL: https://crownaesthetics.com/
+Accessed: 2026-10-14 America/Chicago
+Class: official product
+Used in: 08
+Supports / key record / finding: Live manufacturer portfolio route for SkinPen information.
+Limits: Commercial content, not head-to-head effectiveness; attempted /skinpen and www.skinpen homepage were blocked.
+Status/recheck: live/indexed; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S40] Crown provider finder
+URL: https://crownproviders.com/
+Accessed: 2026-10-14 America/Chicago
+Class: official product/provider directory
+Used in: 08
+Supports / key record / finding: Patient-facing provider discovery link.
+Limits: Directory presence does not independently establish experience, qualifications or quality; no personal location search performed.
+Status/recheck: live web; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S41] Latest SkinPen IFU endpoints attempted
+URL: https://skinpen.com/wp-content/uploads/2025/09/SkinPen-Precision-Elite-IF_UUM-P5SP221.01.pdf ; https://skinpen.com/wp-content/uploads/2025/02/SPP_Elite_UM_IFU_20240905.pdf ; https://elite.skinpen.com/wp-content/uploads/2024/10/ARTP5SP221.00_SPP_Elite_UM_IFU_DOM_20240905_Draft-1.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: official product access gap
+Used in: 10,source-access
+Supports / key record / finding: Explains why latest operator IFU is still a provider-verification item.
+Limits: Search snippets/public indexing cannot verify complete current revision; draft not adopted.
+Status/recheck: indexed; main download endpoints blocked403/429; no copies saved; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S42] SkinPen EU manual2020
+URL: https://skinpen.uk/wp-content/uploads/2021/04/EU_English_User-Manual-and-IFU.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: official product regional labeling
+Used in: source-access
+Supports / key record / finding: Background regional aftercare comparison; distinguishes product-specific timing.
+Limits: EU scope differs from US; not primary protocol adopted.
+Status/recheck: web indexed/parsed; direct download SSL hostname mismatch; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S43] SkinPen Germany2025 official/regional manual
+URL: https://skinpende.com/wp-content/uploads/2025/06/6-9-SPP-Instruction-for-Use-and-User-Manual.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: official product regional labeling
+Used in: source-access
+Supports / key record / finding: Search excerpt identifies cartridge sterility separately from LIFT HG and later Rescue.
+Limits: Regional/aesthetic claims not generalized to US clearance; excerpt only.
+Status/recheck: web excerpt inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S44] CeraVe tinted SPF30 attempted official source
+URL: https://www.cerave.com/sunscreen/face/hydrating-mineral-sunscreen-spf-30-face-sheer-tint
+Accessed: 2026-10-14 America/Chicago
+Class: official product access gap
+Used in: source-access
+Supports / key record / finding: Candidate sunscreen considered; excluded from final named shortlist because official opening failed.
+Limits: No product-specific conclusions adopted from retailers.
+Status/recheck: official opening unavailable; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S45] Ablon2018 automated microneedling aging study PMCID PMC6122507
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC6122507/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human access gap
+Used in: source-access
+Supports / key record / finding: Referenced in existing evidence map; attempted recheck.
+Limits: Direct opening recaptcha; no new numeric conclusions from this attempted access.
+Status/recheck: existing citation; web opening blocked/minimal; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S46] Existing topic and adjacent local research inventory
+URL: local: 10_microneedling_collagen_induction/README.md,01_microneedling_science_brief.md,02_clinical_evidence_map.md,05_selection_and_safety_protocol.md,06_fda_indication_matrix_and_provider_checklist.md,data/fda_microneedling_indication_matrix.csv ; 22_body_hyperpigmentation_long_term/README.md ; 23_skincare_penetration_technologies/README.md ; root README/index
+Accessed: 2026-10-14 America/Chicago
+Class: local archive
+Used in: 07–10,integration
+Supports / key record / finding: Existing topic owns lane; retain historical FDA matrix/data dates and link pigment/regimen archive instead of duplicating entire atlas.
+Limits: Prior conclusions are not new independent evidence; sources rechecked for new recommendation.
+Status/recheck: local authored files inspected; no duplicate copies; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S47] Reddit SkinPen product discussion post1rcritu
+URL: https://www.reddit.com/r/Microneedling/comments/1rcritu/microneedling_with_skin_pen/
+Accessed: 2026-10-14 America/Chicago
+Class: community anecdote
+Used in: 10
+Supports / key record / finding: Indexed comments identify Skinfuse LIFT as supplied product.
+Limits: Indexed excerpts only; claims/credentials not verified; manufacturer evidence controls.
+Status/recheck: web excerpts inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S48] Reddit before/aftercare post1bxuajm
+URL: https://www.reddit.com/r/Microneedling/comments/1bxuajm/my_before_and_after_care_for_micro_needling/
+Accessed: 2026-10-14 America/Chicago
+Class: community anecdote
+Used in: 10
+Supports / key record / finding: Reports different retinoid pauses/recovery practices; useful practical uncertainty.
+Limits: No verified outcomes or universal timing recommendation.
+Status/recheck: web excerpts inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S49] DermapenWorld Power of Synergy official marketing
+URL: https://www.dermapenworld.com/en-us/about/power-of-synergy
+Accessed: 2026-10-14 America/Chicago
+Class: official product marketing
+Used in: source-discovery
+Supports / key record / finding: Background professional/home cross-marketing illustrates why category/variant checks matter.
+Limits: No new FDA clearance established from marketing; not included as recommended equivalent.
+Status/recheck: live web text inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S50] SkinPen international treatment page
+URL: https://skinpeninternational.com/treatment/
+Accessed: 2026-10-14 America/Chicago
+Class: official product regional marketing
+Used in: source-discovery
+Supports / key record / finding: Describes ongoing improvements after series.
+Limits: Regional/general claims not adopted as US indications or guaranteed results.
+Status/recheck: live web text inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S51] Shamsi Meymandi et al2020 MN+TXA4% vs HQ4%, PMID32406162 DOI10.1111/jocd.13392
+URL: https://pubmed.ncbi.nlm.nih.gov/32406162/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: 09
+Supports / key record / finding: Single-blind; n70 enrolled/60 completed women; monthly clinical MN+TXA4% vs nightly HQ4%;12weeks; no significant between-group difference.
+Limits: Not equivalence proof; off-label delivery/medical protocol; no proof consumer TXA serum or DIY needling is superior. Abstract only; funding/conflict not verified.
+Status/recheck: web abstract inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S52] Zaky et al2021 MN+TXA4% versus HQ4%, PMID34525492 DOI10.1111/jocd.14440
+URL: https://pubmed.ncbi.nlm.nih.gov/34525492/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: source-discovery
+Supports / key record / finding: Abstract describes50 patients/25 per group over8weeks and title calls it split-face. Both improved.
+Limits: Design description internally ambiguous; no numbers pooled or superiority conclusion used.
+Status/recheck: web abstract inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S53] Topical TA trial2020 PMID33091202
+URL: https://pubmed.ncbi.nlm.nih.gov/33091202/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human RCT
+Used in: source-discovery
+Supports / key record / finding: n60 randomized, three regimens over12weeks; microneedling/TA and topical comparisons show pigment signals.
+Limits: Different solutions, schedules and comparator strengths; not DIY product optimization; numeric details not used in final guide.
+Status/recheck: web abstract inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S54] Microneedling with topical agents for melasma2022 review PMID35933690 DOI10.1111/jocd.15287
+URL: https://pubmed.ncbi.nlm.nih.gov/35933690/
+Accessed: 2026-10-14 America/Chicago
+Class: secondary review
+Used in: source-discovery
+Supports / key record / finding: RCT-focused review identifies professional adjunct literature.
+Limits: Not a primary trial or universal safe-home protocol; no pooled effect adopted.
+Status/recheck: web abstract/excerpts inspected; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+[S55] TXA placebo-controlled split-face trial2021 PMID34077619
+URL: https://pubmed.ncbi.nlm.nih.gov/34077619/
+Accessed: 2026-10-14 America/Chicago
+Class: peer-reviewed human access gap
+Used in: source-access
+Supports / key record / finding: Attempted additional check for direct delivery benefit.
+Limits: Full abstract not recovered in successful open; no results assumed.
+Status/recheck: indexed title; opening minimal; URL-only; verify current IFU, formula and availability before use.
+Local preservation: URL-only — no local full-text copy available/retained; bibliography and support notes only.
+
+SECTION RECOVERY MAP
+07 patient routine: S01–S05, S09, S17, S30, S33, local relationships S46.
+08 device/product kit: S01,S04,S06–S12,S21–S29,S34–S36,S38–S40.
+09 actives/routines: S02,S16,S18,S21–S32,S51 and conservative assumptions.
+10 source audit: S02–S05,S13–S20,S36–S37,S41–S48.
+Planner: S04,S05,S25,S29,S36 plus labeled planning assumptions.
+Change note 2026-10-14: Added user-requested practical guide; preference clarified to pigment/dark marks/general texture. No invasive home device earned recommendation. Exceed acne-scar FSTI–IV restriction added after direct clearance verification.
+Access note: main Reddit HTML429 and direct JSON403; web reader public JSON accessible. Newer SkinPen IFUs blocked; older official Precision IFU and Elite patient label preserved.
+QA note: baseline whole-site audit found nine pre-existing errors outside topic (NEWA local archive metadata and missing paper-discovery.js). Topic routes and new viewer content checked separately.
+
+Consistency correction: older docs01/04/05 and depth demo no longer treat nominal0.2–0.25mm as a safe-home/non-medical cutoff. Source: FDA actual-penetration/intended-claims framework (S01,S02,S35); absence of bleeding is insufficient.
+
+VERIFICATION 2026-10-14
+Topic audit: 0 broken local links, 0 warnings. Rendered-document policy: pass. Topic citation check: pass.
+Browser: 20 doc checks (doc6–10; 1440px desktop and390px touch mobile; served andfile://); no page errors, no page overflow, no visible Markdown reader controls. Homepage route and desktop/mobile citation popovers pass.
+Planner: 54 counted gate checks, including every day0–21 with worsening symptoms and reported permission; all keep contact-clinician priority. Missing permission and persistent symptoms prevent restart prompts.
+QA capture: source_docs/qa_2026-10-14/guide-desktop.png; sha256=716f341764633c113c66792af5a702772e4fae9a57598ae7c3b80b4f439055e0
+QA capture: source_docs/qa_2026-10-14/planner-desktop.png; sha256=c381aa7cda1fb51eb30aa29d9718a595211369b0de891d77d6a080cace24272c
+QA capture: source_docs/qa_2026-10-14/guide-mobile.png; sha256=2a47223ab809e3647940549ea84150862f75391a6547f2231fc88c99ff4a83cc
+QA capture: source_docs/qa_2026-10-14/planner-mobile.png; sha256=106fd3dc422631aff754accc589e0bb435669e468e191aa133cb9d1758fdbec7
+QA result: data/practical_guide_qa_2026-10-14.json; sha256=b54b3ada3d635bc188fc05a48ee3527c609435361ad0dc56ddf5a8416c274fe5
+Additional verification: corrected depth demo renders at390px with no page errors; source manifest opens in rendered generic viewer from server and disk at390px.

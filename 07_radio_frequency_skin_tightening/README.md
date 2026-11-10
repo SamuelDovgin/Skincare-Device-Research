@@ -22,6 +22,8 @@ Start with the [efficacy-informed product tiers](index.html#doc10), [collagen ev
 
 Start with the [proposed home-device specification](index.html#doc15), [interactive collagen device visualizer](rf_spec_fit_visualizer.html), [Panasonic/YA-MAN/MimiSilk market and value census](index.html#doc12), [MHz/temperature/clinical research](index.html#doc13), or [51-record device comparison](rf_market_explorer.html). The conclusion is evidence/control-first: no universal best MHz, no demonstrated 6.25 MHz Thermage equivalence, and explicitly conflicting MimiSilk temperature claims. Panasonic EH-SR90 entered its official Japan purchase-promotion period in September 2026; this does not establish a 6 MHz efficacy advantage. YA-MAN has a promising variable-frequency/contact-feedback design, with exact-model clinical transfer unresolved.
 
+> **October 11 conversation integration:** [Silk’n / NEWA model atlas](index.html#doc23) · [geometry and clinical papers](index.html#doc24) · [time, weekly workload and trial schedules](index.html#doc25) · [corded listings and owner reports](index.html#doc26) · [complete preserved conversations](index.html#doc27). All five supplied originals are retained, with duplicate/correction history and no loss of text.
+
 ## TL;DR
 
 1. **RF is controlled heat, not light.** It does not target melanin/hemoglobin/water by optical absorption. RF current meets tissue impedance and generates heat, aiming for collagen contraction and longer-term remodeling.
@@ -58,8 +60,15 @@ Start with the [proposed home-device specification](index.html#doc15), [interact
 | 20 | [Generic RF and MimiSilk OEM](index.html#doc20) | Supplier claims, D2 factory lead, evidence request |
 | 21 | [Submitted research and source register](index.html#doc21) | All pasted information, FDA/patent leads, primary source recovery |
 | 22 | [eBay legacy and generic RF value tiers](index.html#doc22) | Used-market device candidates, conditional heating evidence, value tiers and generic-device gaps |
+| 23 | [Silk’n and NEWA model atlas](index.html#doc23) | Every supplied H-code, attachment and NEWA SKU; regional/manual conflicts, corded-only shortlist and other established families |
+| 24 | [NEWA versus Silk’n geometry and clinical evidence](index.html#doc24) | Phase control/patent/company connection, independent-evidence limits, study denominators, proxy endpoints and preventive-goal boundary |
+| 25 | [Time, energy and trial protocols](index.html#doc25) | Per-area/session/week/course/maintenance arithmetic; manual versus trial schedules; unknown RF energy and dermal dose |
+| 26 | [Corded RF listings and owner reports](index.html#doc26) | All pasted price leads/thresholds, four listing ranks and dates, gel/inspection notes, YouTube/Reddit leads and historical purchase plan |
+| 27 | [October 11 intake and complete conversations](index.html#doc27) | Five byte-preserved originals, four unique exports, full rendered text, duplicate map, coverage ledger and missing-source status |
 
 ## Source/data access
+
+[October 11 intake manifest](data/rf_conversation_intake_2026-10-11.json) · [Lossless paragraph index](data/rf_conversation_paragraphs_2026-10-11.json) · [October 11 source log](source_docs/research_resource_log_2026-10-11.txt) · [Phase-control patent PDF](source_docs/conversation_intake_2026-10-11/US8206381B2_phase_control.pdf).
 
 [135-record wattage chart](rf_power_explorer.html) · [Power CSV](data/rf_power_atlas_2026-10-09.csv) · [October 9 log](source_docs/research_resource_log_2026-10-09.txt) · [51-device/family explorer](rf_market_explorer.html) · [Collagen device visualizer](rf_spec_fit_visualizer.html) · [Census CSV](data/rf_market_census_2026-10-02.csv) · [Current source register](data/rf_sources_2026-10-02.json) · [October 2 research log](source_docs/research_resource_log_2026-10-02.txt) · [Rendered source manifest](index.html#doc14).
 

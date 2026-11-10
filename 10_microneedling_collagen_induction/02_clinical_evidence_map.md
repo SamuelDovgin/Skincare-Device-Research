@@ -126,6 +126,12 @@ The downside: FDA issued a safety communication on 2025-10-15 after reports of b
 - Need independent studies on consumer home stamps/rollers with verified needle quality, depth, sterility, and adverse-event tracking.
 - Need MAUDE extraction to quantify real-world adverse-event patterns for QAI microneedling and RF microneedling separately.
 
+## Setterfield book integration · October14
+
+The supplied Setterfield book adds expert technique discussion, a reported retrospective44-patient comparison, illustrated cases and primary-study leads. It does not upgrade the evidence level for isolated pigment treatment,0.5mm as an optimal depth, a specific interval, or a product cocktail. Case images contain co-treatments, and the closing melasma exchange reports patient understanding rather than a measured response. Schwarz/Laaff’s2011 paper identity was verified, but its full data were not retrieved; numeric findings remain book-reported. [[15]](source_docs/setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf)
+
+Read the [full book analysis](index.html#doc13) and [claim/page map](data/setterfield_book_claim_map_2026-10-14.json) for evidence classification and implications for technique, actives and the exposure model.
+
 ## Sources
 
 1. Sitohang IBS, Sirait SAP, Suryanegara J. Microneedling in the treatment of atrophic scars: A systematic review of randomised controlled trials. *International Wound Journal*. 2021. https://doi.org/10.1111/iwj.13559 - nine-RCT review finding consistent acne-scar improvement and no serious adverse effects in included studies.
@@ -142,3 +148,5 @@ The downside: FDA issued a safety communication on 2025-10-15 after reports of b
 12. FDA RF Microneedling Safety Communication, issued 2025-10-15. [Local HTML](source_docs/fda-rf-microneedling-safety-communication-2025-10-15.html) - primary source for RF microneedling serious-complication warning and no-home-use statement.
 13. Kumar N et al. Effectiveness of Radiofrequency Microneedling in the Treatment of Dermatological Conditions: A Systematic Review. *Aesthetic Plastic Surgery*. 2026. https://doi.org/10.1007/s00266-026-05834-y - current review source for RF microneedling evidence breadth and parameter-reporting gaps.
 14. FDA Guidance, Regulatory Considerations for Microneedling Products. [Local PDF](source_docs/fda-guidance-regulatory-considerations-microneedling-products-2020.pdf) - primary source for device/non-device boundary and special-controls framing.
+
+15. Lance Setterfield, third medical edition, publication2017, supplied300-page scan. [Book source](source_docs/setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf) — B01; expert synthesis and historical cases, with selected primary checks in document13.

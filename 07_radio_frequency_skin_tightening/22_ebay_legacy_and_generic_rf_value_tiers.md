@@ -1,5 +1,7 @@
 # Older and generic home RF devices: used-market and value tiers
 
+> **October 11 historical listing supplement:** [The supplied four-listing Silk’n comparison and $130 Facebook NEWA lead](index.html#doc26) apply a corded-only preference and retain all earlier targets/ranks. They are different observations from the independently captured October 9 listings below; photos/URLs were absent from the new text exports.
+
 *eBay snapshot checked October 9, 2026. This is a technical-evidence and used-value triage, not a clinical efficacy ranking.*
 
 > **My shortlist:** the corded NEWA Lift listing is the strongest conditional value because an exact original wired NEWA has a numeric FDA bench result; the listing’s revision still needs to match. A U.S. TriPollar STOP X / Model U is the next documented option if its label confirms the U.S. STOP U family. The low-cost generic devices are easy to find, but none in this scan has enough exact-model documentation to rank its heating output.

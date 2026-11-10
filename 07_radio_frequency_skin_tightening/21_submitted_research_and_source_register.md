@@ -1,5 +1,7 @@
 # Submitted research, FDA / patent crosswalk and source recovery
 
+> **Separate October 11 intake:** [Five newly supplied conversations](index.html#doc27) are preserved in a new checksum inventory, with [model atlas](index.html#doc23), [geometry/evidence](index.html#doc24), [schedule corrections](index.html#doc25), and [corded listing/review comparison](index.html#doc26). The four-file October 9 register below remains a separate intake.
+
 *Compiled 2026-10-09. All four supplied text files preserved verbatim. Original conversation statements remain leads unless the new source records substantiate them.*
 
 Start with the [wattage chart](rf_power_explorer.html), [rated versus actual power](index.html#doc19), and [generic/OEM investigation](index.html#doc20). This page explains where the supplied material went and retains its broader patent and thermal-device context.

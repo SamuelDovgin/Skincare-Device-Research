@@ -1,0 +1,298 @@
+RF conversation integration — October 11, 2026 (America/Chicago)
+Scope: organization of all five supplied text exports, with selected primary-source reconciliation. Not a new exhaustive market/clinical search.
+Compiled dates refer to intake, not original listing observation dates.
+User steering: corded-only, avoid rechargeable batteries; historical wait-for-Facebook-seller plan retained.
+No original photos, prior Library PDF/DOCX, diagram assets or source URLs hidden behind citation labels were delivered.
+All original text retained; RFI05 duplicates RFI04. Repeated answers do not independently corroborate claims.
+
+[RFI01] Initial Silk’n / NEWA comparison, FDA findings and model-atlas introduction
+URL: none supplied; attachment identity 5b4e1499-cfc9-4c75-af4b-fd3629f87a90
+Accessed: 2026-10-11
+Class: user-supplied conversation / local archive
+Used in: 23 model atlas; 24 geometry/evidence; 25 schedules; 26 listings/reviews; 27 complete archive
+Supports: historical claims, changing conclusions, model identifiers, purchase context and owner-review leads.
+Key record: 15924 bytes; 487 lines; duplicate_of=none
+Finding: complete original text imported, not independently validated as a source of factual claims.
+Limits: stripped citations; referenced photos and prior output files absent; prices/stock/dates/scores not reverified.
+Local preservation: source_docs/conversation_intake_2026-10-11/RFI01_submitted_conversation.txt (UTF-8 text; byte-for-byte copy; capture 2026-10-11; sha256 41977222b9792c640a2aa72a8d38300fbd7b55eaee25b73b894a2a5cb54298a2)
+Status/recheck: preserved; match source URLs and exact model/region before upgrading individual claims.
+
+[RFI02] Model atlas, other RF families, NEWA SKUs, reviews and four listings
+URL: none supplied; attachment identity 3434d80e-a6e8-4958-97bb-1658b35940f2
+Accessed: 2026-10-11
+Class: user-supplied conversation / local archive
+Used in: 23 model atlas; 24 geometry/evidence; 25 schedules; 26 listings/reviews; 27 complete archive
+Supports: historical claims, changing conclusions, model identifiers, purchase context and owner-review leads.
+Key record: 42439 bytes; 1379 lines; duplicate_of=none
+Finding: complete original text imported, not independently validated as a source of factual claims.
+Limits: stripped citations; referenced photos and prior output files absent; prices/stock/dates/scores not reverified.
+Local preservation: source_docs/conversation_intake_2026-10-11/RFI02_submitted_conversation.txt (UTF-8 text; byte-for-byte copy; capture 2026-10-11; sha256 89564ff72d22c795faf11905d7a81b01da87539dba3393ede34ea95a8a97f609)
+Status/recheck: preserved; match source URLs and exact model/region before upgrading individual claims.
+
+[RFI03] Owner reports, four listings, geometry, timing and weekly-workload correction
+URL: none supplied; attachment identity f43ad333-86a6-44af-b35e-0be84bf2c963
+Accessed: 2026-10-11
+Class: user-supplied conversation / local archive
+Used in: 23 model atlas; 24 geometry/evidence; 25 schedules; 26 listings/reviews; 27 complete archive
+Supports: historical claims, changing conclusions, model identifiers, purchase context and owner-review leads.
+Key record: 41233 bytes; 1260 lines; duplicate_of=none
+Finding: complete original text imported, not independently validated as a source of factual claims.
+Limits: stripped citations; referenced photos and prior output files absent; prices/stock/dates/scores not reverified.
+Local preservation: source_docs/conversation_intake_2026-10-11/RFI03_submitted_conversation.txt (UTF-8 text; byte-for-byte copy; capture 2026-10-11; sha256 f0dd1ac0da4187b7a1e646a5519957d8db210e8e17a91551283b4e9a6fc6da2e)
+Status/recheck: preserved; match source URLs and exact model/region before upgrading individual claims.
+
+[RFI04] Listings, patent/company connection, trial protocols and deeper research review
+URL: none supplied; attachment identity 78569df0-f118-4e20-94b7-4c771410dfa7
+Accessed: 2026-10-11
+Class: user-supplied conversation / local archive
+Used in: 23 model atlas; 24 geometry/evidence; 25 schedules; 26 listings/reviews; 27 complete archive
+Supports: historical claims, changing conclusions, model identifiers, purchase context and owner-review leads.
+Key record: 48550 bytes; 1471 lines; duplicate_of=none
+Finding: complete original text imported, not independently validated as a source of factual claims.
+Limits: stripped citations; referenced photos and prior output files absent; prices/stock/dates/scores not reverified.
+Local preservation: source_docs/conversation_intake_2026-10-11/RFI04_submitted_conversation.txt (UTF-8 text; byte-for-byte copy; capture 2026-10-11; sha256 8fd3e0fee08d8b97e562bc7bd5c435efc38db11b958e185d73a5468b8681df66)
+Status/recheck: preserved; match source URLs and exact model/region before upgrading individual claims.
+
+[RFI05] Duplicate of the listings, geometry and deeper research export
+URL: none supplied; attachment identity 956be6b3-2412-41a3-b55b-f3df8c4683bd
+Accessed: 2026-10-11
+Class: user-supplied conversation / local archive
+Used in: 23 model atlas; 24 geometry/evidence; 25 schedules; 26 listings/reviews; 27 complete archive
+Supports: historical claims, changing conclusions, model identifiers, purchase context and owner-review leads.
+Key record: 48550 bytes; 1471 lines; duplicate_of=RFI04
+Finding: complete original text imported, not independently validated as a source of factual claims.
+Limits: stripped citations; referenced photos and prior output files absent; prices/stock/dates/scores not reverified.
+Local preservation: source_docs/conversation_intake_2026-10-11/RFI05_submitted_conversation.txt (UTF-8 text; byte-for-byte copy; capture 2026-10-11; sha256 8fd3e0fee08d8b97e562bc7bd5c435efc38db11b958e185d73a5468b8681df66)
+Status/recheck: preserved; match source URLs and exact model/region before upgrading individual claims.
+
+[RP01] NEWA De Novo — DEN150005 — prior source P01
+URL: https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN150005.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: primary regulatory
+Used in: pages 23,24,25,26
+Supports / key record: 10 W measured at 360 Ω; 8–12 W acceptance; 300/450 ms pulses per 750 ms; 42°C shutoff.
+Limits: FDA-submitted evidence; exact named model and intended use only. Regulatory specification is not a measured dermal dose.
+Local preservation: source_docs/power_audit_2026-10-09/P01.pdf; sha256 862a7d812869eacbdda05ef0102e9dea7a7709d4d16a906b8468b6d761655096
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP02] Silk’n HST — K162784 — prior source P07
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf16/K162784.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: primary regulatory
+Used in: pages 23,24,25
+Supports / key record: RF-containing combined-energy home-use device; primary code OHS, not a separate PAY-only inventory.
+Limits: FDA-submitted evidence; exact named model and intended use only. Regulatory specification is not a measured dermal dose.
+Local preservation: source_docs/power_audit_2026-10-09/P07.pdf; sha256 5199349cc9f2f1a1c340119f495bb6bd9441bf12736350e9f5d453c3e69c3b3f
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP03] Original Silk’n Titan manufacturer IFU — prior source P20
+URL: https://m.media-amazon.com/images/I/91wCR6lIVGS.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: official manual
+Used in: pages 23,25,26
+Supports / key record: 10 W maximum RF; H2111/H2112; 12 V/1.5 A supply.
+Limits: Published specification or claim; not an independent measurement of RF absorbed by skin.
+Local preservation: source_docs/power_audit_2026-10-09/P20.pdf; sha256 4743ec778a869979ca320adc86a9818d3539e339475a78327d40c0be35663e5c
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP08] Silk’n Titan MultiPlatform current North American IFU H2502 / HA2502 — prior source P17
+URL: https://data.silkn.com/asset/2a5aa6ed-322e-4d0b-afbe-5fc694289137/Titan-MultiPlatform-UM-NA.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: official manual
+Used in: pages 23
+Supports / key record: 15 W combined maximum; 12 V/2 A/24 W adapter; 3.7 V/4000 mAh battery; 43°C cutoff; RF/load curves.
+Limits: Published specification or claim; not an independent measurement of RF absorbed by skin.
+Local preservation: source_docs/power_audit_2026-10-09/P17.pdf; sha256 ad025e37334c967622f29e11a86c55eb3abd324cf56c738c5762c4fd77bec2c2
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP09] Silk’n Titan Mini H2600 IFU — prior source P18
+URL: https://data.silkn.com/m/1b96e6d4c98d2a1a/original/Titan-Mini-UM-NA.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: official manual
+Used in: pages 23
+Supports / key record: 10 W RF maximum; 3.7 V/600 mAh; up to 30 min; 5 V/2 A charger; 43°C cutoff.
+Limits: Published specification or claim; not an independent measurement of RF absorbed by skin.
+Local preservation: source_docs/power_audit_2026-10-09/P18.pdf; sha256 ab55f73bae91222d6d625aa066d7d740a6695cd5f0e5213cf7b8a9f9d4097c18
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP10] Silk’n FaceTite MultiPlatform H2501 EU IFU — prior source P19
+URL: https://data.silkn.com/m/3675be4e752dbebb/original/FaceTite-MultiPlatform-UM.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: official manual
+Used in: pages 23
+Supports / key record: EU H2501 RF maximum 20 W; 4000 mAh battery; retain regional model distinction.
+Limits: Published specification or claim; not an independent measurement of RF absorbed by skin.
+Local preservation: source_docs/power_audit_2026-10-09/P19.pdf; sha256 adcb54ecde8476dd345c6a1b6d5f8373b2e1d29bb95a20bef661c8d8bf1fc3f2
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP11] Silk’n Titan AllWays — K230013 — prior source P06
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230013.pdf
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: primary regulatory
+Used in: pages 23,24,25
+Supports / key record: 10 W ±20%; 3.7 V, 2600 mAh battery; output measurement numbers not published.
+Limits: FDA-submitted evidence; exact named model and intended use only. Regulatory specification is not a measured dermal dose.
+Local preservation: source_docs/power_audit_2026-10-09/P06.pdf; sha256 1be68eb91e43d8beb94fdd14435e406a3cf56e6be627107fac5a842d6584ff0d
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP12] Historical H2502 manufacturer IFU mirrored on device.report — prior source P76
+URL: https://device.report/m/91cc6032d88734ec2f9d4e9b1543aaadd7e9190fba691abbffb4ee4fcb4c0481
+Accessed: 2026-10-11 local recovery of October 9 archived source/registry; FDA NEWA and HST additionally opened live via web
+Class: manufacturer manual mirror
+Used in: pages 23
+Supports / key record: Older H2502/HA2502 manual names 10 W bare and 20 W combined; revision conflicts with current official IFU.
+Limits: Historical document, lower retrieval authority than current manufacturer-hosted IFU; do not assign 20 W to all H2502 units.
+Local preservation: URL-only — source retained from October 9 notes; exact historical capture unavailable
+Status/recheck: archived exact-model evidence; original capture date is not a claim of current product availability.
+
+[RP04] Sadick and Harth, NEWA 12-week clinical/instrumental study — PMID 27351303
+URL: https://pubmed.ncbi.nlm.nih.gov/27351303/
+Accessed: 2026-10-11; live web returned only a sparse footer; used previously preserved PubMed abstract metadata.
+Class: peer-reviewed human / abstract metadata
+Used in: 24 evidence; 25 trial schedules
+Supports / key record: 47 enrolled; 45 completed; men/women; 3/week 4 weeks, then 2/week 8 weeks; Cutometer MPA 580 and SIAscope; significant mechanics/optical outcomes; mild brief erythema; no control; manufacturer affiliation.
+Limits: no unrestricted full text downloaded; abstract significance does not provide full effect-size estimates; SIAscope is not collagen biopsy.
+Local preservation: source_docs/PubMed_NEWA_HST_abstracts_2026-10-02.xml; prior 2026-10-02 capture; sha256 3b5521f369ff06e8a771afe1370eceda846d08ebc2fc993da33e827cb4ceef4c
+Status/recheck: abstract-based; original full text needed for exact additional technical passages.
+
+[RP05] Silk’n HST clinical paper — PMID 27910259
+URL: https://pubmed.ncbi.nlm.nih.gov/27910259/
+Accessed: 2026-10-11; live web returned only a sparse footer; used previously preserved PubMed abstract metadata.
+Class: peer-reviewed human / abstract metadata
+Used in: 24 evidence; 25 trial schedules
+Supports / key record: 33 enrolled; 30 completed; periorbital combination RF/LED; 21 alternate-day sessions/6 weeks and two maintenance sessions; 1.49 mean Fitzpatrick improvement; transient erythema and some edema; no sham.
+Limits: no unrestricted full text downloaded; abstract significance does not provide full effect-size estimates; SIAscope is not collagen biopsy.
+Local preservation: source_docs/PubMed_NEWA_HST_abstracts_2026-10-02.xml; prior 2026-10-02 capture; sha256 3b5521f369ff06e8a771afe1370eceda846d08ebc2fc993da33e827cb4ceef4c
+Status/recheck: abstract-based; original full text needed for exact additional technical passages.
+
+[RP06] Home-based wrinkle reduction — Shemer et al., JDD 2014; PMID 25607700
+URL: https://pubmed.ncbi.nlm.nih.gov/25607700/ ; https://jddonline.com/articles/home-based-wrinkle-reduction-using-a-novel-handheld-multisource-phase-controlled-radiofrequency-devi-S1545961614P1342X/
+Accessed: 2026-10-11; publisher/PubMed search metadata available; publisher open returned error.
+Class: peer-reviewed human / primary publisher metadata
+Used in: 24 study identity, phase-control and affiliation
+Supports: original home NEWA publication; EndyMed-affiliated author; same 69/62 cohort described in FDA review.
+Key record: 2014 Nov; J Drugs Dermatol 13(11):1342–1347.
+Limits: full-text 12 W / independent-polarity detail remains imported until passage is recovered; do not double count publication and regulatory study.
+Local preservation: URL-only — no lawful local full-text copy retrieved; bibliographic and support metadata preserved in this entry.
+Status/recheck: metadata/source identity recovered; full passage follow-up pending.
+
+[RP07] Electrosurgical methods and devices employing phase-controlled radiofrequency energy — US8206381B2
+URL: https://patents.google.com/patent/US8206381B2/en ; https://patentimages.storage.googleapis.com/06/9d/d6/02641bb3a483a5/US8206381.pdf
+Accessed: 2026-10-11; live page/PDF available, local download HTTP success.
+Class: primary intellectual property
+Used in: 24 geometry; 27 source access
+Supports: phase-control embodiments; EndyMed assignee; Daniel Lischinsky/Yoram Harth; priority 2006-01-17, grant 2012-06-26.
+Key record: 25-page issued patent, 12 claims, 15 drawing sheets.
+Limits: not marketed-device circuit verification, matched tissue-depth experiment, efficacy proof or legal-status certification.
+Local preservation: source_docs/conversation_intake_2026-10-11/US8206381B2_phase_control.pdf; PDF unchanged; capture 2026-10-11; sha256 3be1d60ae70100b6142ff40f201304ec5e94c1f5b450e92752330dbc41294ab8
+Status/recheck: preserved patent; no expiration/legal analysis conducted.
+
+[L01] Existing RF archive: README.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Topic map, numbering and current corpus
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: README.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L02] Existing RF archive: index.html
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Existing viewer DOCS structure and navigation
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: index.html; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L03] Existing RF archive: 11_home_rf_clinical_evidence_map.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Study comparison and corrected split-face bundle boundary
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: 11_home_rf_clinical_evidence_map.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L04] Existing RF archive: 19_rf_wattage_atlas.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Rated/measured/curve/input distinction and existing model rows
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: 19_rf_wattage_atlas.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L05] Existing RF archive: 21_submitted_research_and_source_register.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Prior sources and submission intake, distinct from current five files
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: 21_submitted_research_and_source_register.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L06] Existing RF archive: 22_ebay_legacy_and_generic_rf_value_tiers.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: October 9 marketplace notes; distinct listings from this intake
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: 22_ebay_legacy_and_generic_rf_value_tiers.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L07] Existing RF archive: 05_rf_device_selection_guide.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Current purchase routing
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: 05_rf_device_selection_guide.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L08] Existing RF archive: source_docs/README.md
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Local capture scope and licensed source preservation
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: source_docs/README.md; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L09] Existing RF archive: data/rf_power_sources_2026-10-09.json
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: navigation, crosslinks and reconciliation
+Supports: Prior model/manual regulatory registry and recovery status
+Limits: prior dates retained; local narrative is not new primary evidence.
+Local preservation: data/rf_power_sources_2026-10-09.json; pre-existing file
+Status/recheck: consulted; relevant navigation updated.
+
+[L10] Existing root README and index
+URL: local archive
+Accessed: 2026-10-11
+Class: local archive
+Used in: root entry links
+Supports: existing topic-card and reader navigation pattern.
+Limits: navigation only, not scientific evidence.
+Local preservation: ../README.md; ../index.html
+Status/recheck: existing structure preserved.
+
+[SEARCH] Source recovery attempts
+Accessed: 2026-10-11
+Queries: original NEWA publication; NEWA 12-week publication; Silk’n 10-week Mel C video; NEWA/Titan Reddit comparisons.
+Finding: primary NEWA bibliographic record located. Exact pasted owner-review URLs not recovered; broad search returned irrelevant results and a more precise video search returned no results.
+Limits: no assertion that missing videos/threads do not exist; no secondary results used as technical evidence; no current marketplace or gel prices claimed.
+Local preservation: query/result-status metadata here; no owner content newly copied.
+
+Change note: Added rendered pages 23–27 with all unique conversation text, model conflicts, current corded-only steering, phase-control evidence boundaries, schedule corrections and historical buying/review leads. Original verified power dataset was not modified.
+Baseline site audit before this pass: one existing error, paper-discovery.html references absent paper-discovery.js; zero warnings. RF intake changes are tested separately against this baseline.

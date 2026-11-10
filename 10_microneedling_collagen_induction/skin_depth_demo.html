@@ -406,7 +406,7 @@
         </p>
       </div>
       <aside class="hero-aside" aria-label="Evidence anchors">
-        <div class="metric"><strong>0.1-0.2</strong><span>mm cosmetic surface range often associated with very superficial needling.</span></div>
+        <div class="metric"><strong>0.1-0.2</strong><span>mm nominal low-setting example; not a safe-home cutoff.</span></div>
         <div class="metric"><strong>1.5</strong><span>mm depth evaluated in the SkinPen acne-scar clearance pathway.</span></div>
         <div class="metric"><strong>2.5</strong><span>mm upper demo limit for selected professional dermal protocols, not a home-use recommendation.</span></div>
       </aside>
@@ -421,7 +421,8 @@
             <div class="label" id="depthBand">superficial</div>
           </div>
           <label for="depthRange" class="sr-only">Needle depth in millimeters</label>
-          <input id="depthRange" type="range" min="0.1" max="2.5" value="0.25" step="0.05" />
+          <p id="depthBoundary"><b>Illustrative anatomy model:</b> a setting is not measured tissue penetration or proof of safe home use. For dark marks, start with the <a href="index.html#doc7">pigment and texture routine</a>; use the <a href="recovery_planner.html">recovery checklist</a> after professional treatment.</p>
+          <input aria-describedby="depthBoundary" id="depthRange" type="range" min="0.1" max="2.5" value="0.25" step="0.05" />
           <div class="range-labels"><span>0.1 mm</span><span>1.5 mm</span><span>2.5 mm</span></div>
           <h3>Common presets</h3>
           <div class="preset-grid" id="presetGrid"></div>
@@ -589,7 +590,7 @@
     const calloutText = document.getElementById('calloutText');
 
     const presets = [
-      {label:'Cosmetic surface', note:'0.20 mm', depth:0.20},
+      {label:'Low-setting example', note:'0.20 mm', depth:0.20},
       {label:'Light channeling', note:'0.50 mm', depth:0.50},
       {label:'Acne-scar pathway', note:'1.50 mm', depth:1.50},
       {label:'Deep professional', note:'2.50 mm', depth:2.50}
@@ -605,7 +606,7 @@
     ];
 
     const bands = [
-      {id:'surface', range:'0.1-0.2', min:0.1, max:0.2, text:'Surface cosmetic range. Best framed around transient smoothness, exfoliation feel, or product-spread experience rather than dermal remodeling.'},
+      {id:'surface', range:'0.1-0.2', min:0.1, max:0.2, text:'Illustrative low-setting band. Actual penetration may reach living epidermis; this is not a cosmetic or safe-home cutoff.'},
       {id:'shallow', range:'0.25-0.5', min:0.25, max:0.5, text:'Superficial channeling range. It may reach epidermal and very shallow dermal interfaces, with higher irritation and pigmentation risk than surface cosmetic use.'},
       {id:'scar', range:'0.75-1.5', min:0.75, max:1.5, text:'Professional dermal remodeling range. The strongest mainstream fit is atrophic facial acne scars with device-specific clearance and training context.'},
       {id:'deep', range:'2.0-2.5', min:2.0, max:2.5, text:'Selected professional depth range. Claims become highly site-, device-, and protocol-specific; this is not a general consumer target.'}
@@ -618,15 +619,15 @@
         return {
           band:'surface',
           label:'surface',
-          layer:'Stratum corneum to very superficial epidermal range',
+          layer:'Superficial skin; living epidermis may be reached',
           help:'Cosmetic texture/glow framing; not scar remodeling.',
-          evidence:'Cosmetic depth; medical treatment claims need device-specific evidence.',
-          safety:'Surface caution',
+          evidence:'No numeric safe-home/nonmedical cutoff is established; this band is illustrative.',
+          safety:'No safe-home cutoff',
           safetyClass:'',
           risk:'Main risk: irritation and pigment flare are still possible, especially with inflammation-prone or darker skin tones.',
           benefit:'This depth best fits cosmetic surface claims. It does not plausibly create the controlled dermal wound pattern used for acne-scar collagen induction.',
           callout:'Surface pass',
-          note:'Cosmetic range'
+          note:'Nominal setting only'
         };
       }
       if(depth <= 0.6){

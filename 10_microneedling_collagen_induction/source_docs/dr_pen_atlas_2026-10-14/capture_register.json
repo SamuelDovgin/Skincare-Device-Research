@@ -1,0 +1,396 @@
+[
+  {
+    "id": "DP01",
+    "url": "https://drpen.com/products/dr-pen",
+    "status": 200,
+    "file": "01-dr-pen.html",
+    "bytes": 82833,
+    "sha256": "0f4f7a01c77a08de22ad1ebfce22fdd220fa05500a6eba95535b21f6bdd33290",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP02",
+    "url": "https://drpen.com/products/bio-pen",
+    "status": 200,
+    "file": "02-bio-pen.html",
+    "bytes": 73215,
+    "sha256": "9f3c0a32f41b5679229306177071c85709b0f45dc256ef9ffe7be164a483735c",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP03",
+    "url": "https://drpen.com/products/hydra-pen",
+    "status": 200,
+    "file": "03-hydra-pen.html",
+    "bytes": 72160,
+    "sha256": "37779957ef63d090f2ace2ee99b5eb5f81a2de025ec6f2daaf5bd49dea7d188e",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP04",
+    "url": "https://drpen.com/dr-pen-m8-a6s-cartridge-update-important-product-notice",
+    "status": 200,
+    "file": "04-dr-pen-m8-a6s-cartridge-update-important-product-notice.html",
+    "bytes": 77742,
+    "sha256": "12ac1c5ef0fb1f251b8840f7f6fb43402f696d0dd1bf3464713c7523fef0a1a9",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP05",
+    "url": "https://drpen.com/dr-pen-m8-counterfeit-authentication-guide",
+    "status": 200,
+    "file": "05-dr-pen-m8-counterfeit-authentication-guide.html",
+    "bytes": 82846,
+    "sha256": "ffa2b1332b4cdf80364f61f6613a66cb4a22fce3c3e3c2b56a521208a2575807",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP06",
+    "url": "https://drpen.com/verify.php",
+    "status": 200,
+    "file": "06-verify.php.html",
+    "bytes": 54842,
+    "sha256": "fe4cc83589fb681fd7552b6c021c0123c305c6f8a7da4b1b5fb3c13a46a58f23",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP07",
+    "url": "https://www.drpenauthentic.com/",
+    "status": 200,
+    "file": "07-www.drpenauthentic.com.html",
+    "bytes": 90021,
+    "sha256": "0eef381b6da36a57e45667bf152dee5a9e01e702ea7b7ef2d44309e78b897a6a",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP08",
+    "url": "https://byall.com/download",
+    "status": 200,
+    "file": "08-download.html",
+    "bytes": 111850,
+    "sha256": "17253e5791d8c63cab3aec13941c525b0012b5689991dcd4f451435e4ab65294",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP09",
+    "url": "https://byall.com/dr-pen",
+    "status": 200,
+    "file": "09-dr-pen.html",
+    "bytes": 134021,
+    "sha256": "eb2f068406d4cfe17e83e1ba5fede0333263fdffb20857cd913a1bd215147df0",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP10",
+    "url": "https://byall.com/microneedling-pen/bio-series",
+    "status": 200,
+    "file": "10-bio-series.html",
+    "bytes": 126223,
+    "sha256": "6f788449ed8164743d720b78223fd1fad0194a753009d20bb8b96ec86e1f8c92",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP11",
+    "url": "https://byall.com/microneedling-pen/hydra-series",
+    "status": 200,
+    "file": "11-hydra-series.html",
+    "bytes": 127232,
+    "sha256": "5e98865d0c97b9b4dbf444c651ae9e3949c07cd7ec6b5f9a711c825a7a09161f",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP12",
+    "url": "https://gzekai.com/",
+    "status": 200,
+    "file": "12-gzekai.com.html",
+    "bytes": 130797,
+    "sha256": "62e5f87f10733391f76870ab2c95feac5b5029711a2feb826c7d8d27b639ec6a",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP13",
+    "url": "https://byall.com/",
+    "status": 200,
+    "file": "13-byall.com.html",
+    "bytes": 170086,
+    "sha256": "74fefafd966fb0a5ea0b0906aa4e0267037db1dfe835ab43639675c11a66b45b",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP14",
+    "url": "https://byallmedical.en.made-in-china.com/product-group/YMvTfZIjAlty/Dr-pen-catalog-1.html",
+    "status": 200,
+    "file": "14-Dr-pen-catalog-1.html.html",
+    "bytes": 207749,
+    "sha256": "366669eac2af67825381c69a666eeabbcaae51022591c4e9751937ef3ab49b90",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP15",
+    "url": "https://drpen.com/products/dr-pen/a6",
+    "status": 200,
+    "file": "15-a6.html",
+    "bytes": 84036,
+    "sha256": "111f93ab30027c7773ea0d0b36ac39722f956cb10da5b49aea15563461df1522",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP16",
+    "url": "https://drpen.com/products/dr-pen/a6s",
+    "status": 200,
+    "file": "16-a6s.html",
+    "bytes": 84248,
+    "sha256": "b9748c61c0b54516a0287034fe2290c5d1d39303d684baa10a392eaa3464d805",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP17",
+    "url": "https://drpen.com/products/dr-pen/a8s",
+    "status": 200,
+    "file": "17-a8s.html",
+    "bytes": 84158,
+    "sha256": "5f5205dbbc281bc832eaea5734df078fbdd111b8fe18d9c7d5156b712949f697",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP18",
+    "url": "https://drpen.com/products/dr-pen/a9-2",
+    "status": 200,
+    "file": "18-a9-2.html",
+    "bytes": 83750,
+    "sha256": "70234c73e21ddf219e498af2e74f7ea5e6f4e7e5e54014ba60f6518893a75e08",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP19",
+    "url": "https://drpen.com/products/dr-pen/a10",
+    "status": 200,
+    "file": "19-a10.html",
+    "bytes": 84168,
+    "sha256": "090fbcc07d409581e1a4650f6640c163f4ae7cbce5d3ed27124230f97d4e2d43",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP20",
+    "url": "https://drpen.com/products/dr-pen/a11",
+    "status": 200,
+    "file": "20-a11.html",
+    "bytes": 85374,
+    "sha256": "77457e201d18e2eeee483c242e18351980024b1c9dafed40522b3a050b61af35",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP21",
+    "url": "https://drpen.com/products/dr-pen/a20",
+    "status": 200,
+    "file": "21-a20.html",
+    "bytes": 85832,
+    "sha256": "fea23622c401b048422d142a74109804d9690bd1ecf3beba9b41c1a40a71f7bf",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP22",
+    "url": "https://drpen.com/products/dr-pen/m7s-2",
+    "status": 200,
+    "file": "22-m7s-2.html",
+    "bytes": 84172,
+    "sha256": "ee5fada98e5fc4a9a9113d646f4cddb46a996eb4f1bd402824d83f29d9205059",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP23",
+    "url": "https://drpen.com/products/dr-pen/m8",
+    "status": 200,
+    "file": "23-m8.html",
+    "bytes": 84013,
+    "sha256": "e9f571850af663ea1f658a7021f0f8a58f0fc4f0b59d9e7294ccb05be146bd70",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP24",
+    "url": "https://drpen.com/products/dr-pen/m8s-2",
+    "status": 200,
+    "file": "24-m8s-2.html",
+    "bytes": 84263,
+    "sha256": "adc75dfa64236549b07495deda89062300a76208c82e48ffeaf460c30757f10a",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP25",
+    "url": "https://drpen.com/products/dr-pen/m9",
+    "status": 200,
+    "file": "25-m9.html",
+    "bytes": 90075,
+    "sha256": "5eb4891697eb902504ca47ada1fdbe8c3b2f2f638d2ad1d7f331fbfe9b79e2f0",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP26",
+    "url": "https://drpen.com/products/dr-pen/mc9",
+    "status": 200,
+    "file": "26-mc9.html",
+    "bytes": 82546,
+    "sha256": "55c64fab2756785716175928004b5012da0caee4fdced3a6c1d123aa7b11f3cc",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP27",
+    "url": "https://drpen.com/products/dr-pen/h6",
+    "status": 200,
+    "file": "27-h6.html",
+    "bytes": 87927,
+    "sha256": "1c12efa0e714671719fd4d9150bb902788d5ba6a65739c4e49ed3d07d969fc4e",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP28",
+    "url": "https://drpen.com/products/dr-pen/q1s",
+    "status": 200,
+    "file": "28-q1s.html",
+    "bytes": 84158,
+    "sha256": "ef83fef3705b2f91711140c0468c6b32db65601b7f70ff7fa8d7505100341656",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP29",
+    "url": "https://byall.com/dr-pen/m8-max",
+    "status": 200,
+    "file": "29-m8-max.html",
+    "bytes": 105482,
+    "sha256": "9b680aabcab17ff0d744de21d6a4f824d733f060af613bb229649b1078a08356",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP30",
+    "url": "https://byall.com/dr-pen/mis20",
+    "status": 200,
+    "file": "30-mis20.html",
+    "bytes": 169956,
+    "sha256": "6d3f69ca31931dd1c8375251ef703f972abe11e8871bd451042b4a604d7bb93a",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP31",
+    "url": "https://byall.com/microneedling-pen/hydra-series/h2",
+    "status": 200,
+    "file": "31-h2.html",
+    "bytes": 172802,
+    "sha256": "55cfb30808575a8721e42b1dffc76c8209e4cc7e04d3ab6dc960cf06b6721302",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP32",
+    "url": "https://byall.com/microneedling-pen/hydra-series/h3",
+    "status": 200,
+    "file": "32-h3.html",
+    "bytes": 176819,
+    "sha256": "84fd0f625fb6d784ab21afb8799685dd1fd149ced52148e628b9ae2147bee8f5",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP33",
+    "url": "https://byall.com/microneedling-pen/hydra-series/h5",
+    "status": 200,
+    "file": "33-h5.html",
+    "bytes": 170498,
+    "sha256": "19c91ee1f1af6b9fead6e660e907f5fd8472884eece29afaf33cb6190cefafce",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP34",
+    "url": "https://byall.com/microneedling-pen/bio-series/q2",
+    "status": 200,
+    "file": "34-q2.html",
+    "bytes": 172483,
+    "sha256": "8192960b7d482e8436c788c211bad44816072129065d707ce64992c018c32e95",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP35",
+    "url": "https://byall.com/microneedling-pen/bio-series/t6",
+    "status": 200,
+    "file": "35-t6.html",
+    "bytes": 172863,
+    "sha256": "075bcc17ba778655eb6738cdf9ea7c5e4a0b44f2e422cc6d947ac670dd0db217",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP36",
+    "url": "https://byall.com/microneedling-pen/bio-series/bio4",
+    "status": 200,
+    "file": "36-bio4.html",
+    "bytes": 172487,
+    "sha256": "3407e83f385165d5ed42fac48f06d177c805c97a4c7d9f87a6b4d32a85877760",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP37",
+    "url": "https://cdn.lojasonlinectt.pt/usercontent/crioestetica/media/files/40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf",
+    "status": 200,
+    "file": "37-40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf",
+    "bytes": 126263,
+    "sha256": "f635fe88551c4be53fb7b58bbdc821ce335ef6e1e5cc98af42ba9b3fbc9f4ec9",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP38",
+    "url": "https://drpen.com/products/bio-pen/bio6",
+    "status": 200,
+    "file": "38-bio6.html",
+    "bytes": 84534,
+    "sha256": "0812ad6c1356ca5b6fe0d6b3b01d19c8c04aa456d2d8555ca3226edba3a8b8bd",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP39",
+    "url": "https://drpen.com/products/bio-pen/bio4-2",
+    "status": 200,
+    "file": "39-bio4-2.html",
+    "bytes": 84428,
+    "sha256": "6d8ccdcf9549d6fe37d2a18c51c4a659d09b6a953ddfd2888fd9d26668ef7bff",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP40",
+    "url": "https://drpen.com/products/bio-pen/t6",
+    "status": 200,
+    "file": "40-t6.html",
+    "bytes": 84891,
+    "sha256": "b859af9ba0bace183a7282e0e9dc09fdfb6258b21d77fefac45a3ee25928c5f3",
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP41",
+    "url": "https://m.media-amazon.com/images/I/71nC9jWShKL.pdf",
+    "status": 200,
+    "file": "kes-lvd-certificate-2024-model-list.pdf",
+    "sha256": "89f4a9845692a99c1a61504a8a2149005e41b6c03f180f69603b066dc53514f7",
+    "bytes": 150909,
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP42",
+    "url": "https://device.report/m/ff7aba0b6529d2623205b5686064195d99e418708e17ea1d3bd4b42d126de57b.pdf",
+    "status": "Web reference accessible; direct HTTP download blocked",
+    "file": null,
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP43",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230420.pdf",
+    "status": "Previously preserved primary FDA PDF reused",
+    "file": "../fda-k230420-dr-pen-microneedling-system.pdf",
+    "sha256": "4e44cff5045d718157d8722041eb1cc18f2554f55b0a95a3210aed6496db89d8",
+    "bytes": 3267854,
+    "accessed": "2026-10-14"
+  },
+  {
+    "id": "DP44",
+    "url": "https://drpen.net/cdn/shop/files/M8S_manual.pdf?v=6543814949741044850",
+    "status": "Previously preserved reseller-hosted PDF reused",
+    "file": "../self_session_2026-10-14/m8s-reseller-hosted-manual.pdf",
+    "sha256": "98c23b73ce8a0334304e118f369cfc5f21cc2138cbd80247e8434192ada55dfb",
+    "bytes": 6385899,
+    "accessed": "2026-10-14"
+  }
+]

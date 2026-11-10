@@ -1,0 +1,119 @@
+BLUE-LIGHT ACNE RESEARCH RESOURCE LOG
+Access date: 2026-10-11 (America/Chicago)
+Used in: doc8, How much blue light is necessary to be efficacious?
+Source IDs match source numbers 1–9 in doc8. S10/S11 provide task/archive context.
+Discovery-only pages: mirrored SEC March-2012 filing, manual mirrors, review searches; primary sources above determine conclusions. An initial mistyped PMC3335119 URL returned a browser check and supplied no evidence.
+
+[S01] Tria Positively Clear Instructions for Use — BL2
+URL: https://www.eirberg.is/Attachment/GenericFile?attachmentId=755
+Accessed: 2026-10-11
+Class: official product
+Used in: Practical answer, specs, calculation boundary, follow-up
+Supports/key record: 415 nm; five-minute continuously moving treatment per guide area, once every 24 h. Forearm test and 24 h observation; eye, heat and persistent-redness warnings.
+Limits: Irradiance and illuminated footprint absent. The label’s 70% two-week claim comes from a physician-used prescription version.
+Local preservation: blue_light_source_docs/tria-positively-clear-BL2-instructions.pdf; captured 2026-10-11; sha256 a89fb10ccb4d4652973c3822d482b4cc6816908bcfb7caf01322033b20b48f87.
+Status/recheck: Downloaded via urllib; web extraction endpoint failed.
+
+[S02] Tria Beauty 2012 Form S-1 — Skin Perfecting Blue Light
+URL: https://www.sec.gov/Archives/edgar/data/1498824/000119312512027676/d257857ds1.htm
+Accessed: 2026-10-11
+Class: official product
+Used in: Specs, conditional arithmetic
+Supports/key record: Historical manufacturer report: 400 mW/cm2 at 415 nm.
+Limits: Not a BL2 measurement; no exact-unit calibration. March 2012 mirror was a discovery lead; canonical 2012 SEC filing verified independently.
+Local preservation: URL-only — no lawful local copy available; brief support note retained here.
+Status/recheck: Live through web tool; URL-only.
+
+[S03] FDA Tria Sapphire — K160821
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf16/K160821.pdf
+Accessed: 2026-10-11
+Class: primary regulatory
+Used in: Specs
+Supports/key record: 2016-06-15 clearance; OTC inflammatory acne; ATS-1 OTC predicate. 60-person usability study; key parameter equivalence statement.
+Limits: No numeric irradiance; usability is not an acne efficacy trial. Does not independently establish exact BL2 output.
+Local preservation: URL-only — no lawful local copy available; brief support note retained here.
+Status/recheck: Web tool read five-page PDF; direct download failed with 404.
+
+[S04] Wheeland and Koreck 2012 — PMID 22808306 / PMC3366451
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC3366451/
+Accessed: 2026-10-11
+Class: peer-reviewed human
+Used in: Evidence, calculations, follow-up
+Supports/key record: Open-label n=32; twice daily sweeping for 8 weeks; ~2 vs ~29 J/cm2/day. Week-8 median inflammatory-lesion reductions 46% vs 60%. Optional extra 12 J/cm2 early; one transient hyperpigmentation event.
+Limits: No sham; older device; optional spot exposure complicates inference. Sponsor supplied skin-care products.
+Local preservation: Bibliographic/abstract metadata in blue_light_source_docs/study-bibliography-2026-10-11.json; full text URL-only — no lawful local copy available.
+Status/recheck: Live web full text; metadata in bibliography. Europe PMC full-text XML unavailable (500); no redistribution of publisher full text.
+
+[S05] Ash et al. 2015 — PMID 25594129 / DOI 10.3109/14764172.2015.1007064
+URL: https://pubmed.ncbi.nlm.nih.gov/25594129/
+Accessed: 2026-10-11
+Class: peer-reviewed human
+Used in: Evidence
+Supports/key record: Randomized n=41 (26 treatment, 15 control); blue plus proprietary creams; week-12 inflammatory lesions -50.02% versus +2.45%.
+Limits: No isolation of light contribution. Primary abstract available; 17.6 J/cm2 alternate-day regimen cross-checked in S07. Author affiliation: Dezac Group.
+Local preservation: Bibliographic/abstract metadata in blue_light_source_docs/study-bibliography-2026-10-11.json; full text URL-only — no lawful local copy available.
+Status/recheck: Live abstract; metadata in bibliography. URL-only full text; no lawful local copy available.
+
+[S06] Papageorgiou et al. 2000 — PMID 10809858 / DOI 10.1046/j.1365-2133.2000.03481.x
+URL: https://pubmed.ncbi.nlm.nih.gov/10809858/
+Accessed: 2026-10-11
+Class: peer-reviewed human
+Used in: Evidence
+Supports/key record: Randomized n=107, four groups; 15 min/day for 12 weeks. Combined 415/660 nm arm: 76% mean inflammatory-lesion improvement.
+Limits: Combination outcome is not blue-only. 4.3 J/cm2 blue component from S07; primary abstract does not give fluence.
+Local preservation: Bibliographic/abstract metadata in blue_light_source_docs/study-bibliography-2026-10-11.json; full text URL-only — no lawful local copy available.
+Status/recheck: PubMed search extract accessible; initial open empty. Metadata in bibliography; URL-only full text — no lawful local copy available.
+
+[S07] Ershadi and Barbieri 2025 — DOI 10.1001/jamadermatol.2025.0019 / PMID 40042878
+URL: https://jamanetwork.com/journals/jamadermatology/fullarticle/2830694
+Accessed: 2026-10-11
+Class: secondary review
+Used in: Evidence, time-to-result
+Supports/key record: Six RCTs, 216 participants; heterogeneous devices/protocols. Table confirms 17.6 J/cm2 Ash, 4.3 blue Papageorgiou, and 0.91 blue plus red Kwon protocols.
+Limits: Optimal dose unresolved; combined regimens cannot define blue-only minimum. Consulting conflicts disclosed by Barbieri outside the submitted work.
+Local preservation: Bibliographic/abstract metadata in blue_light_source_docs/study-bibliography-2026-10-11.json; full text URL-only — no lawful local copy available.
+Status/recheck: Publisher full text read; PMC access intermittent. Metadata in bibliography; URL-only publisher text — no lawful local copy available.
+
+[S08] AccessGUDID Positively Clear — DI B5863386
+URL: https://accessgudid.nlm.nih.gov/devices/B5863386
+Accessed: 2026-10-11
+Class: primary regulatory
+Used in: Model identity
+Supports/key record: BL2 device record; Korea variant descriptor.
+Limits: Identification only; no irradiance or efficacy measurement. Cartridge-free identity supplied by user, not established by numeric output data.
+Local preservation: URL-only — no lawful local copy available; brief support note retained here.
+Status/recheck: Live search extract; URL-only.
+
+[S09] Li et al. 2023 — PMC10315449 / DOI 10.1111/srt.13401
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10315449/
+Accessed: 2026-10-11
+Class: peer-reviewed human
+Used in: Pigmentation limit
+Supports/key record: Broad 400–520 nm, 50 mW/cm2 source; 20–80 J/cm2 experimental exposures; pigmentation effects observed.
+Limits: Different source, body/site and exposure conditions; no BL2 risk estimate or safe threshold. No conflicts declared.
+Local preservation: URL-only — no lawful local copy available; brief support note retained here.
+Status/recheck: Live source extract; URL-only — no lawful local copy preserved.
+
+[S10] User-pasted prior Tria blue-light research — 2026-10-11
+URL: Local attachment/repository
+Accessed: 2026-10-11
+Class: local archive
+Used in: Scope and corrections
+Supports/key record: Requested duration per spot and clinical outcomes; supplied BL2 identification and prior research summary.
+Limits: Prior assistant prose is a research lead, not independent evidence. Its 3 x 3 cm suggestion was not adopted as a BL2 treatment-guide dimension.
+Local preservation: blue_light_source_docs/user-supplied-tria-blue-light-notes-2026-10-11.txt; captured 2026-10-11; sha256 372c7c708e1222d0bd2ab35a0f2e2868fb6654dbeb6e7894ea6782668bf7adcd.
+Status/recheck: User attachment preserved.
+
+[S11] Local LED topic and archive routing — 2026-10-11
+URL: Local attachment/repository
+Accessed: 2026-10-11
+Class: local archive
+Used in: Integration
+Supports/key record: Read root/topic README, root/topic index, AGENTS and related red/NIR scope.
+Limits: Red/NIR doses are not blue-light acne evidence. Existing paper-discovery missing script is outside this section.
+Local preservation: Local archive: README.md, index.html, 04_red_light_therapy_handheld/README.md and index.html; existing repository originals.
+Status/recheck: Existing archive files retained in repository; no duplicate capture.
+
+CHANGE NOTE — 2026-10-11
+Added a separate blue-light acne section inside the LED topic. Retained BL2 five-minute moving protocol; conditional 400 mW/cm2 arithmetic is explicitly historical. No universal minimum or stationary BL2 dose claimed.
+Metadata checksum: 7a9f5788d1e39d17a397227772b33baa933c53befd8a58b97d8cdf25bf61deb1

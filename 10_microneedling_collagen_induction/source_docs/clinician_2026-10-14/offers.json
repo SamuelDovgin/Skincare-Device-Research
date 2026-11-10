@@ -1,0 +1,201 @@
+{
+  "date": "2026-10-14",
+  "scope": "public seller price/availability claims, not authorization or fulfillment verification",
+  "offers": [
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "a20_store_product.json",
+      "title": "Dr. Pen A20 Advanced Microneedling Pen for Professionals",
+      "currency": "USD",
+      "price_min_cents": 59900,
+      "price_max_cents": 59900,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_cents": 59900,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "a6s_official_product.json",
+      "title": "Dr. Pen A6S Microneedling Pen with 16-pin Cartridges 10 pcs",
+      "currency": "USD",
+      "price_min_cents": 19990,
+      "price_max_cents": 19990,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_cents": 19990,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "m8_official_product.json",
+      "title": "Dr. Pen M8 Professional Microneedling Pen for Home Use",
+      "currency": "USD",
+      "price_min_cents": 10990,
+      "price_max_cents": 10990,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_cents": 10990,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "m8s_cartridges_product.json",
+      "title": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges",
+      "currency": "USD",
+      "price_min_cents": 4990,
+      "price_max_cents": 18990,
+      "variants": [
+        {
+          "title": "12pins / 10pcs",
+          "price_cents": 4990,
+          "available": true
+        },
+        {
+          "title": "12pins / 20pcs",
+          "price_cents": 8990,
+          "available": true
+        },
+        {
+          "title": "12pins / 30pcs",
+          "price_cents": 12490,
+          "available": true
+        },
+        {
+          "title": "12pins / 50pcs",
+          "price_cents": 18990,
+          "available": true
+        },
+        {
+          "title": "18pins / 10pcs",
+          "price_cents": 4990,
+          "available": true
+        },
+        {
+          "title": "18pins / 20pcs",
+          "price_cents": 8990,
+          "available": true
+        },
+        {
+          "title": "18pins / 30pcs",
+          "price_cents": 12490,
+          "available": true
+        },
+        {
+          "title": "18pins / 50pcs",
+          "price_cents": 18990,
+          "available": true
+        },
+        {
+          "title": "36pins / 10pcs",
+          "price_cents": 4990,
+          "available": true
+        },
+        {
+          "title": "36pins / 20pcs",
+          "price_cents": 8990,
+          "available": true
+        },
+        {
+          "title": "36pins / 30pcs",
+          "price_cents": 12490,
+          "available": true
+        },
+        {
+          "title": "36pins / 50pcs",
+          "price_cents": 18990,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 10pcs",
+          "price_cents": 4990,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 20pcs",
+          "price_cents": 8990,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 30pcs",
+          "price_cents": 12490,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 50pcs",
+          "price_cents": 18990,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "m8s_direct_product.json",
+      "title": "Dr. pen Ultima M8S Microneedling Pen",
+      "currency": "USD",
+      "price_min_cents": 8950,
+      "price_max_cents": 8950,
+      "variants": [
+        {
+          "title": "US PLUG",
+          "price_cents": 8950,
+          "available": true
+        },
+        {
+          "title": "UK PLUG",
+          "price_cents": 8950,
+          "available": true
+        },
+        {
+          "title": "AU PLUG",
+          "price_cents": 8950,
+          "available": true
+        },
+        {
+          "title": "EU PLUG",
+          "price_cents": 8950,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "m8s_official_product.json",
+      "title": "Dr. Pen M8S Microneedling Pen",
+      "currency": "USD",
+      "price_min_cents": 16900,
+      "price_max_cents": 16900,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_cents": 16900,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture_date": "2026-10-14",
+      "capture_file": "m8s_store_product.json",
+      "title": "Dr. Pen M8S Microneedling Pen",
+      "currency": "USD",
+      "price_min_cents": 29900,
+      "price_max_cents": 29900,
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_cents": 29900,
+          "available": true
+        }
+      ]
+    }
+  ]
+}

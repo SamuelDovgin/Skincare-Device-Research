@@ -1,0 +1,148 @@
+[
+  {
+    "key": "medicube_booster_pro",
+    "url": "https://medicube.us/products/age-r-booster-pro",
+    "resolved_url": "https://medicube.us/products/age-r-booster-pro",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/medicube_booster_pro.html",
+    "sha256": "53d20fdb986edcb9f7ccfa3483fc33cae6155aedbdf7675ad59dcbf44aa4c725",
+    "bytes": 1046181,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "medicube_pdrn_gel",
+    "url": "https://medicube.us/products/pdrn-booster-gel",
+    "resolved_url": "https://medicube.us/products/pdrn-booster-gel",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/medicube_pdrn_gel.html",
+    "sha256": "bfb53ba469a2d6174bcacfe852491ee2290feb8b947dc1012e7b1bbcaab13d70",
+    "bytes": 705630,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "cosrx_snail96",
+    "url": "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence",
+    "resolved_url": "https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/cosrx_snail96.html",
+    "sha256": "d0a389b3a41557927c4523090596832f8af08564c37de53ef1e868b642e0b90d",
+    "bytes": 1524350,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "rohto_premium",
+    "url": "https://jp.rohto.com/en/hadalabo/gokujun-premium-lotion/",
+    "resolved_url": "https://jp.rohto.com/en/hadalabo/gokujun-premium-lotion/",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/rohto_premium.html",
+    "sha256": "6a9289de79e31991424084fe1e426cc7d28659720490e2df24bcf6f6faf34209",
+    "bytes": 69316,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "iunik_serum",
+    "url": "https://www.iunik.com/products/beta-glucan-power-moisture-serum",
+    "resolved_url": "https://www.iunik.com/products/beta-glucan-power-moisture-serum",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/iunik_serum.html",
+    "sha256": "80fcd2b160520368a186b4f7fc40b1ab7d0490862bad8274711d2c70e2624de6",
+    "bytes": 821594,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "iunik_formula",
+    "url": "https://www.iunik.com/products/beta-glucan-barrier-routine",
+    "resolved_url": "https://www.iunik.com/products/beta-glucan-barrier-routine",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/iunik_formula.html",
+    "sha256": "20e669ca6a3306f8c531d531d0396ba448e52d8bb9ba3fbff12da2f28076d493",
+    "bytes": 711005,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "ordinary_ha",
+    "url": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+    "resolved_url": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/ordinary_ha.html",
+    "sha256": "3d33cb5064b17ae98d5932a2fd59ba319896f45824e72e447d9f48b5602c2956",
+    "bytes": 432378,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "aveeno_oat_gel",
+    "url": "https://www.aveeno.com/products/calm-restore-oat-gel-moisturizer-sensitive-skin",
+    "resolved_url": "https://www.aveeno.com/products/calm-restore-oat-gel-moisturizer-sensitive-skin",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/aveeno_oat_gel.html",
+    "sha256": "27cdbf270f32166f99d19b3b0f3859b544897c3e00a2f3fee4a4c744140288eb",
+    "bytes": 754166,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "vanicream_daily",
+    "url": "https://www.vanicream.com/product/vanicream-daily-facial-moisturizer",
+    "resolved_url": "https://www.vanicream.com/product/vanicream-daily-facial-moisturizer",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/vanicream_daily.html",
+    "sha256": "1581cb9203dcf4eebd3ff45de5e23db5559d9d03e9d88decfb8c1e36b4b1453d",
+    "bytes": 158471,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "nuface_aqua",
+    "url": "https://www.mynuface.com/products/nuface-hydrating-aqua-gel",
+    "resolved_url": "https://www.mynuface.com/products/nuface-hydrating-aqua-gel",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/nuface_aqua.html",
+    "sha256": "c6fe7fdbb48af527226d1c3657743bded911e4d6f96abc01017e68670885e4be",
+    "bytes": 460937,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "skinceuticals_ha",
+    "url": "https://www.skinceuticals.com/skincare/hyaluronic-acid-serums/hyaluronic-acid-intensifier-multi-glycan/S122.html",
+    "error": "HTTP Error 403: Forbidden",
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "aad_dry_skin",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "resolved_url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/aad_dry_skin.html",
+    "sha256": "2a8f79412967eadd23163d7691cabbfadd8470e25a82745118e03bc87337e918",
+    "bytes": 154340,
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "cosrx_6peptide",
+    "url": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum-bundle",
+    "resolved_url": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum-bundle",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/cosrx_6peptide.html",
+    "bytes": 1529121,
+    "sha256": "b1b6080f013b4ef1d83887ed95f4eb01802ffff05f5977f9e7418fefee8e94a5",
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "gg_hydration_station",
+    "url": "https://geekandgorgeous.us/products/hydration-station",
+    "resolved_url": "https://geekandgorgeous.us/products/hydration-station",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/gg_hydration_station.html",
+    "bytes": 282713,
+    "sha256": "3ea482ee16699bbc58ee6b80dd69b797a88ef763390edef387a62a5b64f891a6",
+    "captured": "2026-10-12"
+  },
+  {
+    "key": "axisy_pdrn_toner",
+    "url": "https://www.axis-y.com/products/triple-pdrn-gel-toner",
+    "resolved_url": "https://www.axis-y.com/products/triple-pdrn-gel-toner",
+    "http_status": 200,
+    "path": "23_skincare_penetration_technologies/source_docs/hydration_base_2026-10-12/axisy_pdrn_toner.html",
+    "bytes": 504659,
+    "sha256": "82131c781dfd27c213ff2884968d4113b85835319d54679341562262c0a258a6",
+    "captured": "2026-10-12"
+  }
+]

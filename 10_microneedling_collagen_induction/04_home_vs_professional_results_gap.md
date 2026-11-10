@@ -1,6 +1,9 @@
 # Home vs Professional Results Gap
 
-*Compiled 2026-07-06. This is research orientation, not medical advice. Confidence legend: verified / limited claim / inference.*
+> **Scope update, October 14:** this topic now includes an MD-directed operator training and sourcing guide, including physician self-treatment at home. Consumer-use cautions below describe the evidence/labeling distinction, not a judgment of a physician's competence. Use the [clinical workflow](index.html#doc7), [procurement guide](index.html#doc8) and [glide chapter](index.html#doc11) for this professional context.
+
+
+*Compiled 2026-07-06; home-depth boundary corrected 2026-10-14. This is research orientation, not medical advice. Confidence legend: verified / limited claim / inference.*
 
 ## 0. Bottom line
 
@@ -39,7 +42,7 @@ The intuitive mistake is to think repeated superficial rolling adds up to one pr
 
 | Depth | Tissue effect | Result ceiling |
 |---|---|---|
-| 0.1-0.2 mm | Mostly stratum corneum/superficial epidermal interaction | Glow, exfoliation, transient plumpness, product feel |
+| 0.1-0.2 mm | Actual penetration varies; may reach living epidermis | Glow, exfoliation, transient plumpness, product feel |
 | 0.25-0.5 mm | Superficial microchannels; may reach living epidermal layers depending on design/pressure | Higher irritation/contamination risk; still weak for true atrophic acne-scar remodeling |
 | Up to 1.5 mm | Dermal acne-scar treatment depth used in SkinPen De Novo study | Clinician-level treatment; modest but real acne-scar evidence |
 | 2.0-2.5 mm | Deeper setting on some Rx devices/areas | Only where a device/study/provider protocol supports it |
@@ -62,7 +65,7 @@ A scar is a dermal architecture problem. The collagen bands and contour changes 
 - transient plumping/glow from mild irritation and hydration;
 - superficial texture feel;
 - ritualized serum application, if actives are gentle and barrier is intact;
-- occasional appearance maintenance with 0.2 mm cosmetic tools if the user is low-risk.
+- appearance claims from sellers of short-needle tools; no safe-home classification can be inferred from length alone.
 
 ### Weak or unsafe as a home goal
 
@@ -74,18 +77,18 @@ A scar is a dermal architecture problem. The collagen bands and contour changes 
 - use with PRP, exosomes, "stem cell" serums, topical anesthetics, or drug products outside clinician care;
 - RF microneedling at home.
 
-## 6. Minimum safety boundary if someone ignores the warning and uses a home cosmetic roller
+## 6. Home-use limitations
 
 This is **harm reduction for superficial cosmetic tools**, not an endorsement of DIY medical microneedling.
 
 | Rule | Reason |
 |---|---|
-| Keep it superficial: 0.2-0.25 mm cosmetic tools are the boundary this archive treats as plausibly home-use; avoid 0.5-1.0 mm scar-treatment chasing | FDA has not authorized OTC medical microneedling; deeper tools raise bleeding/infection/PIH/scarring risk |
+| Do not use a 0.2-0.25 mm marking as a safe-home cutoff; actual penetration and intended claims matter; avoid invasive self-treatment | FDA has not authorized OTC medical microneedling; deeper tools raise bleeding/infection/PIH/scarring risk |
 | Single user only; never share | Blood/fluid exposure risk |
 | Replace heads often; discard bent/blunt/rusty needles | Blunt needles tear rather than puncture cleanly |
 | Do not roll over active acne, cold sores, rash, eczema/psoriasis flare, sunburn, cuts, tattoos, or suspicious lesions | Infection, viral spread, scarring, pigment change |
 | Avoid retinoids, acids, benzoyl peroxide, exfoliants, fragrances, vitamin C, and unknown serums around use | Fresh microchannels increase sting/allergy/irritation risk; FDA does not authorize topical delivery |
-| No bleeding endpoint at home | Bleeding means medical-depth injury |
+| Do not chase bleeding at home | Bleeding indicates injury; its absence does not prove living skin was avoided |
 | Stop for lasting redness, swelling, heat, pain, pustules, crusting, tracks, darkening, lightening, or lines | These are complication signals, not "purging" |
 
 ## 7. Professional result expectations

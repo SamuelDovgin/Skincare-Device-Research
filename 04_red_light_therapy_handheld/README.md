@@ -2,6 +2,10 @@
 
 Research into handheld red light therapy devices for **hands, back pain, and carpal tunnel** — targeting ~5W LEDs with classic red (660nm) + near-infrared (850nm) wavelengths.
 
+## Blue light for inflammatory acne
+
+[How much blue light is necessary to be efficacious?](index.html#doc8) adds the Tria Positively Clear BL2 regimen, studied doses and outcomes, and conditional dose-to-time arithmetic. Blue-light acne is a separate endpoint from the red/NIR pain and whole-body PBM research. Sources: [preservation manifest](../markdown-viewer.html?file=04_red_light_therapy_handheld/blue_light_source_docs/README.md) and [research log](blue_light_source_docs/research_resource_log_2026-10-11.txt).
+
 ## Contents
 - The topic viewer includes an [FDA-reported events panel](index.html#maude) for the OHS light-based wrinkle-reduction lane. It is a reported-event signal, not an incidence rate or causal safety ranking.
 - **[Localized PBM evidence and N-of-1 protocol](index.html#doc7)** — the missing hands/carpal-tunnel/pain lane: conflicting meta-analyses, sham-controlled nulls, a direct home-use trial, panel-to-probe translation limits, and a measurement-led personal audit.

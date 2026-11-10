@@ -1,14 +1,17 @@
 # Selection and Safety Protocol
 
-*Compiled 2026-07-06. This is research orientation, not medical advice. Confidence legend: verified / limited claim / inference.*
+> **Scope update, October 14:** this topic now includes an MD-directed operator training and sourcing guide, including physician self-treatment at home. Consumer-use cautions below describe the evidence/labeling distinction, not a judgment of a physician's competence. Use the [clinical workflow](index.html#doc7), [procurement guide](index.html#doc8) and [glide chapter](index.html#doc11) for this professional context.
+
+
+*Compiled 2026-07-06; home-depth boundary corrected 2026-10-14. This is research orientation, not medical advice. Confidence legend: verified / limited claim / inference.*
 
 ## 0. Bottom line
 
 For this archive, the default recommendation is:
 
-1. **Acne scars or real wrinkle/scar remodeling:** choose a qualified provider using an FDA-authorized prescription device. Do not DIY.
+1. **Acne scars or real wrinkle/scar remodeling:** use a qualified operator and a documented exact-device protocol; the MD-directed workflow is in [operator training](index.html#doc7).
 2. **Pigment/PIH/dark marks:** do not lead with microneedling. Lead with sunscreen and pigment topicals; use procedures only with a pigment-risk plan.
-3. **Superficial glow/product feel:** microneedling is optional and usually not necessary. If used, keep it superficial, sterile, single-user, and non-bloody.
+3. **Superficial glow/product feel:** prefer non-needling skincare. A short needle setting or absence of blood does not prove non-invasive cosmetic use.
 4. **RF microneedling:** professional only. FDA says RF microneedling devices should not be used at home.
 
 ## 1. Why this page exists
@@ -77,7 +80,7 @@ This is not an exhaustive medical screen. It is a reason to stop self-triaging a
 
 ### For superficial cosmetic home use
 
-This archive's conservative boundary is **0.2-0.25 mm cosmetic use only**, single-user, no bleeding, no active disease, no strong actives around use. Anything deeper should be treated as a medical procedure.
+There is **no verified numeric home-safe cutoff**. Actual penetration, anatomy, design, force and intended claims determine the cosmetic/medical boundary; a 0.2 mm marking does not establish that living skin is avoided. For physician self-treatment, the [operator workflow](index.html#doc7) governs setup, technique and follow-up; choose a pigment regimen according to diagnosis rather than a numerical home-use cutoff.
 
 ## 6. Post-treatment / stop rules
 
@@ -104,7 +107,7 @@ Contact a clinician promptly for:
 | Cleanser | Gentle, non-exfoliating |
 | Moisturizer | Bland barrier support; follow provider instructions |
 | Sunscreen | Mandatory once skin can tolerate it; pigment risk depends heavily on UV/visible light exposure |
-| Actives | Pause retinoids, acids, benzoyl peroxide, strong vitamin C, fragrance, and exfoliants until healed or cleared by provider |
+| Actives | Pause retinoids, acids, benzoyl peroxide, strong vitamin C, fragrance, and exfoliants until healed and cleared by provider |
 | Makeup | Avoid until the provider's window has passed and skin is closed/calmed |
 | Occlusion | Do not trap heat or irritation after fresh procedure unless clinician-directed |
 | Swimming/sauna/sweating | Avoid while channels are fresh and irritation is active |
@@ -117,8 +120,8 @@ Do not interpret "product absorption" as a reason to apply stronger actives. Fre
 |---|---|
 | You have acne scars and can afford a provider | Book consult; prioritize FDA-authorized Rx device, scar-subtype plan, PIH prevention, and 3-6 session expectations |
 | You have mild texture, no scars, and sensitive/pigment-prone skin | Skip needling; use retinoid/azelaic/niacinamide/tinted SPF and consider LED/barrier work |
-| You own a 0.2 mm roller | Treat as cosmetic exfoliation only; do not chase bleeding or scars |
-| You own a 0.5-1.0 mm stamp | Do not use for facial scar treatment at home; the risk/benefit is poor |
+| You own a 0.2 mm roller | Do not assume a 0.2 mm label means non-invasive or appropriate for pigment; prefer non-needling care |
+| You own a 0.5-1.0 mm stamp | Nominal markings alone do not establish performance; MD-directed treatment needs exact-model labeling, traceability and anatomical assessment |
 | A product says "FDA facility" | Ask for device K-number and indication; facility language is not clearance |
 | A med spa offers RF microneedling cheap | Ask provider license/training, exact device, indication, depth/energy plan, complication plan; avoid discount-driven deep heat |
 | You are considering RF microneedling at home | Do not buy/use. FDA says these devices should not be used at home. |

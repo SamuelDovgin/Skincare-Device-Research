@@ -1,5 +1,7 @@
 # Home radiofrequency clinical evidence map
 
+> **October 11 NEWA / Silk’n reconciliation:** [Detailed evidence comparison](index.html#doc24) explains the same NEWA cohort in the 2014 paper and FDA review, HST 33 enrolled versus 30 completers, and instrument proxies. [Schedule comparison](index.html#doc25) separates six-week HST trial results from its ten-week consumer routine.
+
 > **October 2 collagen update:** [The collagen synthesis](index.html#doc16) separates human collagen-specific endpoints from thickness, elasticity, wrinkle photos and animal histology, and adds 2025 Vx2 mechanism work plus 2026 professional RCT/translational studies. The [current tier list](index.html#doc10) is an explicit editorial recommendation, not a measured head-to-head efficacy order.
 
 > **2026-10-01 research update:** The new extraction adds the 2025YA-MAN ACE/Jmoon controlled bundle trial, rechecks the 2022split-face hardware and adds professional 2.45/40.68 MHz research. The 2022study combined RF+red light+gel and did not show between-side hydration/elasticity superiority. Exact current retail SKU transfer remains unresolved. Read the [expanded market/value census](index.html#doc12), [frequency, temperature and clinical research](index.html#doc13), and [searchable device comparison](rf_market_explorer.html).

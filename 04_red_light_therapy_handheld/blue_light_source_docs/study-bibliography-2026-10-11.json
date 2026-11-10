@@ -1,0 +1,771 @@
+[
+  {
+    "id": "22808306",
+    "source": "MED",
+    "pmid": "22808306",
+    "pmcid": "PMC3366451",
+    "fullTextIdList": {
+      "fullTextId": [
+        "PMC3366451"
+      ]
+    },
+    "title": "Safety and Effectiveness of a New Blue Light Device for the Self-treatment of Mild-to-moderate Acne.",
+    "authorString": "Wheeland RG, Koreck A.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Wheeland RG",
+          "lastName": "Wheeland",
+          "firstName": "Ronald G",
+          "initials": "RG",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Dermatology, University of Missouri, Columbia, Missouri"
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Koreck A",
+          "lastName": "Koreck",
+          "firstName": "Andrea",
+          "initials": "A",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Dermatology and Allergology, University of Szeged, Hungary"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics",
+        "recommended_reviews"
+      ]
+    },
+    "journalInfo": {
+      "issue": "5",
+      "volume": "5",
+      "journalIssueId": 1950052,
+      "dateOfPublication": "2012 May",
+      "monthOfPublication": 5,
+      "yearOfPublication": 2012,
+      "journal": {
+        "medlineAbbreviation": "J Clin Aesthet Dermatol",
+        "title": "The Journal of clinical and aesthetic dermatology",
+        "essn": "2689-9175",
+        "issn": "1941-2789",
+        "isoabbreviation": "J Clin Aesthet Dermatol",
+        "nlmid": "101518173"
+      },
+      "printPublicationDate": "2012-05-01"
+    },
+    "pubYear": "2012",
+    "pageInfo": "25-31",
+    "abstractText": "<h4>Objective</h4>To assess the safety and effectiveness of treating acne for eight weeks using a new blue light device at a dose of ˜2J/cm(2)/day (representing typical full-face treatment) or ˜29J/cm(2)/day (representing the typical dose after localized spot treatment of acne).<h4>Design</h4>Prospective, single-center, open-label study evaluating two levels of blue light in each subject.<h4>Setting</h4>Subjects were recruited from the local community for self-treatment at home.<h4>Participants</h4>Thirty-two subjects with mild or moderate facial acne vulgaris.<h4>Measurements</h4>Inflammatory lesion count; number, severity, and redness of flares; improvement in skin characteristics (overall appearance, clarity, radiance, tone, texture, and smoothness); tolerability; subject satisfaction.<h4>Results</h4>The blue light treatment was associated with significant reductions from baseline in inflammatory lesion count as early as Week 1 with ˜29J/cm(2)/day and Week 3 with ˜2J/cm(2)/day (P≤ 0.01). It was also associated with significant reductions in the number, severity, and redness of flares and with improvements in the skin's appearance, clarity, radiance, tone, texture, and smoothness. Overall, 53 percent of subjects considered the treatment much gentler than traditional acne treatments and 61 percent were satisfied. Three adverse events were probably related to treatment-minimal transient skin dryness (2) and minimal transient hyperpigmentation (1).<h4>Conclusion</h4>The blue light treatment is effective and well tolerated, offering rapid, gentle, and convenient treatment of inflammatory acne. The blue light device offers a valuable alternative to antibiotics and potentially irritating topical treatments and can also be used adjunctively to complement other therapies.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3366451"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3366451?pdf=render"
+        }
+      ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 12,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2012-08-23",
+    "dateOfCreation": "2012-07-19",
+    "dateOfRevision": "2021-10-21",
+    "firstPublicationDate": "2012-05-01",
+    "firstIndexDate": "2012-07-19",
+    "fullTextReceivedDate": "2025-02-02",
+    "hasEvaluations": "N"
+  },
+  {
+    "id": "25594129",
+    "source": "MED",
+    "pmid": "25594129",
+    "doi": "10.3109/14764172.2015.1007064",
+    "title": "A randomized controlled study for the treatment of acne vulgaris using high-intensity 414 nm solid state diode arrays.",
+    "authorString": "Ash C, Harrison A, Drew S, Whittall R.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Ash C",
+          "lastName": "Ash",
+          "firstName": "Caerwyn",
+          "initials": "C",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "The Dezac Group Ltd , Cheltenham , UK."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Harrison A",
+          "lastName": "Harrison",
+          "firstName": "Anna",
+          "initials": "A"
+        },
+        {
+          "fullName": "Drew S",
+          "lastName": "Drew",
+          "firstName": "Samantha",
+          "initials": "S"
+        },
+        {
+          "fullName": "Whittall R",
+          "lastName": "Whittall",
+          "firstName": "Rebecca",
+          "initials": "R"
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics"
+      ]
+    },
+    "journalInfo": {
+      "issue": "4",
+      "volume": "17",
+      "journalIssueId": 2332235,
+      "dateOfPublication": "2015 ",
+      "monthOfPublication": 0,
+      "yearOfPublication": 2015,
+      "journal": {
+        "medlineAbbreviation": "J Cosmet Laser Ther",
+        "title": "Journal of cosmetic and laser therapy : official publication of the European Society for Laser Dermatology",
+        "essn": "1476-4180",
+        "issn": "1476-4172",
+        "isoabbreviation": "J Cosmet Laser Ther",
+        "nlmid": "101136419"
+      },
+      "printPublicationDate": "2015-01-01"
+    },
+    "pubYear": "2015",
+    "pageInfo": "170-176",
+    "abstractText": "The treatment of acne vulgaris poses a challenge to the dermatologist, and the disease causes emotional anxiety for the patient. The treatment of acne vulgaris may be well-suited to home-use applications, where sufferers may be too embarrassed to seek medical treatment. This randomized controlled study is designed to quantify the effectiveness of using a blue light device in a therapy combined with proprietary creams, in the investigation of a self-treatment regimen. A total of 41 adults with mild-to-moderate facial inflammatory acne were recruited. The subjects were randomly assigned to combination blue light therapy (n = 26) or control (n = 15). Photography was used for qualitative assessment of lesion counts, at weeks 1, 2, 4, 8, and 12. All subjects in the treatment cohort achieved a reduction in their inflammatory lesion counts after 12 weeks. The mean inflammatory lesion counts reduced by 50.02% in the treatment cohort, and increased by 2.45% in the control cohort. The reduction in inflammatory lesions was typically observable at week-3, and maximal between weeks 8 and 12. The treatment is free of pain and side-effects. The blue light device offers a valuable alternative to antibiotics and potentially irritating topical treatments. Blue light phototherapy, using a narrow-band LED light source, appears to be a safe and effective additional therapy for mild to moderate acne.",
+    "affiliation": "The Dezac Group Ltd , Cheltenham , UK.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print-Electronic",
+    "pubTypeList": {
+      "pubType": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    },
+    "meshHeadingList": {
+      "meshHeading": [
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Humans"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Acne Vulgaris",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "TH",
+                "qualifierName": "therapy"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Salicylic Acid",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "TU",
+                "qualifierName": "therapeutic use"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Glycolates",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "TU",
+                "qualifierName": "therapeutic use"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Lactic Acid",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "TU",
+                "qualifierName": "therapeutic use"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Keratolytic Agents",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "AD",
+                "qualifierName": "administration & dosage"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "TU",
+                "qualifierName": "therapeutic use"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Combined Modality Therapy"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Cosmetic Techniques"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Phototherapy",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "IS",
+                "qualifierName": "instrumentation"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Severity of Illness Index"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Double-Blind Method"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Adolescent"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Adult"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Middle Aged"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Female"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Male"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Young Adult"
+        }
+      ]
+    },
+    "keywordList": {
+      "keyword": [
+        "Acne vulgaris",
+        "Rct",
+        "Led",
+        "Light-emitting Diodes",
+        "Photorejuvenation"
+      ]
+    },
+    "chemicalList": {
+      "chemical": [
+        {
+          "name": "Glycolates",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Keratolytic Agents",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Salicylic Acid",
+          "registryNumber": "O414PZ4LPZ"
+        },
+        {
+          "name": "Lactic Acid",
+          "registryNumber": "33X04XA5AT"
+        },
+        {
+          "name": "glycolic acid",
+          "registryNumber": "0WT12SX38S"
+        }
+      ]
+    },
+    "subsetList": {
+      "subset": [
+        {
+          "code": "IM",
+          "name": "Index Medicus"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3109/14764172.2015.1007064"
+        }
+      ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 28,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2016-05-12",
+    "dateOfCreation": "2015-01-17",
+    "dateOfRevision": "2016-11-25",
+    "electronicPublicationDate": "2015-02-20",
+    "firstPublicationDate": "2015-02-20",
+    "firstIndexDate": "2015-01-17",
+    "hasEvaluations": "N"
+  },
+  {
+    "id": "10809858",
+    "source": "MED",
+    "pmid": "10809858",
+    "doi": "10.1046/j.1365-2133.2000.03481.x",
+    "title": "Phototherapy with blue (415 nm) and red (660 nm) light in the treatment of acne vulgaris.",
+    "authorString": "Papageorgiou P, Katsambas A, Chu A.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Papageorgiou P",
+          "lastName": "Papageorgiou",
+          "firstName": "P",
+          "initials": "P",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Unit of Dermatology, Imperial College of Science, Technology and Medicine, Hammersmith Hospital, DuCane Road, London W12 0NN, U.K."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Katsambas A",
+          "lastName": "Katsambas",
+          "firstName": "A",
+          "initials": "A"
+        },
+        {
+          "fullName": "Chu A",
+          "lastName": "Chu",
+          "firstName": "A",
+          "initials": "A"
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "wikipedia"
+      ]
+    },
+    "journalInfo": {
+      "issue": "5",
+      "volume": "142",
+      "journalIssueId": 1028223,
+      "dateOfPublication": "2000 May",
+      "monthOfPublication": 5,
+      "yearOfPublication": 2000,
+      "journal": {
+        "medlineAbbreviation": "Br J Dermatol",
+        "title": "The British journal of dermatology",
+        "essn": "1365-2133",
+        "issn": "0007-0963",
+        "nlmid": "0004041",
+        "isoabbreviation": "Br J Dermatol"
+      },
+      "printPublicationDate": "2000-05-01"
+    },
+    "pubYear": "2000",
+    "pageInfo": "973-978",
+    "abstractText": "In this study we have evaluated the use of blue light (peak at 415 nm) and a mixed blue and red light (peaks at 415 and 660 nm) in the treatment of acne vulgaris. One hundred and seven patients with mild to moderate acne vulgaris were randomized into four treatment groups: blue light, mixed blue and red light, cool white light and 5% benzoyl peroxide cream. Subjects in the phototherapy groups used portable light sources and irradiation was carried out daily for 15 min. Comparative assessment between the three light sources was made in an observer-blinded fashion, but this could not be achieved for the use of benzoyl peroxide. Assessments were performed every 4 weeks. After 12 weeks of active treatment a mean improvement of 76% (95% confidence interval 66-87) in inflammatory lesions was achieved by the combined blue-red light phototherapy; this was significantly superior to that achieved by blue light (at weeks 4 and 8 but not week 12), benzoyl peroxide (at weeks 8 and 12) or white light (at each assessment). The final mean improvement in comedones by using blue-red light was 58% (95% confidence interval 45-71), again better than that achieved by the other active treatments used, although the differences did not reach significant levels. We have found that phototherapy with mixed blue-red light, probably by combining antibacterial and anti-inflammatory action, is an effective means of treating acne vulgaris of mild to moderate severity, with no significant short-term adverse effects.",
+    "affiliation": "Unit of Dermatology, Imperial College of Science, Technology and Medicine, Hammersmith Hospital, DuCane Road, London W12 0NN, U.K.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+      "pubType": [
+        "Clinical Trial",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ]
+    },
+    "meshHeadingList": {
+      "meshHeading": [
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Humans"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Acne Vulgaris",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "TH",
+                "qualifierName": "therapy"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Benzoyl Peroxide",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "AE",
+                "qualifierName": "adverse effects"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "TU",
+                "qualifierName": "therapeutic use"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Dermatologic Agents",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "AE",
+                "qualifierName": "adverse effects"
+              },
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "TU",
+                "qualifierName": "therapeutic use"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Treatment Outcome"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Phototherapy",
+          "meshQualifierList": {
+            "meshQualifier": [
+              {
+                "majorTopic_YN": "N",
+                "abbreviation": "AE",
+                "qualifierName": "adverse effects"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "abbreviation": "MT",
+                "qualifierName": "methods"
+              }
+            ]
+          }
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Single-Blind Method"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Adolescent"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Adult"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Middle Aged"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Female"
+        },
+        {
+          "majorTopic_YN": "N",
+          "descriptorName": "Male"
+        }
+      ]
+    },
+    "chemicalList": {
+      "chemical": [
+        {
+          "name": "Dermatologic Agents",
+          "registryNumber": "0"
+        },
+        {
+          "name": "Benzoyl Peroxide",
+          "registryNumber": "W9WZN9A0GM"
+        }
+      ]
+    },
+    "subsetList": {
+      "subset": [
+        {
+          "code": "IM",
+          "name": "Index Medicus"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1046/j.1365-2133.2000.03481.x"
+        }
+      ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 227,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCompletion": "2000-06-29",
+    "dateOfCreation": "2000-05-16",
+    "dateOfRevision": "2022-03-16",
+    "firstPublicationDate": "2000-05-01",
+    "firstIndexDate": "2008-01-29",
+    "hasEvaluations": "N"
+  },
+  {
+    "id": "40042878",
+    "source": "MED",
+    "pmid": "40042878",
+    "pmcid": "PMC11883593",
+    "fullTextIdList": {
+      "fullTextId": [
+        "PMC11883593"
+      ]
+    },
+    "doi": "10.1001/jamadermatol.2025.0019",
+    "title": "At-Home LED Devices for the Treatment of Acne Vulgaris: A Systematic Review and Meta-Analysis.",
+    "authorString": "Ershadi S, Barbieri JS.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Ershadi S",
+          "lastName": "Ershadi",
+          "firstName": "Sherry",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Dermatology, Brigham and Women's Hospital, Boston, Massachusetts."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Barbieri JS",
+          "lastName": "Barbieri",
+          "firstName": "John S",
+          "initials": "JS",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Dermatology, Brigham and Women's Hospital, Boston, Massachusetts."
+              },
+              {
+                "affiliation": "Associate Editor, JAMA Dermatology."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "dataLinksTagsList": {
+      "dataLinkstag": [
+        "altmetrics"
+      ]
+    },
+    "journalInfo": {
+      "issue": "5",
+      "volume": "161",
+      "journalIssueId": 3945208,
+      "dateOfPublication": "2025 May",
+      "monthOfPublication": 5,
+      "yearOfPublication": 2025,
+      "journal": {
+        "medlineAbbreviation": "JAMA Dermatol",
+        "title": "JAMA dermatology",
+        "essn": "2168-6084",
+        "issn": "2168-6068",
+        "nlmid": "101589530",
+        "isoabbreviation": "JAMA Dermatol"
+      },
+      "printPublicationDate": "2025-05-01"
+    },
+    "pubYear": "2025",
+    "pageInfo": "552-555",
+    "affiliation": "Department of Dermatology, Brigham and Women's Hospital, Boston, Massachusetts.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubModel": "Print",
+    "pubTypeList": {
+      "pubType": [
+        "research-article",
+        "Journal Article"
+      ]
+    },
+    "subsetList": {
+      "subset": [
+        {
+          "code": "IM",
+          "name": "Index Medicus"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1001/jamadermatol.2025.0019"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC11883593"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1001/jamadermatol.2025.0019"
+        }
+      ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 1,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "Y",
+    "hasLabsLinks": "Y",
+    "hasData": "Y",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2025-03-05",
+    "dateOfRevision": "2026-03-06",
+    "firstPublicationDate": "2025-05-01",
+    "firstIndexDate": "2025-03-06",
+    "fullTextReceivedDate": "2026-03-05",
+    "embargoDate": "2026-03-05",
+    "hasEvaluations": "N"
+  }
+]

@@ -1,5 +1,7 @@
 # RF Device Quick Selection Guide
 
+> **Corded-only used-device comparison, October 11:** [Silk’n / NEWA model atlas](index.html#doc23) and [historical listings](index.html#doc26) apply the explicit no-battery preference. Historical $40 Silk’n / $90–100 NEWA judgments are distinct from the broader current-device shortlist below.
+
 > **Thermage-at-home purchase:** [Focused home guide](index.html#doc18) · [delivery-feature visualizer](rf_spec_fit_visualizer.html#home-thermage). CurrentBody is the practical first shortlist; original wired NEWA is the direct clinical anchor, conditional on availability and support.
 
 *Updated October 2, 2026. Goal-first device research, not individual medical clearance. Read the [efficacy-informed tier list](index.html#doc10) and [collagen specification synthesis](index.html#doc16) for evidence and linked sources.*

@@ -1,0 +1,65 @@
+{
+  "compiled": "2026-10-11",
+  "timezone": "America/Chicago",
+  "scope": "All five supplied RF text exports; organize without deleting originals",
+  "total_bytes": 196696,
+  "unique_exports": 4,
+  "sources": [
+    {
+      "id": "RFI01",
+      "title": "Initial Silk’n / NEWA comparison, FDA findings and model-atlas introduction",
+      "attachment_id": "5b4e1499-cfc9-4c75-af4b-fd3629f87a90",
+      "local": "source_docs/conversation_intake_2026-10-11/RFI01_submitted_conversation.txt",
+      "bytes": 15924,
+      "lines": 487,
+      "sha256": "41977222b9792c640a2aa72a8d38300fbd7b55eaee25b73b894a2a5cb54298a2",
+      "source_class": "user-supplied conversation export",
+      "verification_status": "Preserved; individual claims require primary evidence"
+    },
+    {
+      "id": "RFI02",
+      "title": "Model atlas, other RF families, NEWA SKUs, reviews and four listings",
+      "attachment_id": "3434d80e-a6e8-4958-97bb-1658b35940f2",
+      "local": "source_docs/conversation_intake_2026-10-11/RFI02_submitted_conversation.txt",
+      "bytes": 42439,
+      "lines": 1379,
+      "sha256": "89564ff72d22c795faf11905d7a81b01da87539dba3393ede34ea95a8a97f609",
+      "source_class": "user-supplied conversation export",
+      "verification_status": "Preserved; individual claims require primary evidence"
+    },
+    {
+      "id": "RFI03",
+      "title": "Owner reports, four listings, geometry, timing and weekly-workload correction",
+      "attachment_id": "f43ad333-86a6-44af-b35e-0be84bf2c963",
+      "local": "source_docs/conversation_intake_2026-10-11/RFI03_submitted_conversation.txt",
+      "bytes": 41233,
+      "lines": 1260,
+      "sha256": "f0dd1ac0da4187b7a1e646a5519957d8db210e8e17a91551283b4e9a6fc6da2e",
+      "source_class": "user-supplied conversation export",
+      "verification_status": "Preserved; individual claims require primary evidence"
+    },
+    {
+      "id": "RFI04",
+      "title": "Listings, patent/company connection, trial protocols and deeper research review",
+      "attachment_id": "78569df0-f118-4e20-94b7-4c771410dfa7",
+      "local": "source_docs/conversation_intake_2026-10-11/RFI04_submitted_conversation.txt",
+      "bytes": 48550,
+      "lines": 1471,
+      "sha256": "8fd3e0fee08d8b97e562bc7bd5c435efc38db11b958e185d73a5468b8681df66",
+      "source_class": "user-supplied conversation export",
+      "verification_status": "Preserved; individual claims require primary evidence"
+    },
+    {
+      "id": "RFI05",
+      "title": "Duplicate of the listings, geometry and deeper research export",
+      "attachment_id": "956be6b3-2412-41a3-b55b-f3df8c4683bd",
+      "local": "source_docs/conversation_intake_2026-10-11/RFI05_submitted_conversation.txt",
+      "bytes": 48550,
+      "lines": 1471,
+      "sha256": "8fd3e0fee08d8b97e562bc7bd5c435efc38db11b958e185d73a5468b8681df66",
+      "source_class": "user-supplied conversation export",
+      "verification_status": "Preserved; individual claims require primary evidence",
+      "duplicate_of": "RFI04"
+    }
+  ]
+}

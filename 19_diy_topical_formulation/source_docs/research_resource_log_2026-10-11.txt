@@ -1,0 +1,216 @@
+Vitamin C / glycerin / Booster research recovery log
+Access date: 2026-10-11, America/Chicago
+Decision: preserve same default finished mass and 20% w/w; select 5% glycerin texture trial. Sufficient Booster glide and post-Air Shot suitability unverified.
+Reader page: 19_diy_topical_formulation/index.html#doc8
+Source map: recipe S01-S03; selection/comparators S04-S08; friction S09-S10; pH S02-S03/S11; preservation S12.
+No full copyrighted articles or product pages redistributed. Short original support notes retained.
+
+[S01] Medicube Booster Pro official FAQ
+URL: https://medicube.us/products/age-r-booster-pro
+Accessed: 2026-10-11
+Class: official product
+Used in: Order / device decision
+Supports / key record / finding: Air Shot before skincare on clean dry skin; vitamins may cause stronger irritation; start basic skincare and lowest intensity.
+Limits: No exact four-ingredient DIY compatibility, friction, pH or microbial validation.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S02] Saved Vitamin C recipe scaler
+URL: local:19_diy_topical_formulation/vitamin_c_recipe_scaler.html
+Accessed: 2026-10-11
+Class: local archive
+Used in: Recipe / pH
+Supports / key record / finding: Default starting water 15.84 g, 20% finished LAA-equivalent w/w, pH target 3.30, aqueous pKa 4.17; derived LAA 3.986905 g, soda 0.226041 g.
+Limits: Model assumes ideal acid/base behavior, complete CO2 release and negligible evaporation. Final volume unknown.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S03] Lotioncrafter Vegetable Glycerin SDS, 2019-04-08
+URL: https://cdn.shopify.com/s/files/1/0026/8317/5001/files/sds_glycerin_20190408.pdf?200=
+Accessed: 2026-10-11
+Class: official product
+Used in: Mass / pH
+Supports / key record / finding: CAS 56-81-5; water soluble; specific gravity ~1.26; neat viscosity 1410 mPa s at 20 C; pH unavailable. Browser PDF accessible; direct downloads with and without query returned 404.
+Limits: Historical SDS not user lot COA. Neat viscosity cannot be applied to dilute serum.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S04] Lotioncrafter Vegetable Glycerin formulation guide
+URL: https://lotioncrafter.com/products/glycerin-vegetable
+Accessed: 2026-10-11
+Class: official product
+Used in: 5% selection
+Supports / key record / finding: Recommended usage 2-5%; humectant/solvent/emollient; vegetable source. Vendor change notice dated 2026-04-27.
+Limits: 5% selected at upper supplier-guidance boundary as trial; not a device glide optimum.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S05] Lotioncrafter DIY C&E with Ferulic Acid
+URL: https://lotioncrafter.com/blogs/facial-care/diy-c-e-with-ferulic-acid
+Accessed: 2026-10-11
+Class: official product
+Used in: Serum comparison
+Supports / key record / finding: 15% LAA, 3% glycerin, 10% propylene glycol, 20% ethoxydiglycol, 0.1% HA and other ingredients; measured pH 3.0-3.5; HA contributes consistency.
+Limits: Supplier formulation, not independent glide study; cannot remove coingredients and preserve performance.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S06] Paula Choice C15, retrieved IL439v2; older listing redirected
+URL: https://www.paulaschoice.co.uk/vitamin-c-15-super-booster/m8080.html
+Accessed: 2026-10-11
+Class: official product
+Used in: Serum comparison
+Supports / key record / finding: Current retrieved ingredient list includes 15% LAA, dipropylene glycol, propanediol, glycerin, solvents and emulsifiers. Earlier search-index snippet included a polymer; full open of m97770 redirected and did not retain that polymer, so article was corrected to current listing.
+Limits: No disclosed glycerin concentration or Booster friction endpoint; regional/formula variants.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S07] Geek & Gorgeous C-Glow
+URL: https://geekandgorgeous.us/products/c-glow
+Accessed: 2026-10-11
+Class: official product
+Used in: Serum comparison
+Supports / key record / finding: 15% LAA; water-light manufacturer texture description; glycols and modified PEG/PPG/polybutylene glycol glycerin ingredient.
+Limits: Modified ingredient not plain glycerin. No sustained device glide result.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S08] Medicube PDRN Booster Gel
+URL: https://medicube.us/products/pdrn-booster-gel
+Accessed: 2026-10-11
+Class: official product
+Used in: Serum comparison
+Supports / key record / finding: Manufacturer claims smooth beauty-device glide; glycerin plus carbomer and acrylate crosspolymer in INCI.
+Limits: Undisclosed glycerin percentage; commercial finished gel claim does not transfer to acid/water/glycerin.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S09] Sivamani et al. 2003; PMID 14641879; DOI 10.1034/j.1600-0846.2003.00034.x
+URL: https://pubmed.ncbi.nlm.nih.gov/14641879/
+Accessed: 2026-10-11
+Class: peer-reviewed human
+Used in: Friction counterexample
+Supports / key record / finding: Volar forearm skin tribology; glycerin increased friction and decreased electrical impedance. Publisher abstract also consulted: https://onlinelibrary.wiley.com/doi/10.1034/j.1600-0846.2003.00034.x .
+Limits: No wet Booster head / acidic serum experiment; exact sample/concentration not extracted from accessible abstract; funding not established.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S10] Korponyai et al.; DOI 10.2340/00015555-2493
+URL: https://www.medicaljournals.se/acta/content/html/10.2340/00015555-2493
+Accessed: 2026-10-11
+Class: peer-reviewed human
+Used in: 5% / friction
+Supports / key record / finding: 12 volunteers age 50-60, dry upper-arm skin; 5% glycerol + 5% xylitol in 0.4% Carbopol gel twice daily 14 days; increased hydration and friction, reduced TEWL. Measurements 6 h after final treatment.
+Limits: Does not isolate glycerol, immediate wet sliding or device/acid use. Funding/adverse-event assessment not used.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S11] Pinnell et al. 2001; PMID 11207686
+URL: https://pubmed.ncbi.nlm.nih.gov/11207686/
+Accessed: 2026-10-11
+Class: mechanism/preclinical
+Used in: pH
+Supports / key record / finding: Pig-skin LAA absorption; pH below 3.5 important; concentration response up to 20%.
+Limits: Not post-Air Shot human safety, not this solvent/bicarbonate formulation.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S12] FDA Microbiological Safety and Cosmetics
+URL: https://www.fda.gov/cosmetics/potential-contaminants-cosmetics/microbiological-safety-and-cosmetics
+Accessed: 2026-10-11
+Class: primary regulatory
+Used in: Preservation
+Supports / key record / finding: Water, raw materials, packaging and handling contamination routes.
+Limits: No validation that 5% glycerin or this pH preserves a homemade batch.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S13] Medicube Booster Gel Serum
+URL: https://medicube.us/products/age-r-booster-gel-serum
+Accessed: 2026-10-11
+Class: official product
+Used in: Supporting comparison lead
+Supports / key record / finding: First direct open failed; official search extract listed propanediol, glycerin and multiple polymers; separate PDRN Gel open used for definitive comparison.
+Limits: No concentration, matched DIY comparison or validated glide threshold.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S14] Sigma/Merck glycerol product 104095
+URL: https://www.sigmaaldrich.com/US/en/product/mm/104095
+Accessed: 2026-10-11
+Class: official product
+Used in: pH lead only
+Supports / key record / finding: Search index reported aqueous pH 5.5-8.0; subsequent opened text did not expose pH field.
+Limits: Not used as exact grade specification or mixture pH prediction. Dilution/method/grade matters.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S15] Medicube FAQ test page
+URL: https://medicube.us/pages/faq-test
+Accessed: 2026-10-11
+Class: official product
+Used in: Exploratory lead only
+Supports / key record / finding: Page opened; no vitamin wording recovered. Main Booster Pro FAQ used.
+Limits: No additional chemistry or safety inference.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S16] Alternate storefront Booster Pro page
+URL: https://shopmedicube.us/products/age-r-booster-pro
+Accessed: 2026-10-11
+Class: marketing/consumer
+Used in: Exploratory lead only
+Supports / key record / finding: Page wording matched general dry-skin order and vitamin caution. Rechecked all consequential device statements on medicube.us.
+Limits: Alternate domain not relied on to establish authenticity or exact DIY suitability.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S17] Paula Choice C15 US / UK paths
+URL: https://www.paulaschoice.com/c15-brightening-super-booster/808.html
+Accessed: 2026-10-11
+Class: official product
+Used in: Texture lead only
+Supports / key record / finding: Official search showed consumer reviews discussing thinness and grip. Also consulted older US /resist-c15-super-booster/777.html and UK /vitamin-c-15-super-booster/8080.html.
+Limits: Reviews not used for technical glide or concentration conclusions. Current UK full INCI used instead.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S18] SkinCeuticals C E Ferulic official regional pages
+URL: https://www.skinceuticals.com/skincare/vitamin-c-serums/c-e-ferulic-with-15-l-ascorbic-acid/S17.html
+Accessed: 2026-10-11
+Class: official product
+Used in: Exploratory comparator only
+Supports / key record / finding: Search showed reformulation/currentness differences and UK Daily Duo ingredient list including glycerin and glycol. UK lead: https://www.skinceuticals.co.uk/en_GB/daily-duo-c-e-ferulic-h.a.-intensifier-for-normal-dry-and-mature-skin/5051858773283.html .
+Limits: Not used to assign glycerin amount, stability or Booster glide; C15 and complete supplier formula suffice.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S19] Nanomaterials 2020;10:2323
+URL: https://www.mdpi.com/2079-4991/10/11/2323
+Accessed: 2026-10-11
+Class: mechanism/preclinical
+Used in: Friction discovery lead
+Supports / key record / finding: Direct journal open failed; search PDF extract discussed glycerol and higher skin friction. Used to find primary human studies S09/S10.
+Limits: No unverified concentration-specific claim carried into recipe.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[S20] Unrelated PMID opened by mistake: 12823418
+URL: https://pubmed.ncbi.nlm.nih.gov/12823418/
+Accessed: 2026-10-11
+Class: mechanism/preclinical
+Used in: Excluded
+Supports / key record / finding: Actual title Magnetically suspended centrifugal blood pump with an axially levitated motor; excluded immediately after verification.
+Limits: Not a skin or glycerin source and supports no conclusion.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.
+
+[L01] Local archive context
+URL: local:README.md; index.html; 19_diy_topical_formulation/README.md; index.html; source_docs/README.md; 08_vitamin_c_serums/03_diy_vitamin_c_protocol.md; 23_skincare_penetration_technologies/04_ingredient_fit.md
+Accessed: 2026-10-11
+Class: local archive
+Used in: Scope / navigation / baseline
+Supports / key record / finding: Existing LAA recipe, pH and preservation caveats; penetration evidence distinguishes device/formula endpoints.
+Limits: Past archive research not substituted for current official compatibility or direct glide tests.
+Local preservation: existing local archive (local entries); otherwise URL-only — no lawful local copy available or obtainable; original bibliographic/support notes in this log.
+Status/recheck: local or browser-readable on access date unless failure/redirect stated above; recheck volatile product formula before use.

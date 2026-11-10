@@ -1,0 +1,207 @@
+{
+  "date": "2026-10-14",
+  "viewports": [
+    {
+      "width": 1440,
+      "page_errors": [],
+      "planner_gates_passed": 27,
+      "citations_work": true
+    },
+    {
+      "width": 390,
+      "page_errors": [],
+      "planner_gates_passed": 27,
+      "citations_work": true
+    }
+  ],
+  "checks": [
+    {
+      "scheme": "served",
+      "width": 1440,
+      "id": "doc6",
+      "heading": "FDA indication matrix and provider verification checklist",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 1440,
+      "id": "doc7",
+      "heading": "Microneedling for dark marks and texture: the complete patient routine",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 1440,
+      "id": "doc8",
+      "heading": "Recommended devices and a linked product kit",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 1440,
+      "id": "doc9",
+      "heading": "Actives and routines for pigmentation, dark marks, and texture",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 1440,
+      "id": "doc10",
+      "heading": "Reddit, textbooks, and training guides: what to keep and what to correct",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 1440,
+      "id": "doc6",
+      "heading": "FDA indication matrix and provider verification checklist",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 1440,
+      "id": "doc7",
+      "heading": "Microneedling for dark marks and texture: the complete patient routine",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 1440,
+      "id": "doc8",
+      "heading": "Recommended devices and a linked product kit",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 1440,
+      "id": "doc9",
+      "heading": "Actives and routines for pigmentation, dark marks, and texture",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 1440,
+      "id": "doc10",
+      "heading": "Reddit, textbooks, and training guides: what to keep and what to correct",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 390,
+      "id": "doc6",
+      "heading": "FDA indication matrix and provider verification checklist",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 390,
+      "id": "doc7",
+      "heading": "Microneedling for dark marks and texture: the complete patient routine",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 390,
+      "id": "doc8",
+      "heading": "Recommended devices and a linked product kit",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 390,
+      "id": "doc9",
+      "heading": "Actives and routines for pigmentation, dark marks, and texture",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "served",
+      "width": 390,
+      "id": "doc10",
+      "heading": "Reddit, textbooks, and training guides: what to keep and what to correct",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 390,
+      "id": "doc6",
+      "heading": "FDA indication matrix and provider verification checklist",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 390,
+      "id": "doc7",
+      "heading": "Microneedling for dark marks and texture: the complete patient routine",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 390,
+      "id": "doc8",
+      "heading": "Recommended devices and a linked product kit",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 390,
+      "id": "doc9",
+      "heading": "Actives and routines for pigmentation, dark marks, and texture",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    },
+    {
+      "scheme": "disk",
+      "width": 390,
+      "id": "doc10",
+      "heading": "Reddit, textbooks, and training guides: what to keep and what to correct",
+      "rendered": true,
+      "no_visible_markdown": true,
+      "no_page_overflow": true
+    }
+  ],
+  "screenshots": [
+    "../source_docs/qa_2026-10-14/guide-desktop.png",
+    "../source_docs/qa_2026-10-14/guide-mobile.png",
+    "../source_docs/qa_2026-10-14/planner-desktop.png",
+    "../source_docs/qa_2026-10-14/planner-mobile.png"
+  ],
+  "preexisting_whole_site_errors": 9,
+  "homepage_route_passed": true
+}

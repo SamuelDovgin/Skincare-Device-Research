@@ -451,6 +451,15 @@
       "date": "2026-08-24",
       "sha256": "246cb6108abafb9d409279c122b3b7c9046f04510b4c247d78121deaece488a2"
     },
+    "04_red_light_therapy_handheld/08_blue_light_acne_dose_and_tria_treatment_time.md": {
+      "title": "How much blue light is necessary to be efficacious?",
+      "topic": "04 — Handheld Red Light Therapy (RLT) Devices",
+      "href": "markdown-viewer.html?file=04_red_light_therapy_handheld/08_blue_light_acne_dose_and_tria_treatment_time.md",
+      "timestamp": 1791752463,
+      "status": "Added",
+      "date": "2026-10-11",
+      "sha256": "b94227cd2a27b182ed8a7f4cb7a5175da222c99b59348a1fa673fcb00afd2c2a"
+    },
     "05_market_patent_intelligence/01_overview.md": {
       "title": "01 — Overview & Key Takeaways",
       "topic": "Market & Patent Intelligence",
@@ -617,10 +626,10 @@
       "title": "RF Device Quick Selection Guide",
       "topic": "Radio Frequency Skin Tightening",
       "href": "07_radio_frequency_skin_tightening/index.html#doc5",
-      "timestamp": 1790986988,
+      "timestamp": 1791752702,
       "status": "Updated",
-      "date": "2026-10-02",
-      "sha256": "fd26407013d992d15bb00fc8b72b93fd97ad7a4fddd8481e4ce195411b17e400"
+      "date": "2026-10-11",
+      "sha256": "e067d608f90f1205a273bb09d59a879d11a1396b132277e33a3be86876a8f4c9"
     },
     "07_radio_frequency_skin_tightening/06_thermage_vs_everything_comparison.md": {
       "title": "Thermage versus home RF: what is actually comparable?",
@@ -662,19 +671,19 @@
       "title": "RF Product Lineup and Efficacy-Informed Tier List",
       "topic": "Radio Frequency Skin Tightening",
       "href": "07_radio_frequency_skin_tightening/index.html#doc10",
-      "timestamp": 1790986988,
+      "timestamp": 1791752702,
       "status": "Updated",
-      "date": "2026-10-02",
-      "sha256": "14a08e48fe4b92b8ea9030619b1e951e0866c7bda02efaf6f90f62644a3db050"
+      "date": "2026-10-11",
+      "sha256": "0d6aae76d4f689895d6bbe7cdb92407953602b59b462766cc957f374a17e76a5"
     },
     "07_radio_frequency_skin_tightening/11_home_rf_clinical_evidence_map.md": {
       "title": "Home radiofrequency clinical evidence map",
       "topic": "Radio Frequency Skin Tightening",
       "href": "07_radio_frequency_skin_tightening/index.html#doc11",
-      "timestamp": 1790986988,
+      "timestamp": 1791752702,
       "status": "Updated",
-      "date": "2026-10-02",
-      "sha256": "0f9070ed01f2982e1ddce723cbf87b79b0875b82345d426068a9568e71882f2d"
+      "date": "2026-10-11",
+      "sha256": "72942bcf148baf37dc7695d837172df6d43bf676a8da7ec280666f922771bc9f"
     },
     "07_radio_frequency_skin_tightening/12_market_census_and_value.md": {
       "title": "RF market census: Panasonic, YA-MAN, MimiSilk and the alternatives",
@@ -743,10 +752,10 @@
       "title": "Home RF wattage atlas: rated, measured and inferred power",
       "topic": "Radio Frequency Skin Tightening",
       "href": "07_radio_frequency_skin_tightening/index.html#doc19",
-      "timestamp": 1791560184,
+      "timestamp": 1791752702,
       "status": "Updated",
-      "date": "2026-10-09",
-      "sha256": "5add71063f53ecb9ffd708c94a49b3592513fef879a6d7ffc75eb9e22a14721a"
+      "date": "2026-10-11",
+      "sha256": "e9a03a15cf93fd705946fa63fb66770d1fc0a8bbb28f60b48e45d51d36dcda18"
     },
     "07_radio_frequency_skin_tightening/20_generic_rf_and_mimisilk_oem_audit.md": {
       "title": "Generic RF devices and the MimiSilk / DLUS manufacturer lead",
@@ -761,19 +770,64 @@
       "title": "Submitted research, FDA / patent crosswalk and source recovery",
       "topic": "Radio Frequency Skin Tightening",
       "href": "07_radio_frequency_skin_tightening/index.html#doc21",
-      "timestamp": 1791560489,
+      "timestamp": 1791752702,
       "status": "Updated",
-      "date": "2026-10-09",
-      "sha256": "f8f37354cb9deb15f193cae20181e78fb5c44836fdb98913ff818ce489440036"
+      "date": "2026-10-11",
+      "sha256": "49ccdbc17fab461dc3ae59b9abf0a83054a2e50dfa8c83b401b67c61eda74155"
     },
     "07_radio_frequency_skin_tightening/22_ebay_legacy_and_generic_rf_value_tiers.md": {
       "title": "Older and generic home RF devices: used-market and value tiers",
       "topic": "Radio Frequency Skin Tightening",
-      "href": "07_radio_frequency_skin_tightening/index.html#doc22",
-      "timestamp": 1791560485,
+      "href": "07_radio_frequency_skin_tightening/index.html#doc23",
+      "timestamp": 1791752702,
+      "status": "Updated",
+      "date": "2026-10-11",
+      "sha256": "e71fbedd12315c0bc96216cf1ff7d32bd9662364c15872e99febd000895d4d6a"
+    },
+    "07_radio_frequency_skin_tightening/23_silkn_and_newa_model_atlas.md": {
+      "title": "Silk’n and NEWA: model numbers, manuals and corded-only shortlist",
+      "topic": "Radio Frequency Skin Tightening",
+      "href": "markdown-viewer.html?file=07_radio_frequency_skin_tightening/23_silkn_and_newa_model_atlas.md",
+      "timestamp": 1791752702,
       "status": "Added",
-      "date": "2026-10-09",
-      "sha256": "da0a6f85ae9c98aa5699a95743af02d87129e325c130ebccbb6fb3729a28c612"
+      "date": "2026-10-11",
+      "sha256": "a52820851424ba8bbb873de7d61eeddca6e7a869fe1ce15f5afd81eb667ed58d"
+    },
+    "07_radio_frequency_skin_tightening/24_newa_vs_silkn_geometry_and_clinical_evidence.md": {
+      "title": "NEWA versus Silk’n: phase control, patents and clinical evidence",
+      "topic": "Radio Frequency Skin Tightening",
+      "href": "markdown-viewer.html?file=07_radio_frequency_skin_tightening/24_newa_vs_silkn_geometry_and_clinical_evidence.md",
+      "timestamp": 1791752702,
+      "status": "Added",
+      "date": "2026-10-11",
+      "sha256": "817e5f33c53db85768ca1a43f0bd414251daf839a195b1d0d3ffbe2d53aad4fd"
+    },
+    "07_radio_frequency_skin_tightening/25_newa_vs_silkn_time_energy_and_trial_protocols.md": {
+      "title": "NEWA and Silk’n: session time, weekly workload and trial protocols",
+      "topic": "Radio Frequency Skin Tightening",
+      "href": "markdown-viewer.html?file=07_radio_frequency_skin_tightening/25_newa_vs_silkn_time_energy_and_trial_protocols.md",
+      "timestamp": 1791752702,
+      "status": "Added",
+      "date": "2026-10-11",
+      "sha256": "e9e8ea533d14f56caae18b62556797f8cf2efdc49c0ebb76880fdf813caa16fc"
+    },
+    "07_radio_frequency_skin_tightening/26_corded_rf_listing_comparison_and_owner_reports.md": {
+      "title": "Corded RF: historical listings, price thresholds and owner reports",
+      "topic": "Radio Frequency Skin Tightening",
+      "href": "markdown-viewer.html?file=07_radio_frequency_skin_tightening/26_corded_rf_listing_comparison_and_owner_reports.md",
+      "timestamp": 1791752702,
+      "status": "Added",
+      "date": "2026-10-11",
+      "sha256": "a998fa361172c95017134cf76be58059672046dcf433c9c4a1870fde619c63c5"
+    },
+    "07_radio_frequency_skin_tightening/27_october11_intake_and_complete_conversations.md": {
+      "title": "October 11 RF intake: coverage, corrections and complete conversations",
+      "topic": "Radio Frequency Skin Tightening",
+      "href": "markdown-viewer.html?file=07_radio_frequency_skin_tightening/27_october11_intake_and_complete_conversations.md",
+      "timestamp": 1791752795,
+      "status": "Added",
+      "date": "2026-10-11",
+      "sha256": "b277a8d5b7bbed78cc9159938d536b489d483d29e8f8ebccce664f7e12ef29ca"
     },
     "08_vitamin_c_serums/01_ce_ferulic_science_and_patents.md": {
       "title": "C E Ferulic Science & Patents: Why This Formula Became the Benchmark",
@@ -948,25 +1002,25 @@
     },
     "10_microneedling_collagen_induction/01_microneedling_science_brief.md": {
       "title": "Microneedling Science Brief",
-      "topic": "Microneedling and Collagen Induction",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
       "href": "10_microneedling_collagen_induction/index.html#doc1",
-      "timestamp": 1783373492,
-      "status": "Added",
-      "date": "2026-07-06",
-      "sha256": "8f6f246b2eb23d5df1d38b0ab2e73396e6c8bf636eb54f2f101440d289dd37e1"
+      "timestamp": 1791996782,
+      "status": "Updated",
+      "date": "2026-10-14",
+      "sha256": "7f891ebfb001e1b04f44d489d3a71d20b108ddd505f82af5162f59ea6845f00e"
     },
     "10_microneedling_collagen_induction/02_clinical_evidence_map.md": {
       "title": "Clinical Evidence Map",
-      "topic": "Microneedling and Collagen Induction",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
       "href": "10_microneedling_collagen_induction/index.html#doc2",
-      "timestamp": 1783373492,
-      "status": "Added",
-      "date": "2026-07-06",
-      "sha256": "8cbc40bd9e1adfd8da3c4f552135040705f14fecc7185d3a482696a4198a8657"
+      "timestamp": 1791996782,
+      "status": "Updated",
+      "date": "2026-10-14",
+      "sha256": "674df43ee2602022cc3c50cf08f3b8625bc55ca8cf2fd2449589b5de86216644"
     },
     "10_microneedling_collagen_induction/03_regulatory_and_device_landscape.md": {
       "title": "Regulatory and Device Landscape",
-      "topic": "Microneedling and Collagen Induction",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
       "href": "10_microneedling_collagen_induction/index.html#doc3",
       "timestamp": 1783373492,
       "status": "Added",
@@ -975,30 +1029,129 @@
     },
     "10_microneedling_collagen_induction/04_home_vs_professional_results_gap.md": {
       "title": "Home vs Professional Results Gap",
-      "topic": "Microneedling and Collagen Induction",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
       "href": "10_microneedling_collagen_induction/index.html#doc4",
-      "timestamp": 1783373492,
-      "status": "Added",
-      "date": "2026-07-06",
-      "sha256": "f8381fde97ad40c08ec1377aa934c85980fa7f933d0ae0709bf653af69d50403"
+      "timestamp": 1791995232,
+      "status": "Updated",
+      "date": "2026-10-14",
+      "sha256": "60dc27916cbb8009429b537d7b11b2431789300e19a20541919dbad70c939d4f"
     },
     "10_microneedling_collagen_induction/05_selection_and_safety_protocol.md": {
       "title": "Selection and Safety Protocol",
-      "topic": "Microneedling and Collagen Induction",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
       "href": "10_microneedling_collagen_induction/index.html#doc5",
-      "timestamp": 1783373492,
-      "status": "Added",
-      "date": "2026-07-06",
-      "sha256": "de27a315d510bf1ea8b7e4afe3fd8bf1cc4614614b30a9439ae5a09fd61c84d7"
+      "timestamp": 1791995358,
+      "status": "Updated",
+      "date": "2026-10-14",
+      "sha256": "cefe01ed820939125406317f671fd3990b69b138a48e908edb67137e69364959"
     },
     "10_microneedling_collagen_induction/06_fda_indication_matrix_and_provider_checklist.md": {
       "title": "FDA indication matrix and provider verification checklist",
-      "topic": "Microneedling and Collagen Induction",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
       "href": "10_microneedling_collagen_induction/index.html#doc6",
       "timestamp": 1787592855,
       "status": "Added",
       "date": "2026-08-24",
       "sha256": "e016c784df065c74a8f9ae3631c94229d9741e8883c9ce26410f61d6acd19e24"
+    },
+    "10_microneedling_collagen_induction/07_pigment_texture_and_treatment_routine.md": {
+      "title": "MD-directed microneedling: operator training and technique",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc7",
+      "timestamp": 1791998536,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "5f943b182388e25553642e0950b292287cab6f8ab3405f6393ccd23a94b5e2bc"
+    },
+    "10_microneedling_collagen_induction/08_devices_and_linked_product_kit.md": {
+      "title": "Dr. Pen models, online sellers and procurement decisions",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc8",
+      "timestamp": 1791999325,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "a8c851449284a7142f0ca2f6069a35dc2a6658ad70f1d0e47a18ff8d6eb22245"
+    },
+    "10_microneedling_collagen_induction/09_actives_and_pigment_texture_routines.md": {
+      "title": "Actives and routines for pigmentation, dark marks, and texture",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc9",
+      "timestamp": 1791998536,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "4301280174d254c43d52fc3aefa9b17bdd39145d7db00110e145daaddbb31ee2"
+    },
+    "10_microneedling_collagen_induction/10_reddit_textbooks_and_training_guide_audit.md": {
+      "title": "Reddit, textbooks, and training guides: what to keep and what to correct",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc10",
+      "timestamp": 1791996535,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "866de55a75727c4ea9a05fc838448127bd2bca8c347b85160533a64c3c605b7f"
+    },
+    "10_microneedling_collagen_induction/11_saline_glide_and_consumable_sourcing.md": {
+      "title": "Saline, procedural glide and online consumable sourcing",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc11",
+      "timestamp": 1791998536,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "c395496d4ea44efdfb5be1a847852b49f73d078b2235ef4f7c7fb9c9b97a45f6"
+    },
+    "10_microneedling_collagen_induction/12_coverage_depth_model_and_technique_evidence.md": {
+      "title": "Coverage and skin-depth lab: equations, evidence and limits",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc12",
+      "timestamp": 1792004018,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "bd89a556fce842b07fa311b2795b506980709316ee83556fae557e86e297e1c0"
+    },
+    "10_microneedling_collagen_induction/13_setterfield_book_analysis_and_protocol_crosswalk.md": {
+      "title": "Setterfield's dermal needling book: analysis and integration",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc13",
+      "timestamp": 1792004018,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "f7c5cf43433c14499a2020355eb17e3ce5f4944ace8551d9a75628ffceac2006"
+    },
+    "10_microneedling_collagen_induction/14_self_session_plan_and_stepwise_buying_list.md": {
+      "title": "M8S self-session plan: flat PIH, texture and what to buy",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc14",
+      "timestamp": 1792004018,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "f59c56ac2e34fb39ac7758979253f4a45696f8bdf413257875dff6c4a7525764"
+    },
+    "10_microneedling_collagen_induction/15_generalized_session_protocol_and_device_adaptation.md": {
+      "title": "Generalize the M8S plan to another mechanical pen",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc15",
+      "timestamp": 1791999325,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "dac08865e83154baeed00002fe844170911f5640333b4c0e99c77b2e38851878"
+    },
+    "10_microneedling_collagen_induction/16_dr_pen_all_models_generations_and_cartridge_atlas.md": {
+      "title": "Dr. Pen: all-model and generation reference",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc16",
+      "timestamp": 1792004018,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "adc3fd54a427c11f19aa958ae0b5746d16d366133d6798210ef364877278d5be"
+    },
+    "10_microneedling_collagen_induction/17_needle_size_depth_and_density_diagram.md": {
+      "title": "Needle size, depth and density: the paired diagram",
+      "topic": "Microneedling clinician lab: training, sourcing and exposure",
+      "href": "10_microneedling_collagen_induction/index.html#doc17",
+      "timestamp": 1792003952,
+      "status": "Added",
+      "date": "2026-10-14",
+      "sha256": "ad04146bafd1dbd8cbb76e2fd5043d7c87e1ae448c707428e242ae6bea75a15a"
     },
     "11_hifu_skin_tightening/01_hifu_science_brief.md": {
       "title": "HIFU Science Brief",
@@ -1607,10 +1760,10 @@
       "title": "PWPAM Manual Boundary: Legacy Sodium-Hypochlorite Record and HOCl Routing",
       "topic": "DIY Topical Formulation: Powder Ingredients, pH, Stability, and Storage",
       "href": "19_diy_topical_formulation/index.html#doc6",
-      "timestamp": 1791173865,
+      "timestamp": 1794349250,
       "status": "Updated",
-      "date": "2026-10-04",
-      "sha256": "e353735052e12dabaa39a7b72a6e1ddeb22d14cfb9dac453081c59620f966e8f"
+      "date": "2026-11-10",
+      "sha256": "451e0a1a613522488736d787a86d2dc8f61ba31a21e1c9bec09f2ef5a8a6dd9a"
     },
     "19_diy_topical_formulation/07_raw_material_coa_quality_gate.md": {
       "title": "Raw-Material COA and Supplier Quality Gate",
@@ -1620,6 +1773,15 @@
       "status": "Added",
       "date": "2026-08-24",
       "sha256": "ceb619fc66d9b2bd823e93153f9440c196c98fb39c395a0cef3b3b9cd34d14d3"
+    },
+    "19_diy_topical_formulation/08_vitamin_c_glycerin_and_booster_glide.md": {
+      "title": "20% vitamin C with 5% vegetable glycerin: default-batch recipe and Booster glide limits",
+      "topic": "DIY Topical Formulation: Powder Ingredients, pH, Stability, and Storage",
+      "href": "19_diy_topical_formulation/index.html#doc8",
+      "timestamp": 1791752449,
+      "status": "Added",
+      "date": "2026-10-11",
+      "sha256": "9490a56530844fedacc64e1628da36731d705dac6dda6da24a7fb090a7ebdc01"
     },
     "20_oral_supplements_for_skin/01_evidence_map.md": {
       "title": "Oral supplement evidence map",
@@ -1670,10 +1832,10 @@
       "title": "Scaled Acidified-Brine Recipe, Time Curves, and QC",
       "topic": "Hypochlorous Acid: pH-Controlled Generation and Compatibility",
       "href": "21_hypochlorous_acid_generation/index.html#doc1",
-      "timestamp": 1791173650,
+      "timestamp": 1794349250,
       "status": "Updated",
-      "date": "2026-10-04",
-      "sha256": "87d62f45ed4776afb8060156c9487b1b0b824a7968749f75ba39137f695997b5"
+      "date": "2026-11-10",
+      "sha256": "f4ee4db0bcdac18c01467e4736d7c7b023a8019275844fd0bf8b35b8e12f3956"
     },
     "21_hypochlorous_acid_generation/02_generator_and_product_compatibility.md": {
       "title": "Generator and Product Compatibility: What Must Be True Before Calibration",
@@ -1846,6 +2008,15 @@
       "date": "2026-10-02",
       "sha256": "27aa07efb44c0d73ba465d3c222b2110fa20d829e7ea616ac194238082f7e7a9"
     },
+    "23_skincare_penetration_technologies/09_booster_pro_hydration_bases_and_value_buys.md": {
+      "title": "Booster Pro: hydrating bases, slip, and value buys",
+      "topic": "Skincare penetration: company and device research",
+      "href": "23_skincare_penetration_technologies/index.html#booster_base",
+      "timestamp": 1791825202,
+      "status": "Added",
+      "date": "2026-10-12",
+      "sha256": "57f1df2554863f2847b489a16d682368dee0f02603af40ef176f03f5f17b5f4d"
+    },
     "24_asian_devices_and_collagen_remodelling/01_which_technology_is_best.md": {
       "title": "Which technology is best for collagen remodelling beyond Tria?",
       "topic": "Japanese and Asian skincare devices: collagen remodelling",
@@ -1947,10 +2118,10 @@
     }
   },
   "latest": [
-    "07_radio_frequency_skin_tightening/21_submitted_research_and_source_register.md",
-    "07_radio_frequency_skin_tightening/22_ebay_legacy_and_generic_rf_value_tiers.md",
-    "07_radio_frequency_skin_tightening/19_rf_wattage_atlas.md",
-    "07_radio_frequency_skin_tightening/20_generic_rf_and_mimisilk_oem_audit.md",
-    "25_ldm_ultrasound/01_mechanism_and_hifu_comparison.md"
+    "19_diy_topical_formulation/06_hypochlorous_acid_water_and_generator_planner.md",
+    "21_hypochlorous_acid_generation/01_acidified_brine_reference_and_qc.md",
+    "10_microneedling_collagen_induction/12_coverage_depth_model_and_technique_evidence.md",
+    "10_microneedling_collagen_induction/13_setterfield_book_analysis_and_protocol_crosswalk.md",
+    "10_microneedling_collagen_induction/14_self_session_plan_and_stepwise_buying_list.md"
   ]
 }

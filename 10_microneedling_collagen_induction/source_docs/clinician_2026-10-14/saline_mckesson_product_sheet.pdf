@@ -1,0 +1,99 @@
+# Microneedling Source Document Manifest
+
+Compiled 2026-07-06.
+
+| File | Original URL | Access date | Evidence type | Supports |
+|---|---|---|---|---|
+| `fda-guidance-regulatory-considerations-microneedling-products-2020.pdf` | https://www.fda.gov/media/107708/download | 2026-07-06 | FDA guidance | Device/non-device boundary, stratum corneum vs living skin, claim examples, 510(k)/special-controls path |
+| `fda-den160029-skinpen-precision-system.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf16/DEN160029.pdf | 2026-07-06 | FDA De Novo order/classification letter | SkinPen De Novo classification order, QAI, 21 CFR 878.4430 |
+| `fda-den160029-skinpen-precision-system-de-novo-summary.pdf` | https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN160029.pdf | 2026-07-06 | FDA De Novo decision summary | SkinPen indication, Rx status, clinical outcomes, 1.5 mm evaluated-depth warning, adverse events |
+| `fda-k180778-exceed-facial-wrinkles.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf18/K180778.pdf | 2026-07-06 | FDA 510(k) summary | Exceed facial wrinkle indication, FST I-III, predicate comparison |
+| `fda-k202243-skinpen-neck-wrinkles.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf20/K202243.pdf | 2026-07-06 | FDA 510(k) summary | SkinPen neck wrinkle indication, FST II-IV, 35-subject neck study, common treatment responses |
+| `fda-k230420-dr-pen-microneedling-system.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230420.pdf | 2026-07-06 | FDA 510(k) summary | Dr. Pen A20 Rx acne-scar indication, needle/cartridge/depth specs, predicate comparison |
+| `fda-k243800-dermalogica-pro-pen.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243800.pdf | 2026-07-06 | FDA 510(k) summary | Dermalogica PRO Pen acne-scar indication, testing controls, max 1.5 mm penetration |
+| `fda-k253002-skinstylus-sterilock-periorbital-wrinkles.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253002.pdf | 2026-07-06 | FDA 510(k) summary | 2026 SkinStylus periorbital wrinkle indication, FST I-VI, 36-needle/2.5 mm details, clinical results |
+| `fda-k252591-code-x-microneedling-system.pdf` | https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252591.pdf | 2026-07-06 | FDA 510(k) summary | 2026 CODE-X acne-scar indication, 12/14-pin cartridges, 1.5 mm recommended depth |
+| `fda-microneedling-devices-page-2026-07-06.html` | https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices | 2026-07-06 | FDA patient/provider page | Authorized uses, risks, no OTC authorization, contraindication prompts, cartridge reuse warning |
+| `fda-rf-microneedling-safety-communication-2025-10-15.html` | https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication | 2026-07-06 | FDA safety communication | RF microneedling complications, no-home-use statement, Class II 510(k) framing |
+
+## Data Files
+
+| File | Original URL | Access date | Supports |
+|---|---|---|---|
+| `../data/openfda-qai-510k-2026-07-06.json` | https://api.fda.gov/device/510k.json?search=product_code:QAI&limit=100 | 2026-07-06 | Complete openFDA QAI result set; API metadata last updated 2026-06-22; total 26 |
+| `../data/openfda-qai-510k-2026-07-06.csv` | Derived from JSON with `jq` | 2026-07-06 | Reader-friendly extract for device landscape table |
+
+## October 14 practical-guide additions
+
+[Verbose source and access log](research_resource_log_2026-10-14.txt) records the clinical findings, every consulted source, access limits and preserved-file checksums. The full patient guide, product kit, active routines and source audit are rendered in the [topic viewer](../index.html#doc7).
+
+### Preserved official files and permitted preview
+
+| File | Role and access boundary |
+|---|---|
+| [skinpen-elite-us-patient-label-2024.pdf](skinpen-elite-us-patient-label-2024.pdf) | Official US patient label; Precision trial summaries and Elite indication/recovery context. |
+| [skinpen-precision-us-ifu-2021.pdf](skinpen-precision-us-ifu-2021.pdf) | Older official US Precision IFU, PN P5SP064.00; obtain current operator revision from clinic. |
+| [stoeber-2021-publisher-preview.pdf](stoeber-2021-publisher-preview.pdf) | Lawful publisher/distributor preview: bibliography, contents and opening material only; not printed page 123. |
+
+### Dated official product-page snapshots
+
+These archived HTML pages are evidence captures, not recommended readers or complete clinical studies. Their assets may require internet access. Formula, directions and seller availability can change.
+
+- [c-glow-official-2026-10-14.html](c-glow-official-2026-10-14.html)
+- [ordinary-azelaic-official-2026-10-14.html](ordinary-azelaic-official-2026-10-14.html)
+- [ordinary-peptides-official-2026-10-14.html](ordinary-peptides-official-2026-10-14.html)
+
+### URL-only and access-limited material
+
+The Eternal Beauty and Permanent Perfection public guides remain linked in the rendered source audit. No full Scribd textbook was copied. Wiley metadata/contents were checked; paywalled chapters were not reviewed. Some newer SkinPen operator downloads, LRP capture and DailyMed shell capture were blocked. The log distinguishes web-read material from locally preserved files.
+
+## Verification record
+
+[Browser and checklist QA results](../data/practical_guide_qa_2026-10-14.json): 20 rendered-viewer checks across served/disk access and desktop/mobile, 54 recovery-gate checks, working citation popovers, no browser page errors, no visible Markdown controls and no page-width overflow. The whole-site audit still reports nine baseline errors outside this topic.
+
+- [guide-desktop.png](qa_2026-10-14/guide-desktop.png)
+- [guide-mobile.png](qa_2026-10-14/guide-mobile.png)
+- [planner-desktop.png](qa_2026-10-14/planner-desktop.png)
+- [planner-mobile.png](qa_2026-10-14/planner-mobile.png)
+
+## October 14 clinician training and sourcing update
+
+[Clinician research log](clinician_2026-10-14/resource_log.txt) records consulted sources, claims, limitations and preservation checksums. [Dated offers](clinician_2026-10-14/offers.json) are derived from live public seller product JSON, not seller authentication. [Operator guide](../index.html#doc7), [buying guide](../index.html#doc8), [saline/glide](../index.html#doc11) and [model specification](../index.html#doc12) are the rendered reader entry points.
+
+Open-access XML: [human histology/TEWL pilot](clinician_2026-10-14/PMC7671250.xml) (CC-BY-NC-ND4) and [HA adjunct study](clinician_2026-10-14/PMC10833484.xml) (CC-BY-NC-SA4), retrieved unaltered from official Europe PMC fullTextXML endpoints. Preserve attribution and applicable license restrictions. The XML files are archival primary captures, not replacement reader pages.
+
+[McKesson saline product sheet](clinician_2026-10-14/saline_mckesson_product_sheet.pdf) accompanies the historical recall discussion. Product web captures are merchant/manufacturer claims; exact current lot, sterile validation, compatibility, loaded speed and seller authorization remain procurement checks.
+
+- [a20_drpenstore.html](clinician_2026-10-14/a20_drpenstore.html) — dated public product/source capture.
+
+- [a20_store_product.json](clinician_2026-10-14/a20_store_product.json) — dated public product/source capture.
+
+- [a6s_drpenofficial.html](clinician_2026-10-14/a6s_drpenofficial.html) — dated public product/source capture.
+
+- [a6s_official_product.json](clinician_2026-10-14/a6s_official_product.json) — dated public product/source capture.
+
+- [drpen_brand_m8s.html](clinician_2026-10-14/drpen_brand_m8s.html) — dated public product/source capture.
+
+- [drpen_cartridge_update.html](clinician_2026-10-14/drpen_cartridge_update.html) — dated public product/source capture.
+
+- [drpen_counterfeit_alert.html](clinician_2026-10-14/drpen_counterfeit_alert.html) — dated public product/source capture.
+
+- [m8_drpenofficial.html](clinician_2026-10-14/m8_drpenofficial.html) — dated public product/source capture.
+
+- [m8_official_product.json](clinician_2026-10-14/m8_official_product.json) — dated public product/source capture.
+
+- [m8s_cartridges_drpenofficial.html](clinician_2026-10-14/m8s_cartridges_drpenofficial.html) — dated public product/source capture.
+
+- [m8s_cartridges_product.json](clinician_2026-10-14/m8s_cartridges_product.json) — dated public product/source capture.
+
+- [m8s_direct_product.json](clinician_2026-10-14/m8s_direct_product.json) — dated public product/source capture.
+
+- [m8s_drpendirect.html](clinician_2026-10-14/m8s_drpendirect.html) — dated public product/source capture.
+
+- [m8s_drpenofficial.html](clinician_2026-10-14/m8s_drpenofficial.html) — dated public product/source capture.
+
+- [m8s_drpenstore.html](clinician_2026-10-14/m8s_drpenstore.html) — dated public product/source capture.
+
+- [m8s_official_product.json](clinician_2026-10-14/m8s_official_product.json) — dated public product/source capture.
+
+- [m8s_store_product.json](clinician_2026-10-14/m8s_store_product.json) — dated public product/source capture.

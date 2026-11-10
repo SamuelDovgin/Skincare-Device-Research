@@ -1,0 +1,356 @@
+Booster Pro hydration-base research notebook — October 12, 2026 (America/Chicago)
+Brief: dryness; simple hydrating base; begin with Booster. Findings are in rendered guide index.html#booster_base.
+No base was physically tested. Prices/sellers are volatile snapshots, excluding tax/shipping. Brand/seller names were not independently authenticated.
+
+[S01] Medicube Booster Pro
+URL: https://medicube.us/products/age-r-booster-pro
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Mode use, regular skincare and initial simplicity
+Supports / key record: FAQ: special gel unnecessary; Air Shot dry; vitamin/retinol irritation caution.
+Limits: Exact-device instructions; no retail-base comparative test.
+Local preservation: source_docs/hydration_base_2026-10-12/medicube_booster_pro.html (HTML, 2026-10-12; sha256 53d20fdb986edcb9f7ccfa3483fc33cae6155aedbdf7675ad59dcbf44aa4c725)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S02] Medicube PDRN Booster Gel
+URL: https://medicube.us/products/pdrn-booster-gel
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Slip-first candidate
+Supports / key record: 300 mL; glycerin, niacinamide, carbomer/crosspolymer, DNA and peptides.
+Limits: Glide claim is manufacturer marketing; no friction or conductivity measurement.
+Local preservation: source_docs/hydration_base_2026-10-12/medicube_pdrn_gel.html (HTML, 2026-10-12; sha256 bfb53ba469a2d6174bcacfe852491ee2290feb8b947dc1012e7b1bbcaab13d70)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S03] Rohto Gokujyun Premium Lotion
+URL: https://jp.rohto.com/en/hadalabo/gokujun-premium-lotion/
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — HA base candidate
+Supports / key record: 170 mL; eight HA forms, rich liquid; fragrance/ethanol-free.
+Limits: Japan-market label; imported versions can differ. Multiple HA forms do not prove superiority.
+Local preservation: source_docs/hydration_base_2026-10-12/rohto_premium.html (HTML, 2026-10-12; sha256 6a9289de79e31991424084fe1e426cc7d28659720490e2df24bcf6f6faf34209)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S04] IUNIK Beta-Glucan Serum
+URL: https://www.iunik.com/products/beta-glucan-power-moisture-serum
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Minimal base candidate
+Supports / key record: 50 mL / $21; gel texture; sold out on official page.
+Limits: Supplier comparative HA claim lacks recovered head-to-head protocol; no Booster test.
+Local preservation: source_docs/hydration_base_2026-10-12/iunik_serum.html (HTML, 2026-10-12; sha256 80fcd2b160520368a186b4f7fc40b1ab7d0490862bad8274711d2c70e2624de6)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S05] IUNIK bundle formula
+URL: https://www.iunik.com/products/beta-glucan-barrier-routine
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Current serum INCI audit
+Supports / key record: Ten-ingredient serum: glycerin second, glycols/PCA/polymers; beta-glucan 160,000 ppb = 0.016%.
+Limits: Same serum list repeated under milk essence conflicts with milk claims. Check bottle. Older percentage claims not adopted.
+Local preservation: source_docs/hydration_base_2026-10-12/iunik_formula.html (HTML, 2026-10-12; sha256 20e669ca6a3306f8c531d531d0396ba448e52d8bb9ba3fbff12da2f28076d493)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S06] COSRX Snail 96 Essence
+URL: https://www.cosrx.com/products/advanced-snail-96-mucin-power-essence
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Alternative viscous base
+Supports / key record: 100 mL / $25; snail filtrate, betaine/glycols/HA/panthenol/allantoin.
+Limits: Product hydration marketing is not a controlled Booster or other-serum comparison.
+Local preservation: source_docs/hydration_base_2026-10-12/cosrx_snail96.html (HTML, 2026-10-12; sha256 d0a389b3a41557927c4523090596832f8af08564c37de53ef1e868b642e0b90d)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S07] The Ordinary HA 2% + B5
+URL: https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Small bottle/value comparison
+Supports / key record: 30 mL / $9.90; current ceramide formula, pH 6–7.5; quick absorption described.
+Limits: Fast absorption may shorten glide (inference); no electrical compatibility test.
+Local preservation: source_docs/hydration_base_2026-10-12/ordinary_ha.html (HTML, 2026-10-12; sha256 3d33cb5064b17ae98d5932a2fd59ba319896f45824e72e447d9f48b5602c2956)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S08] Aveeno Calm + Restore Oat Gel
+URL: https://www.aveeno.com/products/calm-restore-oat-gel-moisturizer-sensitive-skin
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Gel cream option
+Supports / key record: 1.7 oz; glycerin/dimethicone/panthenol/oat/feverfew, fragrance-free.
+Limits: 48-hour hydration is brand claim; no Booster conductivity/glide validation.
+Local preservation: source_docs/hydration_base_2026-10-12/aveeno_oat_gel.html (HTML, 2026-10-12; sha256 27cdbf270f32166f99d19b3b0f3859b544897c3e00a2f3fee4a4c744140288eb)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S09] Vanicream Daily Facial Moisturizer
+URL: https://www.vanicream.com/product/vanicream-daily-facial-moisturizer
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — After-session finishing choice
+Supports / key record: Glycerin, squalane, HA, five ceramides; no fragrance.
+Limits: Not selected as a tested conductive base; dryness may require a richer cream.
+Local preservation: source_docs/hydration_base_2026-10-12/vanicream_daily.html (HTML, 2026-10-12; sha256 1581cb9203dcf4eebd3ff45de5e23db5559d9d03e9d88decfb8c1e36b4b1453d)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S10] NUFACE Aqua Gel Activator
+URL: https://www.mynuface.com/products/nuface-hydrating-aqua-gel
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Premium gel comparison
+Supports / key record: Browser verified $35 at selected 1.69 oz; one-time price. HA/glycerin/polymers; NuFACE use.
+Limits: NuFACE optimization cannot establish Booster superiority; default subscription excluded.
+Local preservation: source_docs/hydration_base_2026-10-12/nuface_aqua.html (HTML, 2026-10-12; sha256 c6fe7fdbb48af527226d1c3657743bded911e4d6f96abc01017e68670885e4be)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S11] SkinCeuticals HA Intensifier Multi-Glycan
+URL: https://www.skinceuticals.com/skincare/hyaluronic-acid-serums/hyaluronic-acid-intensifier-multi-glycan/S122.html
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Luxury comparison
+Supports / key record: Live research page: $120 / 30 mL, 1.3% HA, 12% Proxylane.
+Limits: No Booster/slip comparison. Download returned 403; product page accessible in research browser.
+Local preservation: URL-only — no lawful local copy available; capture endpoint returned HTTP Error 403: Forbidden
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S12] AAD dry-skin tips
+URL: https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin
+Accessed: 2026-10-12 (America/Chicago)
+Class: primary professional guidance
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Moisturizer rationale
+Supports / key record: Fragrance-free creams/ointments and moisturizer on damp skin.
+Limits: General dermatology guidance, not a device or serum RCT.
+Local preservation: source_docs/hydration_base_2026-10-12/aad_dry_skin.html (HTML, 2026-10-12; sha256 2a8f79412967eadd23163d7691cabbfadd8470e25a82745118e03bc87337e918)
+Status/recheck: live public page; recheck price, formula and availability before buying.
+
+[S13] Amazon Medicube PDRN Booster Gel — ASIN B0DNPWYZMT
+URL: https://www.amazon.com/dp/B0DNPWYZMT
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — glide
+Supports / key record: one-time $19.90 / 300 mL; displayed $1.96 / fl oz; In Stock; seller Medicube & Aprilskin; shipper Amazon.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S14] Amazon Hada Labo Gokujyun Premium — ASIN B013HHJV0C
+URL: https://www.amazon.com/dp/B013HHJV0C
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — base
+Supports / key record: one-time $18.99 / 170 mL; displayed $3.31 / fl oz; In Stock; seller The Mentholatum Company; shipper The Mentholatum Company.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S15] Amazon IUNIK Beta-Glucan Power Moisture Serum — ASIN B07NNVZNQR
+URL: https://www.amazon.com/dp/B07NNVZNQR
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — base
+Supports / key record: one-time $19.17 / 50 mL; displayed $11.34 / fl oz; In Stock; seller IUNIK Official; shipper Amazon.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S16] Amazon COSRX Snail 96 Essence — ASIN B00PBX3L7K
+URL: https://www.amazon.com/dp/B00PBX3L7K
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — base
+Supports / key record: one-time $18.50 / 100 mL; displayed $5.47 / fl oz; In Stock; seller COSRX; shipper Amazon.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S17] Amazon Medicube original Booster Gel Serum — ASIN B0B4S7P792
+URL: https://www.amazon.com/dp/B0B4S7P792
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — glide
+Supports / key record: one-time $23.49 / 100 mL; displayed $6.95 / fl oz; In Stock; seller CompassOne; shipper Amazon.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S18] Amazon Aveeno Calm + Restore Oat Gel — ASIN B08D9MSGVQ
+URL: https://www.amazon.com/dp/B08D9MSGVQ
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — gel cream
+Supports / key record: one-time $14.99 / 1.7 oz weight; displayed $8.82 / oz; In Stock; seller Amazon.com; shipper Amazon.com.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S19] Amazon Vanicream Daily Facial Moisturizer — ASIN B08BW46XXK
+URL: https://www.amazon.com/dp/B08BW46XXK
+Accessed: 2026-10-12 (America/Chicago)
+Class: marketplace snapshot
+Used in: 09_booster_pro_hydration_bases_and_value_buys — finish
+Supports / key record: one-time $13.97 / 3 fl oz; displayed $4.66 / fl oz; In Stock; seller Amazon.com; shipper Amazon.com.
+Limits: offer not purchased; authenticity and delivered formulation not verified; tax/shipping extra; seller can change.
+Local preservation: data/booster_hydration_offers_2026-10-12.csv (UTF-8 table transcribed from visible product buy box; no full screenshot).
+Status/recheck: live; recheck at checkout.
+
+[S20] Local archive context
+URL: local archive; index.html#medicube_booster_pro and ../19_diy_topical_formulation/index.html#doc8
+Accessed: 2026-10-12
+Class: local archive
+Used in: routine context and why a finished base replaces acid-as-glide.
+Supports: exact-Pro evidence is limited; 20% DIY LAA + 5% glycerin has no validated glide/device protocol.
+Limits: not a new independent clinical comparison.
+Local preservation: device_medicube_booster_pro.md; ../19_diy_topical_formulation/08_vitamin_c_glycerin_and_booster_glide.md (internal source documents; use rendered viewers).
+Status/recheck: preserved existing files unchanged.
+
+[S21] Pavicic et al. 2011 — PMID 22052267
+URL: https://pubmed.ncbi.nlm.nih.gov/22052267/
+Accessed: 2026-10-12
+Class: peer-reviewed human
+Used in: ingredient evidence boundary.
+Supports / key record: randomized vehicle-controlled periocular treatment; 76 women aged 30–60; 0.1% HA creams at 50/130/300/800/2000 kDa; twice daily, 60 days; hydration and elasticity improved; ingredient-supplier author affiliations.
+Limits: indexed PubMed abstract recovered; direct endpoint returned one-line unavailable response; not a Booster trial or concentration comparison. Full adverse-event, blinding and funding audit not performed.
+Local preservation: URL-only — no lawful local copy available; bibliographic and brief support note retained here.
+Status/recheck: indexed abstract accessible.
+
+Consulted discovery / access notes (not used to establish the final ranking):
+Official Medicube CS page https://medicube.us/products/cs-booster-pro — confirmed same general sequence. Indexed subscription original-gel page https://medicube.us/products/subscr-age-r-booster-gel-serum — $45 /100 mL and INCI; direct open failed. Historical subscription price not used as current one-time value.
+Official Aveeno Triple Oat Serum https://www.aveeno.com/products/calm-restore-triple-oat-serum-for-sensitive-skin — lightweight oat/feverfew serum; omitted in favor of gel moisturizer for dryness. URL-only — no lawful local copy available.
+Isntree global collection https://isntree-global.com/collections/essence-ampoule — indexed Water Essence 50 mL $26.01/$28.90; guessed product URL failed. Omitted because no complete primary formula/offer was validated.
+Rohto Japanese-language equivalent https://jp.rohto.com/hadalabo/gokujun-premium-lotion/ — opened; same product lane, no separate final claim beyond English official page. URL-only — no lawful local copy available.
+Shadow/alternate store domains shopmedicube.us and theisntree.com appeared in indexed discovery. Their identity was not validated; anomalous $0.73 gel pricing rejected. No recommendation relies on them. URL-only — no lawful local copy available.
+Wrong direct paths for NuFACE (/products/hydrating-aqua-gel), SkinCeuticals (/skincare/hyaluronic-acid-serum/h.a.-intensifier-multi-glycan/S121.html), and Isntree product failed. Correct official NuFACE/SkinCeuticals pages subsequently located. No price inferred from failure.
+Publisher guessed path https://jddonline.com/articles/efficacy-of-cream-based-novel-formulations-of-hyaluronic-acid-of-different-molecular-weights-in-anti-wrin-S1545961611P0990X failed. No unauthorized full paper downloaded.
+Amazon search pages consulted to locate exact products: /s?k=medicube+PDRN+Booster+Gel+300ml; /s?k=Hada+Labo+Gokujyun+Premium+170ml; /s?k=iUNIK+Beta+Glucan+Power+Moisture+Serum+50ml; /s?k=Aveeno+Calm+Restore+Oat+Gel+Moisturizer+1.7; /s?k=Vanicream+Daily+Facial+Moisturizer+3+oz. Only the specific inspected buy boxes support prices.
+General search results/reviews served as discovery only; no uninspected review, retailer, media or search-result deal is used as current evidence.
+
+
+REDDIT FOLLOW-UP — October 12, 2026
+Method: targeted qualitative review of nine directly opened threads. No representative sample, vote ranking, endorsement frequency or authenticity verification. Comments truncated/deleted in places; visible reports only.
+
+[R01] Best product to use with the Medicube Booster Pro?
+URL: https://www.reddit.com/r/koreanskincare/comments/1lx03ji/best_product_to_use_with_the_medicube_booster_pro/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: PDRN gel slippery longer but sticky; OP plus comment with Biodance pads/Alastin.
+Limits: AI mode-order explanation rejected; no measured conductivity.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R02] Medicube booster pro?
+URL: https://www.reddit.com/r/SkincareAddictionLux/comments/1clygt7/medicube_booster_pro/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: Jelly glide praise conflicts with dryness/itching; one Cetaphil use report; mist rewetting.
+Limits: Cetaphil SKU unspecified; unidentified gel complaints not assigned to exact PDRN formula; uncontrolled reports.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R03] Medicube products
+URL: https://www.reddit.com/r/koreanskincare/comments/1klr2mh/medicube_products/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: COSRX snail mucin report followed by MC/Derma settings; jelly users report both better dry texture and stickiness.
+Limits: Exact snail SKU unclear; claimed results do not establish clinical efficacy.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R04] Are these products worth it?
+URL: https://www.reddit.com/r/koreanskincare/comments/1qbh7mp/are_these_products_worth_it/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: COSRX peptide-booster user on third bottle describes device lubrication, little tack on reapplication.
+Limits: Exact mode unspecified; one self-report.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R05] Medicube booster pro Tips?
+URL: https://www.reddit.com/r/KoreanBeauty/comments/1uiadm9/medicube_booster_pro_tips/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: AGE-R gel recommendation; separate user names AXIS-Y PDRN gel toner for longer Booster slip.
+Limits: Single reports; long ownership duration claim uncertain; ultrasound question is not a positive use report.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R06] Products to use with the booster pro
+URL: https://www.reddit.com/r/KoreanBeauty/comments/1pymkr8/products_to_use_with_the_booster_pro/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: Beginner uses SKIN1004/TAHNYC in Booster and G&G/Nuorganic in MC/Derma.
+Limits: Added EGF and multiple devices/products confound; additive mixture not recommended.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R07] Medicube Booster Pro causing dryness?
+URL: https://www.reddit.com/r/SkincareAddiction/comments/1hpwlkg/product_question_medicube_booster_pro_causing/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: Several self-reports of dryness; OP improved after pause; jelly did not help OP, helped another.
+Limits: No incidence or causal ingredient established; named Purito/BOJ routine is not a positive device pairing.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R08] I bought the Medicube Booster Pro and kinda need help
+URL: https://www.reddit.com/r/30PlusSkinCare/comments/1bo1mqb/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: Commenter actually used propolis, glutathione serum and sheet mask in Booster.
+Limits: OP lists routine and asks how to use device; not proof all routine products paired successfully.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R09] What products to use with Medicube Age-R Pro?
+URL: https://www.reddit.com/r/KoreanBeauty/comments/1qjigfs/what_products_to_use_with_medicube_ager_pro/
+Accessed: 2026-10-12 (America/Chicago)
+Class: consumer anecdote — Reddit; primary first-person reports where specified
+Used in: 09_booster_pro_hydration_bases_and_value_buys — Reddit supplement
+Supports / key record: Capsule cream use; OP asks about existing COSRX HA/TIRTIR/Nivea.
+Limits: Questions not counted as successful pairing; spicule/acid advice not adopted.
+Local preservation: compact paraphrase retained in this plain-text log; full thread URL-only, no full-page capture made.
+Status/recheck: live public thread in research browser; comments and referral offers can change.
+
+[R10] COSRX 6 Peptide Skin Booster
+URL: https://www.cosrx.com/products/the-6-peptide-skin-booster-serum-bundle
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: Reddit candidate label cross-check
+Supports / key record: 150 mL, toner-like; humectants, niacinamide, HA/peptides in INCI. No device-specific glide trial.
+Limits: formula may change; consumer experience does not establish safety/efficacy with Booster.
+Local preservation: source_docs/hydration_base_2026-10-12/cosrx_6peptide.html; HTML, 2026-10-12, sha256 b1b6080f013b4ef1d83887ed95f4eb01802ffff05f5977f9e7418fefee8e94a5
+Status/recheck: live, verify delivered label.
+
+[R11] Geek & Gorgeous Hydration Station
+URL: https://geekandgorgeous.us/products/hydration-station
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: Reddit candidate label cross-check
+Supports / key record: 5% glycerin, 1% ectoin, light gel cream; normal/combination/oily positioning. No device validation.
+Limits: formula may change; consumer experience does not establish safety/efficacy with Booster.
+Local preservation: source_docs/hydration_base_2026-10-12/gg_hydration_station.html; HTML, 2026-10-12, sha256 3ea482ee16699bbc58ee6b80dd69b797a88ef763390edef387a62a5b64f891a6
+Status/recheck: live, verify delivered label.
+
+[R12] AXIS-Y Triple PDRN Gel Toner
+URL: https://www.axis-y.com/products/triple-pdrn-gel-toner
+Accessed: 2026-10-12 (America/Chicago)
+Class: official product
+Used in: Reddit candidate label cross-check
+Supports / key record: 270 mL; current official INCI includes retinal and rose flower water. Amounts undisclosed; do not treat as active-free base.
+Limits: formula may change; consumer experience does not establish safety/efficacy with Booster.
+Local preservation: source_docs/hydration_base_2026-10-12/axisy_pdrn_toner.html; HTML, 2026-10-12, sha256 82131c781dfd27c213ff2884968d4113b85835319d54679341562262c0a258a6
+Status/recheck: live, verify delivered label.
+
+Excluded discovery notes:
+https://www.reddit.com/r/koreanskincare/comments/1kn0dlm — Hada Labo in broader routine, Mini uses PDRN gel; not exact-Pro Hada glide evidence. Indexed excerpt only.
+https://www.reddit.com/r/30PlusSkinCare/comments/tygtj4 — Hada Labo question/aloe complaint concerns NuFACE; not exact-Pro use. Indexed excerpt only.
+https://www.reddit.com/r/SkincareAddiction/comments/1551nlj — Booster-H thread aloe/ultrasound discussion; not exact-Pro validation. Indexed excerpt only.
+General routine-shopping threads, Reddit-derived aggregation sites, unrelated posts and sales/referral codes were not used for the shortlist. No named full-Pro aloe/ultrasound-gel experience was validated here; absence in this search is not proof none exist.
+Medicube Collagen Jelly Cream direct official URL returned unavailable; no new formula-specific alcohol attribution adopted from Reddit.
+Change note: added actual product-use reports, three primary formula cross-checks and explicit rejection of AXIS-Y as a bland base; earlier Hada recommendation remains formulation inference.

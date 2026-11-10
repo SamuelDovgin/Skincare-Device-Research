@@ -1,0 +1,487 @@
+
+Would you say it's comparable to newa?
+
+Worked for 28s
+Yes. The Silk’n Titan is genuinely comparable to the corded NEWA in RF heating power, but I would favor NEWA for collagen remodeling.
+
+Both are legitimate at-home radiofrequency devices, not just LED or microcurrent gadgets. Their biggest difference is how they deliver heat into the skin.
+
+Silk’n Titan vs. NEWA
+Specification
+
+Silk’n Titan (pictured)
+
+NEWA (corded)
+
+Maximum RF output
+
+10 W
+
+10 W ±20%
+
+Frequency
+
+1 MHz ±30%
+
+1 MHz
+
+Electrodes
+
+3
+
+6
+
+RF arrangement
+
+Multipolar/bipolar
+
+3DEEP multi-electrode
+
+Temperature protection
+
+Yes
+
+Yes, 42°C cutoff
+
+Red light
+
+630 nm
+
+No
+
+Infrared light
+
+850 nm
+
+No
+
+Peer-reviewed clinical evidence
+
+Yes, related Silk’n HST system
+
+Yes, multiple studies
+
+Specifications are from the Silk’n manual and FDA documentation for NEWA. 
+
+Amazon Images
++2
+
+Why I favor NEWA: Its six-electrode arrangement is specifically designed to distribute RF energy through the dermis while reducing excessive heating near the skin surface. Silk’n's three-electrode design also heats tissue, but equal wattage doesn't establish equal heating depth or collagen stimulation.
+
+NEWA's advantage is plausible based on its engineering, although I couldn't find a direct clinical comparison proving that NEWA outperforms Titan.
+
+What the clinical research shows
+NEWA — stronger evidence for collagen-related effects
+
+A 12-week study involving 47 participants reported improvements in skin firmness, elasticity, and instrument-measured dermal collagen content. Forty-five completed the study. 
+
+PubMed
+
+Silk’n — credible wrinkle-reduction evidence
+
+A study of the related Silk’n HST system enrolled 33 participants and reported significant improvements in wrinkles around the eyes after six weeks. This supports the technology, but it doesn't directly establish the pictured Titan's effectiveness. 
+
+PubMed
+
+Which would I buy?
+Assuming both devices are working properly:
+
+Silk’n Titan at $80: A reasonable value for a genuine RF device, with red and infrared light as extras.
+
+NEWA at $100: My preferred purchase for collagen-focused treatments because of its electrode arrangement and clinical evidence.
+
+At age 26, though, neither has been shown to preserve youthful collagen over decades. NEWA's FDA documentation specifically notes that effectiveness in people younger than 37 was not established. 
+
+Innolitics
+
+My conclusion: The Silk’n is in the same general class as NEWA, and potentially capable of similar modest results. But I would spend the extra $20 on NEWA for your collagen-banking goal.
+
+Why specifically do you like newa. And max temp on silkn
+
+Worked for 26s
+Silk’n Titan/BellaVisage has a maximum skin-temperature cutoff of approximately 43°C (109.4°F). Its manual says heating stops when the sensor detects temperatures in the 41–43°C range, then resumes after cooling. NEWA cuts off at approximately 42°C (107.6°F). 
+
+device.report
++1
+
+So temperature is not a meaningful advantage for NEWA.
+
+Why I favor NEWA
+Reason
+
+Why it matters
+
+1. Collagen measurements
+
+NEWA's 12-week study found improvements in instrument-estimated dermal collagen content, not just visible wrinkles.
+
+2. Six electrodes
+
+NEWA's three pairs of electrodes are designed to distribute RF heating within the dermis while limiting surface heating.
+
+3. Better-documented testing
+
+FDA documents report NEWA delivering 10 W into a 360-ohm test load, with verified temperature controls.
+
+4. More direct clinical evidence
+
+NEWA has studies involving 47 and 69 participants. A related Silk’n HST study enrolled 33.
+
+
+PubMed
++2
+However, there are important qualifications.
+
+The collagen measurement in NEWA's study used a SIAscope, an indirect optical measurement, not a collagen biopsy.
+
+Silk’n also has positive clinical evidence for wrinkle reduction.
+
+There is no head-to-head trial proving NEWA creates more collagen.
+
+Both devices have a maximum RF output specification of approximately 10 W at 1 MHz. 
+
+device.report
++1
+
+Temperature comparison
+Silk’n BellaVisage/Titan
+
+43°C
+NEWA
+
+42°C
+Manufacturer skin-surface cutoff specifications, not measured temperatures throughout the dermis.
+One detail from your photo: the booklet says BellaVisage, although the seller calls the device Titan. The BellaVisage manual confirms the 43°C upper cutoff and 10 W RF rating. 
+
+device.report
+
+Would I still buy NEWA?
+Yes, slightly, for its better-documented RF delivery and collagen-related measurements. But my preference is based on evidence quality, not proof of superior results.
+
+One important consideration for you at 26: NEWA's FDA documentation states that effectiveness below age 37 was not established, and its original labeling advises against use by men because safety was not tested and facial hair may create burn risks. 
+
+Innolitics
+
+For your goal of long-term collagen banking, neither device has demonstrated that preventive benefit in young adults. I wouldn't pay a large premium for NEWA over a working Silk’n.
+
+Silkn fda yesting?
+
+Worked for 27s
+Yes. Silk’n Titan has FDA clearance, and its FDA documentation is particularly interesting because it directly compares its RF technology with NEWA.
+
+I found two relevant FDA clearances:
+
+Device
+
+FDA clearance
+
+Date
+
+Original Silk’n Titan / HST
+
+K162784
+
+March 25, 2017
+
+Silk’n Titan AllWays (newer version)
+
+K230013
+
+August 30, 2023
+
+The FDA device registry explicitly identifies the original Silk’n Titan under K162784. Both clearances are for Class II devices intended to reduce wrinkles. 
+
+DEVICE: Silk&#39;n (17290015763858)
++2
+
+You can read the original 
+FDA Silk’n Titan/HST clearance summary
+.
+
+What FDA testing actually showed
+The original Titan/HST underwent bench testing for RF power accuracy, overheating protection, temperature behavior, electrical safety, and software safety. It also had a clinical study. 
+
+K162784.510kSummary.FINAL.docx
+
+ORIGINAL SILK’N HST CLINICAL STUDY — FDA K162784
+
+30
+Study participants
+6 weeks
+Initial treatment period
+90–97%
+Improved at least one wrinkle grade, depending on evaluator
+1.49
+Average improvement in wrinkle severity score
+The study used 21 treatments over six weeks, followed by maintenance treatments. Three blinded dermatologists evaluated photographs at follow-up. No unexpected adverse events were reported. 
+
+K162784.510kSummary.FINAL.docx
+
+The newer Titan AllWays also underwent clinical testing in 32 women, with a 10-week treatment course. It achieved an average wrinkle score improvement of 1.39 points, with no unexpected adverse events reported. 
+
+Access Data FDA
+
+These are encouraging findings, but they demonstrate wrinkle improvement rather than directly measuring new collagen production. The publicly available FDA summaries also do not establish superiority over sham treatment.
+
+The surprising connection to NEWA
+The original Silk’n FDA submission actually names NEWA (DEN150005) as a reference predicate device.
+
+FDA documents state that both devices use:
+
+1 MHz RF
+
+The same nominal RF output power
+
+A similar underlying RF-heating mechanism
+
+
+K162784.510kSummary.FINAL.docx
+That makes the case for Silk’n stronger than I initially suggested. I would no longer assume NEWA is better at collagen stimulation purely because it has six electrodes instead of three. The actual depth and uniformity of heating haven't been established in a head-to-head comparison.
+
+Important limitation for you
+The original Titan's FDA-cleared indication covers mild-to-moderate wrinkles around the eyes in adult women with Fitzpatrick skin types I–IV. The studies don't establish effectiveness for men, people your age, or preventive collagen banking.
+
+My updated assessment: The corded Silk’n pictured is a credible competitor to NEWA, with actual FDA-reviewed clinical results. At similar prices, I would consider them much closer in value than my earlier comparison suggested.
+
+The key missing evidence for both is direct proof of how much new dermal collagen their treatments create.
+
+User attachment
+What model is this. Can this value be beat?
+
+Worked for 54s
+Good price
+Silk’n BellaVisage H2111/H2112
+$39.90
+Your pictured unit was manufactured October 28, 2020, according to the label.
+
+Silk’n BellaVisage Hybrid - Walmart.ca
+This belongs to Silk’n's FaceTite/Titan RF platform, sold under the BellaVisage name. It has five intensity settings, RF heating, red light, and infrared light.
+
+Importantly, it isn't an ordinary inexpensive facial massager. Its published specifications include 1 MHz radiofrequency and a maximum RF output listed as 10 W in the Titan/BellaVisage specifications, although a FaceTite manual for the same H2111/H2112 model identifiers lists 12 W. 
+
+My online store dba Expo Int'l
++1
+
+Can you beat $39.90?
+Yes, slightly. I found a cheaper listing for the same H2111/H2112 model.
+
+eBay listing
+
+Total before tax
+
+Condition
+
+H2111/H2112 — Julia’s Gadgets
+
+$36.74 ($23.75 + $12.99 shipping)
+
+Open box, 30-day returns
+
+BellaVisage — your listing
+
+$39.90 (free shipping)
+
+Open box, no returns
+
+BellaVisage HYBRID — different H2120 model
+
+$32.89 ($19.99 + $12.90 shipping)
+
+Used, no returns
+
+
+eBay
++2
+The third listing is for the newer H2120, so it is not an identical-model comparison. I also found a sold H2120 listing at $24.50 before any shipping. 
+
+eBay
+
+Which would I pick?
+I slightly prefer your $39.90 listing because the actual device is photographed powered on, the seller has 99.7% positive feedback, and shipping is free. The cheaper H2111/H2112 is worth considering, especially because it accepts returns.
+
+Before buying, I'd confirm the power adapter is included and the device actually heats under proper skin-contact conditions. The green light proves it powers on, not that RF heating works.
+
+For $40, I think this is an excellent value for experimenting with at-home RF. I wouldn't spend $80–$100 on another original Titan unless there were meaningful differences in its condition or accessories.
+
+Can you create an entire document on every single model number you can find. Relative power of rf heating and features. Which you would buy at each price range
+
+Worked for 5m 54s
+Key finding: the most powerful documented Silk’n model isn't the newest Titan
+The most important discovery is that Silk’n FaceTite MultiPlatform H2501/H2501A has a published maximum RF output of 20 W, compared with 10 W for the original Titan, BellaVisage, FaceTite Z, and Titan Mini. Its manual explicitly identifies that as RF output—not merely the adapter's wattage. 
+
+device.report
++3
+
+That makes the MultiPlatform especially interesting for your goal of maximizing RF heating per dollar. However, 20 W maximum doesn't necessarily mean twice the collagen stimulation: electrode geometry, resistance, thermal control, treatment area, and delivered energy all matter.
+
+The $39.90 BellaVisage you found also remains a compelling budget option. Its core RF specification is in the same nominal 10 W class as the original Titan, so I wouldn't dismiss it merely because it's older.
+
+I've completed the 6-page Silk’n RF Model Atlas & Buyer's Guide, with 11 identified device and attachment model numbers, FDA documentation, technical specifications, and my recommended buying prices.
+
+PDF guide
+
+Formatted for reading
+
+Download PDF
+
+Editable document
+
+Microsoft Word format
+
+Download DOCX
+
+My final ranking by published RF power
+Model family
+
+Maximum RF output
+
+My target used price
+
+Silhouette H2101/H2102 — body only
+
+24 W
+
+Not for face
+
+FaceTite MultiPlatform H2501
+
+20 W
+
+$100–160
+
+Titan MultiPlatform H2502 with RF head
+
+15–20 W*
+
+$130–200
+
+Titan / BellaVisage H2111/H2112
+
+10 W
+
+$30–45
+
+FaceTite Z / Revive H2120/H2130
+
+10 W
+
+$50–70
+
+Titan Mini H2600
+
+10 W
+
+$50–80
+
+*The H2502 has different published specifications across manual revisions. The newer North American document reports 15 W, while an earlier manual reports 20 W with its large RF attachment. 
+
+Silk'n Brand Portal
++1
+What I would actually buy
+At $39.90, your BellaVisage remains my best low-cost recommendation if it's functioning properly. If you want a substantial hardware upgrade, I would look for a complete H2501 or H2502 MultiPlatform kit instead of paying $80–$120 for another basic 10 W model.
+
+The guide also includes the H2600's actual power-versus-resistance measurements, the original Silk’n FDA clearance K162784, and the newer Titan AllWays clearance K230013. 
+
+User manual and instructions
++2
+
+Both finished documents have also been saved to your Library.
+
+FaceTite MultiPlatform H2501
+
+This is 20 w of rf??? Can you find fda clearance backing this up. What is top skin temp?
+
+Worked for 43s
+Yes—the Silk’n FaceTite MultiPlatform H2501 really does have a manufacturer-published maximum RF output of 20 W. Its stated maximum skin temperature is 43°C (109.4°F).
+
+However, I found an important distinction: I can verify the 20 W rating in Silk’n's official manual, but I have not found an FDA clearance specifically validating the H2501 at 20 W.
+
+페이스타이트 멀티플랫폼 - 실큰코리아
+Silk’n FaceTite MultiPlatform H2501
+
+20 W
+Manufacturer-specified maximum RF output
+43°C
+Manufacturer-specified maximum skin temperature
+RF frequency	1 MHz ±30%
+RF technology	Bipolar RF
+Temperature control	Automatic RF interruption at approximately 40–43°C
+Battery	4,000 mAh rechargeable lithium
+Additional technology	Red LED, infrared, optional EMS head
+Sources: 
+Official H2501 manual
+, technical specifications and temperature-safety sections; 
+Silk’n product page
+. 
+
+ManualsLib
++2
+What does the FDA actually confirm?
+I found these two relevant FDA clearances:
+
+FDA record
+
+Device
+
+FDA-documented RF power
+
+K162784
+ (2017)
+
+Original Silk’n HST/Titan
+
+10 W ±20%
+
+K230013
+ (2023)
+
+Titan AllWays
+
+10 W ±20%
+
+H2501
+
+FaceTite MultiPlatform
+
+20 W claimed by manufacturer; FDA confirmation not found
+
+The 2023 FDA filing explicitly confirms that the Titan AllWays and original HST have the same RF power specification. It also describes testing of RF parameters, temperature profiles, and overheating protection. 
+
+K162784.510kSummary.FINAL.docx
++1
+
+Neither clearance identifies the H2501 or verifies its 20 W output.
+
+This doesn't prove the H2501 lacks regulatory clearance under some other designation. It means I cannot substantiate that specific claim from the FDA records I found.
+
+Why 20 W doesn't necessarily mean stronger collagen remodeling
+Here's the important engineering distinction:
+
+ORIGINAL TITAN
+
+10 W
+H2501 MULTIPLATFORM
+
+20 W
+Nominal maximum RF output specifications, not independently measured power delivered into skin.
+Both devices aim to prevent the skin surface from exceeding approximately 43°C.
+
+The H2501's additional rated power could allow it to heat tissue more rapidly or maintain treatment temperature under a greater thermal load. But once its temperature sensor triggers, the device reduces heating by interrupting RF delivery.
+
+Therefore, we don't know whether it delivers substantially more energy throughout a treatment or reaches a greater depth than the 10 W Titan.
+
+My updated assessment
+The H2501 is technically intriguing, but I would not call it a proven 20 W collagen-remodeling upgrade over NEWA or the original Titan. That requires bench measurements under comparable loads and ideally tissue-temperature measurements at depth.
+
+Also worth noting: Silk’n's own H2501 FAQ states the device is not intended to have a preventive effect and works best on visibly mature skin. 
+
+Silk'n
+
+For your comparison, I would want Silk’n to supply three things before paying substantially more for the H2501: its applicable FDA 510(k) number, measured RF output into a specified resistance, and temperature-versus-depth measurements.
+
+The manufacturer manual clearly supports 20 W maximum and 43°C cutoff; the FDA evidence supporting those specific H2501 numbers remains unverified.
+
+
+
+
+0 min

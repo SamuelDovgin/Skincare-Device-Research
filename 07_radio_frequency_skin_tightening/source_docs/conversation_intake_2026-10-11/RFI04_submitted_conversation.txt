@@ -1,0 +1,1471 @@
+
+User attachment
+User attachment
+User attachment
+User attachment
+Since it seems I can find really cheap options for silkn should I just go with that. What models should I be okay with
+
+Can you write this all up and compare them. And look up model number on the pic. The third one doesn't but it specifically shows titan messaging. Additionally the last one doesn't have manufacture date
+
+Can you suppose manufacture dates based on model number and just compare the listings and prices and rank
+
+Worked for 2m 40s
+Silk’n Titan vs. BellaVisage: ranking your four eBay listings
+I would lean toward buying one of these inexpensive Silk’n devices rather than paying $100 or more for a used NEWA, provided the seller can demonstrate that the RF heating and temperature controls work properly.
+
+I found something particularly useful: all four listings appear to use the same H2111/H2112 hardware family, despite the different Titan, BellaVisage, and older Silk’n branding.
+
+This is supported by the actual manufacturer manuals:
+
+Silk’n Titan: H2111/H2112
+
+Silk’n BellaVisage: H2111/H2112
+
+Older Silk’n FaceTite: H2111/H2112
+
+Both the Titan and BellaVisage manuals list 10 W maximum RF output, 1 MHz frequency, three RF electrodes, red light, infrared light, and thermal protection. 
+
+ManualsLib
++2
+
+That means you aren't buying meaningfully weaker RF hardware just because the booklet says BellaVisage instead of Titan.
+
+What the four listings actually cost
+Listing
+
+Price
+
+Shipping
+
+Total before tax
+
+A — older H2111/H2112
+
+$19.99
+
+$11.10
+
+$31.09
+
+B — BellaVisage, 2020
+
+$39.90
+
+Free
+
+$39.90
+
+C — Titan with original box
+
+$29.99
+
+$8.00
+
+$37.99
+
+D — older model with two gels
+
+$45.00
+
+$8.27
+
+$53.27
+
+The original Titan manual also specifies an expected equipment service life of five years. That doesn't mean devices automatically fail afterward, but it makes condition and functional testing more important than whether an older unit looks unused. 
+
+Manualzz
+
+1. Detailed assessment of each listing
+Silk’n Skin Care for sale | Shop with Afterpay | eBay Australia
+B — BellaVisage, 2020
+My first choice
+$39.90 delivered
+H2111/H2112 · Manufactured October 28, 2020
+
+This is the listing from NoToRetail, with 99.7% positive feedback across roughly 902 ratings.
+
+Why I like it: The date is clearly legible, the condition is described as new other, the carrying case and adapter are shown, and your earlier screenshot shows it powered on with a green indicator.
+
+It's the newest confirmed-date unit among these four. The illuminated controls don't prove RF heating works, but they are reassuring.
+
+My score: 9/10 for used-device value, conditional on confirming heating.
+
+Silk'n Titan Skin Tightening - TSC.ca
+C — Original Titan, with box
+$37.99 delivered
+Likely H2111/H2112 · Exact manufacture date unknown
+
+The booklet specifically says Titan, and the device has the correct three-electrode treatment head and five-level layout.
+
+Why I like it: The original charger, carrying case, and retail packaging appear to be included. The original Titan launched in the U.S. in October 2017, so I would tentatively place this unit somewhere from 2017 into the early 2020s, not assign a precise year. 
+
+PR Newswire
+
+The seller's Hair Removal description is incorrect. This Titan is a facial RF wrinkle-treatment device, not an IPL hair-removal machine.
+
+My score: 8/10. Particularly attractive if the seller verifies heating.
+
+Silk'n FaceTite ránctalanító és arcsimító készülék - eMAG.hu
+A — Cheapest H2111/H2112
+$31.09 delivered
+H2111/H2112 · Date appears October 30, 2018
+
+The label is a little blurry, but it appears to read 2018-10-30. It's clearly the H2111/H2112 family.
+
+Why it's appealing: It's your cheapest option, and technically should offer the same general RF functionality as the 2020 BellaVisage.
+
+My concern: The supplied screenshot doesn't clearly establish that the original power adapter is included or that the device works. It is also approximately two years older than listing B.
+
+My score: 7.5/10. Could become first place if the seller confirms the adapter and heating.
+
+Silk'n FaceTite – Huidverjongingsapparaat Gezicht – Anti-aging met RF, LED & infrarood... | bol
+D — Older INNO / FaceTite version
+$53.27 delivered
+H2111/H2112 · Exact manufacture date unknown
+
+I can read the H2111/H2112 identifier and the older INNO labeling on the treatment device.
+
+The age clue: I matched the INNO-style label against earlier Silk’n FaceTite documentation, including a 2017 manual showing a similar Netherlands distributor address and model number. That makes an approximately 2014–2018-era design plausible, although the unit could have been manufactured later. 
+
+antiage.co.il
++1
+
+The two included gel tubes look like a bonus, but I would not value them unless their expiration dates and seals are verified. The plug also appears to involve an international adapter.
+
+My score: 5/10 at $53.27. Not competitive with the other three.
+
+2. The power difference between older and newer labels
+This is worth emphasizing because I found actual discrepancies between manufacturer manuals.
+
+Specification
+
+Older FaceTite manual
+
+Titan / BellaVisage manual
+
+Model
+
+H2111/H2112
+
+H2111/H2112
+
+Max RF
+
+12 W
+
+10 W
+
+Frequency
+
+1 MHz ±30%
+
+1 MHz ±30%
+
+Red light
+
+620 ±20 nm
+
+630 ±20 nm
+
+Infrared
+
+850 ±20 nm
+
+850 ±20 nm
+
+Surface heating cutoff
+
+~42–43°C
+
+~41–43°C
+
+Power supply
+
+12 V, 1.5 A
+
+12 V, 1.5 A
+
+Treatment head
+
+3 electrodes
+
+3 electrodes
+
+Sources: 
+FaceTite technical manual
+ and 
+BellaVisage manual
+. 
+
+ManualsLib
++1
+
+Could the fourth device actually be stronger? Possibly, because its older label style matches the era when Silk’n published the 12 W FaceTite specifications. But the physical label doesn't state its RF output, and the H2111/H2112 designation was used with both specifications.
+
+I would not pay more based on that nominal 2 W difference. It's unknown whether the older device delivers greater sustained heating or better dermal remodeling.
+
+Also, note that the listed 12 V × 1.5 A = 18 W is the power adapter's maximum DC capacity, not the measured RF output.
+
+3. Which Silk’n models would I be comfortable buying?
+These are my personal target prices for complete, working used devices.
+
+Model family
+
+RF specification
+
+My maximum target price
+
+Recommendation
+
+H2111/H2112 — Titan, BellaVisage, FaceTite
+
+10–12 W depending on manual
+
+$45
+
+Best budget value
+
+H2120/H2130 — FaceTite Revive
+
+10 W
+
+$50
+
+Good if battery healthy
+
+H2600 — Titan Mini
+
+10 W
+
+$60
+
+Acceptable for portability
+
+FAC01 — European FaceTite Mini
+
+13 W
+
+$60
+
+Interesting, verify variant
+
+Titan AllWays
+
+10 W class
+
+$80
+
+Only if you want cordless
+
+H2501 — FaceTite MultiPlatform
+
+20 W listed
+
+$150
+
+Interesting, but not proven superior
+
+H2502 — Titan MultiPlatform
+
+15–20 W across manuals
+
+$175
+
+Useful for larger RF head
+
+These are buying thresholds, not predictions of current market price or relative clinical effectiveness.
+
+For your priorities, my favorite remains the original corded H2111/H2112. It avoids battery deterioration, has published RF specifications, and is cheap enough that the financial risk is relatively small.
+
+I would avoid confusing it with similarly named Silk’n devices such as Flash&Go, BellaFlash, Infinity, or FaceFX. Those use different technologies.
+
+4. What I would check before purchasing
+Used RF device inspection
+
+0/5 checked
+
+
+The original power adapter is included, with the correct voltage and polarity.
+
+The device powers on and all five levels can be selected.
+
+The seller confirms gentle RF warmth during proper use with conductive gel and skin contact.
+
+The treatment electrodes and housing show no corrosion, cracks, or damage.
+
+The listing accepts returns if the device is defective or significantly not as described.
+The manufacturer says heat is delivered only when the treatment head is in full skin contact with conductive gel. So a video of the power indicator alone cannot establish that the RF system works. 
+
+device.report
+
+Even a warmth demonstration isn't a formal verification of temperature-sensor accuracy. For an older device, a return policy matters.
+
+5. My final ranking
+1
+B — 2020 BellaVisage
+
+Best combination of known age, condition, completeness and seller reputation
+
+$39.90
+2
+C — Original Titan
+
+Complete-looking original Titan kit; misleading seller description
+
+$37.99
+3
+A — 2018 H2111/H2112
+
+Best price, but accessories and operation need confirmation
+
+$31.09
+4
+D — Older FaceTite
+
+Potentially older, international adapter, expensive for its condition
+
+$53.27
+Should you choose Silk’n over NEWA?
+At these prices, I would favor a tested Silk’n over paying substantially more for a used NEWA, assuming the device's instructions and contraindications are appropriate for you. There's no convincing head-to-head clinical evidence that NEWA's six-electrode design produces more collagen than Silk’n's three-electrode system.
+
+There is still a health limitation: the FDA-cleared wrinkle indications and clinical studies don't establish the benefit of preventive collagen treatments at age 26, and your suitability—particularly around facial hair—deserves a dermatologist's assessment. I would not treat maximum power or the 43°C cutoff as a reason to push treatment intensity.
+
+My choice would be listing B at $39.90. You're paying only $8.81 more than the cheapest listing for a unit with a clearly confirmed 2020 manufacturing date, photographed complete accessories, and visible power-on evidence. That is a reasonable premium for a used electrical skincare device.
+
+If the seller of listing A can demonstrate it heats correctly, includes the original adapter, and allows returns, then its $31.09 price makes it an equally reasonable purchase.
+
+User attachment
+So it was actually made after the newa so it might be better
+
+Can you do a last comparison to this. And try to make a case for this or the silkn ones
+
+Worked for 53s
+After comparing the FDA filings, clinical studies, electrode designs, and your actual listings, I think NEWA has a plausible technical advantage, but Silk’n is the significantly better value at the prices you're finding.
+
+The fact that your Silk’n was manufactured in 2020, after NEWA's original FDA clearance in 2015, is interesting. However, manufacturing date doesn't establish technological superiority. Silk’n's RF-equipped Titan/HST design received FDA clearance in 2017, and NEWA's six-electrode architecture was already established by then. 
+
+Access Data FDA
++1
+
+1. Final technical comparison
+Newa Classic box set (multisource radiofrequency home-use device) สีงาช้าง (พร้อมส่ง) | Shopee Thailand
+NEWA Classic
+
+$130
+Your Facebook Marketplace listing
+Silk'n Titan Skin Tightening - TSC.ca
+Silk’n BellaVisage / Titan
+
+$39.90
+Your eBay listing, manufactured 2020
+Specification
+
+NEWA Classic
+
+Silk’n Titan
+
+FDA clearance
+
+2015
+
+2017
+
+Maximum nominal RF
+
+10 W ±20%
+
+10 W ±20%
+
+Frequency
+
+1 MHz
+
+1 MHz
+
+RF electrodes
+
+6
+
+3
+
+Electrode technology
+
+Phase-controlled 3DEEP
+
+Bipolar/multipolar RF
+
+Skin temperature cutoff
+
+~42°C
+
+~43°C
+
+Red LED
+
+No
+
+630 nm
+
+Infrared LED
+
+No
+
+850 nm
+
+Initial treatment
+
+4–5 times/week, 4 minutes/area
+
+2 times/week, 10–15 minutes/area
+
+FDA indication
+
+Mild-to-moderate facial wrinkles
+
+Mild-to-moderate wrinkles around the eyes
+
+Corded
+
+Yes
+
+Yes
+
+
+accessdata.fda.gov
++3
+2. The strongest case for buying NEWA
+I see three meaningful advantages.
+
+First: more sophisticated electrode control. NEWA's six-electrode 3DEEP system independently controls the polarity of electrodes to shape the RF current pathways. Its goal is to heat the dermis while limiting excessive heating of the epidermis. That's a legitimate engineering difference—not simply marketing.
+
+However, no direct comparison has demonstrated that this creates more collagen than Silk’n.
+
+Second: stronger collagen-related research. A 2016 study enrolled 47 men and women using NEWA over 12 weeks. It reported statistically significant improvements in skin firmness, elasticity, and collagen-related optical measurements. Forty-five completed the trial. The collagen assessment used a SIAscope, not tissue biopsy, and the study wasn't a randomized sham-controlled comparison. 
+
+PubMed
+
+Third: broader FDA-cleared treatment indication. NEWA's FDA clearance covers facial wrinkles generally, while the original Silk’n HST clearance specifically covers wrinkles around the eyes. That's a meaningful difference in the scope of the supporting regulatory evidence, even though Silk’n's manual describes additional treatment areas. 
+
+Access Data FDA
++1
+
+3. The strongest case for Silk’n
+Silk’n's FDA submission actually names NEWA as a reference predicate and specifically states that the two devices have the same nominal RF frequency and power.
+
+Silk’n also passed its own RF accuracy, thermal-safety, electrical-safety, and clinical testing. The clinical study enrolled 30 participants and reported improvement in wrinkle severity after treatment. 
+
+K162784.510kSummary.FINAL.docx
+
+That makes it difficult to argue that Silk’n is just an inferior imitation.
+
+Silk’n also has a few practical advantages: red and infrared LEDs as additional modalities, a potentially broader range of treatment areas in its manual, and cheaper manufacturer gel.
+
+Ongoing costs matter
+Cost
+
+NEWA
+
+Silk’n
+
+Your used purchase price
+
+$130
+
+$39.90
+
+Manufacturer gel listed price
+
+$29
+
+$15.99
+
+Total with one gel
+
+$159
+
+$55.89
+
+Manufacturer gel availability
+
+Currently out of stock
+
+Listed for sale
+
+NEWA instructs users to use its own activator gel. Silk’n sells its Slider Gel for Titan devices. 
+
+NEWA AE
++2
+
+The NEWA pictured doesn't visibly include gel, so I'd want to resolve gel availability before buying.
+
+4. Does NEWA's design really penetrate deeper?
+This is the decisive unanswered question.
+
+THEORETICAL RF CURRENT PATHWAYS — NOT MEASURED SKIN DEPTHS
+
+
+The different electrode arrangements can create different electrical fields, but these sketches do not establish the depth, uniformity, or actual temperature of heating.
+NEWA may have an advantage in controlling the RF current distribution. But Silk’n has demonstrated wrinkle-reduction efficacy despite its simpler electrode layout. Without matched tissue-heating measurements, I cannot assign NEWA a credible percentage advantage in collagen stimulation.
+
+5. What I would pay
+Device
+
+Price
+
+My judgment
+
+Silk’n 2018 H2111/H2112
+
+$31.09
+
+Excellent if fully working
+
+Silk’n 2020 BellaVisage
+
+$39.90
+
+Best value
+
+Original Silk’n Titan
+
+$37.99
+
+Nearly tied with BellaVisage
+
+NEWA Classic
+
+$90–100
+
+Worth considering if complete and tested
+
+NEWA Classic
+
+$130
+
+Too much premium for the evidence available
+
+The photographed NEWA appears to be the correct corded Classic, with its manual, travel pouch, cap, and illuminated controls. But I can't establish its manufacturing date from the image, and the blue indicator alone doesn't verify RF heating.
+
+My final choice
+If I were comparing the devices strictly for their engineering and evidence, with identical price and suitable labeling, I would lean NEWA because its electrode architecture, broader facial indication, and additional clinical measurements give me more confidence in its ability to deliver a controlled RF treatment.
+
+But with your actual listings, I'd choose the $39.90 Silk’n BellaVisage over the $130 NEWA. You're saving $90 without giving up the same nominal RF power class, thermal control, or FDA-reviewed evidence of wrinkle improvement.
+
+One important caveat remains: you're 26 and male. NEWA's original FDA labeling advises against use in men because of insufficient safety testing and possible facial-hair follicular burns, and neither device has established benefits for collagen banking in someone your age. A later NEWA study included men, but it doesn't establish preventive benefits or override the labeling. 
+
+Access Data FDA
++1
+ I'd check suitability with a dermatologist before using either.
+
+My buying threshold: I'd only reconsider NEWA if the seller accepted around $90–$100, it passed an appropriate functional inspection, and a suitable gel supply was available. Otherwise, the 2020 Silk’n is the much more economical purchase, with no convincing evidence that it will produce worse collagen results.
+
+Does NEWA's design really penetrate deeper?
+
+Can you explore more into this and the patent. Since geometry seems important. Can you help
+
+Also 2 min vs 10 to 15 min
+
+Is this compare one area vs whole face. So what is total treatment time of both
+
+And can you find any better prices on eBay for silkn
+
+Worked for 1m 33s
+NEWA vs. Silk’n: RF penetration, treatment time, and the best used prices
+1. Does NEWA's 3DEEP technology actually heat deeper?
+There is a credible physical reason to think NEWA can distribute RF energy deeper than a conventional bipolar device. After examining EndyMed's patents and research, I think this is NEWA's strongest technical argument over Silk’n.
+
+However, there's a distinction between proving that 3DEEP technology can produce a deeper heating pattern and proving that the 10 W NEWA Classic penetrates deeper than the 10 W Silk’n Titan.
+
+The first has supporting engineering research. The second has not been established by a direct comparison.
+
+The core patent
+US8206381B2 — Electrosurgical methods and devices employing phase-controlled radiofrequency energy
+
+EndyMed / inventors Yoram Harth and Daniel Lischinsky
+
+Priority: January 17, 2006 · Granted: June 26, 2012
+
+Original foundational 3DEEP patent
+
+Read patent
+
+The central idea is phase-controlled delivery from multiple RF sources, rather than simply using more electrodes. A 2013 scientific review explains that adjacent electrodes with matching electrical polarities can suppress some shallow current paths while creating fields that extend farther into tissue. 
+
+Google Patents
++1
+
+How the geometry works
+CONCEPTUAL SIDE VIEW — NOT TO SCALE
+
+
+In simplified terms, the idea is to reduce electrical current that takes a short path directly between neighboring electrodes at the skin surface. Proper phase relationships and electrode placement can encourage more current through deeper tissue.
+
+That's a meaningful engineering advantage in principle. But it's important not to interpret the patent diagram as a measured heating-depth comparison of these two consumer devices.
+
+2. The research supporting deeper heating—and the big caveat
+EndyMed has published a 
+technical explanation of 3DEEP
+ with a comparison of ordinary bipolar RF and phase-controlled RF.
+
+A 2013 paper contains an especially interesting figure: its computer simulation illustrates a treatment geometry intended to keep the epidermis below 43°C while potentially reaching temperatures as high as 57°C in deeper tissue. 
+
+EndyMed
+
+But that was not a measurement made with NEWA Classic.
+
+The researchers used the professional EndyMed PRO, which could operate at up to 65 W; the study treatments used 33 W. The home NEWA has a maximum nominal output of 10 W. Consequently, we cannot transfer the professional machine's simulated deep-tissue temperatures to NEWA. 
+
+EndyMed
+
+What makes the patent interesting is its claim that RF generators can be phase-shifted so electrical currents enter tissue at an angle, potentially closer to perpendicular to the surface. One version uses several generators; another uses a generator and multiple phase-shifting circuits. 
+
+Google Patents
+
+The unresolved technical questions are whether NEWA Classic implements the same degree of independent phase control as the professional system and how its actual temperature distribution compares with Titan.
+
+What the FDA proves for NEWA
+The FDA bench-testing report confirms that NEWA:
+
+Delivers 10 W at a specified 360-ohm electrical load.
+
+Operates around 1 MHz.
+
+Interrupts RF heating when the temperature sensor detects approximately 42°C.
+
+Uses pulsed delivery with 300 ms or 450 ms on-time per 750 ms cycle, depending on the power setting.
+
+The public FDA report does not publish a mapped dermal-temperature profile or confirm the number of independently controlled RF phases used in the Classic device. 
+
+Access Data FDA
+
+That is the limitation preventing me from confidently saying NEWA achieves a particular number of millimeters more penetration than Silk’n.
+
+3. Treatment times: the earlier comparison was misleading
+NEWA takes 4 minutes per treatment area, not 2. The FDA filing says four minutes per area across up to six areas. Silk’n Titan takes 10–15 minutes per area, also with six areas in its manual. 
+
+Access Data FDA
++1
+
+MANUFACTURER-RECOMMENDED ACTIVE TREATMENT TIME
+
+NEWA Classic
+
+24 min
+Six zones × 4 minutes
+Silk’n Titan
+
+60–90 min
+Six zones × 10–15 minutes
+NEWA
+
+Silk’n
+
+Silk’n bar shows the midpoint of its 60–90-minute range. Excludes applying gel, cleaning, and switching areas.
+There is another important difference: their six zones are not the same. NEWA focuses on the upper and lower cheeks and under-chin area; its manufacturer says the forehead and neck were not clinically tested. Silk’n's six-zone protocol includes the forehead and neck. 
+
+NEWA
++1
+
+Total treatment workload
+NEWA Classic
+
+Silk’n Titan
+
+Per area
+
+4 minutes
+
+10–15 minutes
+
+All six areas
+
+24 minutes
+
+60–90 minutes
+
+Initial frequency
+
+4–5× weekly
+
+2× weekly
+
+Initial course
+
+4 weeks
+
+10 weeks
+
+Total initial active treatment
+
+6.4–8 hours
+
+20–30 hours
+
+Maintenance
+
+2× weekly
+
+Once every 2 weeks
+
+That's a substantial practical advantage for NEWA if you intend to follow the instructions consistently.
+
+For comparable cheek coverage alone, four facial zones take 16 minutes with NEWA versus 40–60 minutes with Titan.
+
+This does not mean four NEWA minutes equal fifteen Silk’n minutes in biological effect. We simply don't have controlled comparisons establishing equivalent dermal thermal dose.
+
+4. Can the patent establish how much deeper NEWA penetrates?
+Not quantitatively. The mathematical distinction is important:
+
+RF heating rate per unit volume
+∝
+σ
+∣
+E
+∣
+2
+RF heating rate per unit volume∝σ∣E∣ 
+2
+ 
+Here, 
+σ
+σ is tissue conductivity and 
+E
+E is the local electric-field strength.
+
+That means heating depends on where current actually flows, not simply the device's wattage or number of electrodes.
+
+Factor
+
+How it affects the comparison
+
+Electrode spacing
+
+Changes how far electrical current paths can extend into tissue
+
+Phase relationships
+
+Can redistribute electric fields and alter deeper versus superficial heating
+
+Skin impedance
+
+Changes delivered current and power
+
+Electrode contact
+
+Determines coupling and localized hot spots
+
+Temperature feedback
+
+Determines how much power the device can sustain
+
+Treatment duration
+
+Affects the total thermal exposure
+
+The patent explicitly allows multiple RF generators or a single generator with phase-shifting circuitry. So we shouldn't assume the handheld NEWA uses all the circuitry of the much more powerful EndyMed PRO. 
+
+Google Patents
+
+How I would test them scientifically
+The decisive experiment would use the same skin-equivalent tissue sample, identical starting temperature and controlled contact pressure, and temperature probes at depths such as 0.5, 1, 2 and 3 mm.
+
+I would compare three outcomes: peak temperature at each depth, time spent above a specified temperature, and total energy delivered during the manufacturer's recommended treatment cycle.
+
+A matched finite-element electrical and thermal simulation would help explain why any differences occur.
+
+My assessment of the engineering: NEWA has the more interesting and potentially superior field-control architecture. I give it an advantage for theoretical field shaping, but not a proven advantage in actual collagen remodeling. A convincing demonstration would require measurements made on NEWA Classic and Silk’n Titan—not on the professional systems.
+
+5. Better Silk’n prices on eBay
+I checked broader Silk’n, FaceTite, Titan, and BellaVisage searches, including eBay's anti-aging listings.
+
+Here are the cheapest relevant options I could verify from accessible listing pages and your screenshots.
+
+Listing
+
+Price including shipping
+
+Assessment
+
+Your H2111/H2112, 2018
+
+$31.09
+
+Cheapest identified corded model
+
+BellaVisage Hybrid H2120
+
+$32.89
+
+Used cordless, battery condition unknown
+
+H2111/H2112 — Julia's Gadgets
+
+$36.74
+
+Open box, returns advertised
+
+Your original Titan with box
+
+$37.99
+
+Good value, exact manufacturing date unknown
+
+BellaVisage, 2020
+
+$39.90
+
+My favorite confirmed-date unit
+
+
+eBay
++2
+Another model worth looking at
+
+Silk’n BellaVisage Hybrid - Advanced Rejuvenation(8/CASE) - Walmart.ca
+BellaVisage Hybrid H2120 — $19.99 plus shipping
+
+This is the only especially inexpensive alternative I found that is a different model family. The listing identifies H2120 and includes photographs of the adapter. It does not accept returns, and I couldn't independently verify the battery's condition.
+
+I couldn't confirm an available complete, working Silk’n RF device cheaper than your $31.09 listing, including shipping, from the indexed listings I checked. eBay's live inventory may contain others the search results didn't expose.
+
+You can also browse the 
+eBay Silk’n anti-aging category
+. Be careful: its cheaper results frequently include FaceFX LED-only devices and replacement accessories, which aren't equivalent RF devices.
+
+6. My final decision: is NEWA worth another $90?
+BEST PRACTICAL VALUE
+
+Silk’n BellaVisage — $39.90
+Same nominal RF power class, adequate temperature protection, inexpensive corded construction, and FDA-reviewed evidence supporting the original HST/Titan technology.
+
+MORE INTERESTING RF ENGINEERING
+
+NEWA Classic — $130
+Patented phase-controlled technology with a credible physical basis for directing energy deeper, and a significantly shorter treatment per area.
+
+The treatment-time difference changes my opinion somewhat. If you're going to use this consistently for months, NEWA's 24-minute session versus Silk’n's 60–90 minutes is a substantial convenience advantage, though their approved treatment areas differ.
+
+That makes NEWA more appealing than a wattage-only comparison suggests.
+
+For you specifically, though, the original NEWA FDA labeling advises against use by men because its safety wasn't evaluated in that group, and its effectiveness below age 37 wasn't established. This is an additional reason to have a dermatologist review its suitability rather than choosing it solely for deeper-heating claims. 
+
+Access Data FDA
+
+Where I land: I'd spend the $40 on a tested Silk’n rather than $130 on NEWA unless you particularly value the shorter treatment sessions. If the NEWA seller accepts $90–$100, it becomes a more compelling engineering choice—but not a proven better collagen treatment.
+
+But way less times per week?? So isn't the total energy similar. And what is the 4 vs 10 week comparison is that the clinical studies because then can you compare them head to head
+
+Also 
+
+B — 2020 BellaVisage
+Best combination of known age, condition, completeness and seller reputation $39.90
+
+This option is cordless? Like this model. I only want corded versions because batteries are the first to drop out for both newa and silkn
+
+Worked for 47s
+Also the company that did the electrode study is news's company? So potentially they used the tech here??
+
+Worked for 46s
+You're right on both points. NEWA's sessions are shorter, but Silk’n requires fewer sessions per week, so the difference in weekly treatment time is much smaller than my previous comparison implied.
+
+And importantly, your $39.90 BellaVisage H2111/H2112 is corded, not cordless. It's actually a good match for your preference to avoid aging rechargeable batteries.
+
+1. Confirming the 2020 BellaVisage is corded
+Your $39.90 eBay listing
+
+Model: H2111/H2112
+
+Manufactured: October 28, 2020
+
+Input: 12 V DC, 1.5 A
+
+Power: External wall adapter
+
+Rechargeable battery: No
+
+The adapter visible in the original listing is its operating power supply, not a battery charger. It needs to remain connected during treatment.
+
+This is consistent with the original H2111/H2112 manual, which instructs users to connect the adapter to the device and wall outlet before treatment.
+
+That makes it an especially attractive option for you: no lithium-ion battery to degrade after several years, and a comparatively recent manufacturing date.
+
+2. Treatment time: an apples-to-apples comparison
+Using the manufacturer's recommended six-area routine:
+
+Measurement
+
+NEWA Classic
+
+Silk’n Titan/BellaVisage
+
+Minutes per area
+
+4
+
+10–15
+
+Full six-area session
+
+24 min
+
+60–90 min
+
+Sessions per week
+
+5
+
+2
+
+Total minutes per week
+
+120
+
+120–180
+
+Initial treatment period
+
+4 weeks
+
+10 weeks
+
+Total sessions
+
+20
+
+20
+
+Total treatment minutes
+
+480
+
+1,200–1,800
+
+Weekly active treatment time
+For all six manufacturer-defined treatment areas; minutes per week
+
+Minimum weekly minutes
+Additional time at upper end
+0 min
+35 min
+70 min
+105 min
+140 min
+NEWA
+Silk’n
+NEWA: Minimum weekly minutes 120 min, Additional time at upper end 0 min
+Silk’n: Minimum weekly minutes 120 min, Additional time at upper end 60 min
+So your intuition is correct: at the lower end of Silk’n's recommended treatment duration, both devices require about two hours of active treatment per week.
+
+But over their complete introductory courses, Silk’n requires more total treatment time because its course lasts 10 weeks rather than four. Also, the six treatment areas aren't identical: Silk’n includes the forehead and neck, whereas NEWA concentrates on the cheeks and under-chin areas.
+
+There is another distinction: equal time does not necessarily mean equal RF energy delivered into skin. I'll explain why using the actual FDA studies below.
+
+3. The 4-week vs. 10-week issue: clinical trials versus product instructions
+I checked the original FDA submissions, and this reveals a major difference that was missing from our earlier comparison.
+
+Silk’n's FDA clinical study did not use its marketed twice-weekly, 10-week schedule.
+
+NEWA FDA trial
+
+Silk’n FDA trial
+
+FDA record
+
+DEN150005
+
+K162784
+
+Participants
+
+69 enrolled, 62 completed
+
+30
+
+Initial treatment schedule
+
+5× weekly for 4 weeks
+
+Every other day for 6 weeks
+
+Initial treatments
+
+20 minimum
+
+21
+
+Additional treatments
+
+None reported during follow-up
+
+2 maintenance treatments, at months 1 and 2
+
+Final follow-up
+
+3 months after initial course
+
+3 months after initial course
+
+Clinical evaluation
+
+3 independent dermatologists
+
+3 blinded dermatologists
+
+This is important because both companies tested roughly 20–21 initial treatments, despite telling consumers to spread those treatments over very different periods.
+
+Silk’n's consumer manual recommends two sessions weekly for 10 weeks. Its FDA clinical study instead delivered approximately three or four sessions weekly for six weeks.
+
+So the claimed clinical results for Silk’n were not obtained using exactly the same schedule as the 2020 BellaVisage manual.
+
+That doesn't make the study invalid. It means we shouldn't assume the results or timing are identical when the protocol changes.
+
+4. Yes — the electrode research is from NEWA's own company
+This is an important connection, and it strengthens the engineering case for NEWA.
+
+NEWA is made by EndyMed Medical, the same company that developed and patented 3DEEP RF technology. This isn't a situation where NEWA simply licensed an unrelated design.
+
+The evidence connects directly:
+
+Patent: 
+US8206381B2
+ is assigned to EndyMed Medical and names Yoram Harth and Daniel Lischinsky as inventors.
+
+Original NEWA clinical study: Yoram Harth is a coauthor. The study identifies EndyMed as the manufacturer and says the handheld NEWA uses independently controlled electrode polarities to reduce superficial current flow.
+
+FDA: Both the original 2013 prescription-device clearance and the 2015 over-the-counter clearance identify EndyMed as NEWA's manufacturer.
+
+
+Google Patents
++3
+That lets me correct something from my earlier answer: we do have published evidence that the home NEWA uses the phase-controlled, six-electrode principle, rather than merely borrowing the 3DEEP brand name.
+
+The 2014 NEWA study specifically describes six electrodes with independently controlled RF polarity. Its tested system is reported at 12 W, consistent with the upper end of the later FDA device's 10 W ±20% specification. 
+
+PubMed
++1
+
+The important conflict of interest
+EndyMed's 
+3DEEP technology page
+ shows a deeper thermal pattern than conventional bipolar RF when the compared energy is identical.
+
+That is relevant engineering evidence, but it's a comparison presented by the company selling 3DEEP, and it doesn't establish the exact heating depth of a consumer NEWA versus Silk’n Titan. Nor does the patent itself demonstrate clinical superiority.
+
+Also, Yoram Harth—an EndyMed-affiliated researcher—coauthored the NEWA clinical studies, including the 2016 collagen-related study. Those are published studies with real measurements, but not wholly independent verification. 
+
+Get Access
++1
+
+My updated assessment: NEWA's electrode architecture is a more substantial differentiator than I initially gave it credit for. Its phase-control design is real and is used in the home device. The remaining uncertainty is how much more useful dermal heating it achieves than Silk’n at consumer power levels.
+
+5. Comparing their actual clinical results
+The original FDA studies are remarkably close in reported improvement rates, but the treatments and populations differed.
+
+Clinical result
+
+NEWA
+
+Silk’n HST/Titan
+
+Participants completing study
+
+62
+
+30
+
+Initial treatment sessions
+
+At least 20
+
+21
+
+Initial treatment duration
+
+4 weeks
+
+6 weeks
+
+Area evaluated
+
+Full-face wrinkles
+
+Around the eyes
+
+At least 1 wrinkle-grade improvement at end of initial course
+
+95%
+
+Not separately reported
+
+At least 1 wrinkle-grade improvement at 3-month follow-up, agreed by 2+ reviewers
+
+100%
+
+100%
+
+Histological confirmation of new collagen
+
+No
+
+No
+
+Sham-treated control group
+
+No
+
+No
+
+
+Access Data FDA
++1
+The improvement rates sound extraordinary, but a one-grade photographic improvement isn't the same as eliminating wrinkles, and neither trial ruled out every potential source of bias. Neither demonstrated superiority over the other.
+
+There is also a separate 12-week NEWA study involving 47 participants, including men, with three sessions per week for four weeks followed by two weekly sessions for eight weeks. That study measured skin elasticity with a Cutometer and collagen-related optical signals with a SIAscope. It did not directly measure newly synthesized collagen by biopsy. 
+
+PubMed
+
+This matters because NEWA's four-week course isn't the only treatment schedule with supporting evidence.
+
+6. Does similar weekly treatment time mean similar RF energy?
+Not necessarily. You correctly recognized that both manuals can require around two hours of active treatment weekly across six areas. But electrical energy delivered is:
+
+E
+=
+∫
+P
+RF
+(
+t
+)
+ 
+d
+t
+E=∫P 
+RF
+​
+ (t)dt
+The 10 W specification is a maximum output measurement, not a constant delivered power.
+
+NEWA's FDA report shows pulsed RF operation, with 300 ms or 450 ms on-time in each 750 ms cycle. Both devices also regulate temperature. Silk’n's corresponding full-session average RF delivery isn't published in a directly comparable way. 
+
+Access Data FDA
+
+So equal weekly treatment minutes do not establish equal electrical energy or equal thermal dose to the dermis.
+
+And one correction to my earlier comparison: Silk’n's FDA study concerned periorbital treatment, not necessarily the complete six-area, 60–90-minute session in its consumer manual. We shouldn't calculate its clinical-study energy exposure by assuming all six areas were treated.
+
+Where this leaves my buying recommendation
+I now see the choice as:
+
+NEWA: Better-supported mechanism for phase-controlled RF field shaping, evidence that this technology is implemented in the actual handheld device, and clinical studies of facial wrinkles.
+
+Silk’n: Similar nominal peak RF power, its own successful FDA-reviewed clinical study, and an exceptionally attractive $39.90 price for your battery-free 2020 H2111/H2112.
+
+The company connection makes NEWA more attractive technically, not less. The caveat is that EndyMed's deeper-penetration evidence doesn't establish that a consumer NEWA generates more collagen than Silk’n.
+
+At equal prices, assuming the devices were appropriate for you, I would now favor NEWA on engineering grounds. At $130 versus $39.90, I would still hesitate to pay the premium without an independent thermal-depth comparison. Neither device has established preventive collagen benefits in 26-year-old men, and NEWA's original FDA labeling specifically advises against use in men because of insufficient safety testing and potential facial-hair burns. 
+
+Access Data FDA
+
+The single most valuable missing experiment remains a head-to-head thermal comparison of the actual two consumer devices, not their professional relatives.
+
+I think I'll wait to hear back from facebook seller and then buy a silkn model after a few days if not. Can you go more into the research papers by newa and also can you go more into if there's specifically more belief it works better in general
+
+Worked for 59s
+I think waiting for the Facebook seller is a reasonable plan. After going through NEWA's clinical studies more closely, I'm more convinced that NEWA can genuinely improve existing wrinkles and skin firmness, but only somewhat more convinced that it works better than Silk’n.
+
+The interesting distinction is that NEWA has evidence for changes in skin's mechanical properties—not just before-and-after photographs. That's potentially relevant to your collagen-banking goal.
+
+1. What the NEWA research actually shows
+I identified two major published clinical studies directly testing the home NEWA device.
+
+2014 NEWA study
+
+2016 NEWA study
+
+Participants enrolled
+
+69
+
+47
+
+Completed
+
+62
+
+45
+
+Treatment length
+
+4 weeks
+
+12 weeks
+
+Frequency
+
+At least 5 times/week
+
+3×/week initially, then 2×
+
+Measured wrinkles visually
+
+Yes
+
+Yes
+
+Measured elasticity instrumentally
+
+No
+
+Yes
+
+Measured collagen-related optical signals
+
+No
+
+Yes
+
+Sham-control group
+
+No
+
+No
+
+
+PubMed
++1
+An important point: the 2014 clinical paper and NEWA's 2015 FDA review describe the same 69-person study. They aren't two independent demonstrations of efficacy.
+
+Study 1 — 2014: Wrinkle reduction after home treatment
+Home-based wrinkle reduction using a novel handheld multisource phase-controlled radiofrequency device
+
+Shemer, Levy, Sadick, Harth and Dorizas · Journal of Drugs in Dermatology · 2014
+69
+Enrolled, ages 37–72
+62
+Completed follow-up
+95%
+Met prespecified photographic improvement criterion after treatment
+3 months
+Post-treatment follow-up
+Participants treated their faces at home at least five days per week for four weeks. Three independent dermatologists evaluated before-and-after photographs using the Fitzpatrick wrinkle severity scale.
+
+The FDA's detailed review reported that 59 of 62 participants met the study's success criterion immediately after the treatment course, while 62 of 62 met it at the three-month follow-up. The criterion was a reduction of at least one wrinkle grade agreed upon by at least two reviewers. 
+
+Access Data FDA
+
+That's encouraging, particularly because benefits were still detectable three months after treatments stopped.
+
+But I would be careful about interpreting those percentages.
+
+95% improved does not mean wrinkles improved by 95%. It means 95% crossed a relatively permissive, one-grade improvement threshold.
+
+The study also had several weaknesses:
+
+No placebo or sham-device group.
+
+No comparison with Silk’n or another RF device.
+
+Participants and investigators knew treatment was occurring.
+
+No biopsy or objective collagen measurement.
+
+All 62 completers in the FDA study were women aged 37–72.
+
+Because the study lacks a control group, it cannot definitively isolate the device's effect from changes in skincare, photographic appearance, expectation, or other factors.
+
+I regard this as encouraging evidence for wrinkle reduction, not conclusive evidence of substantial collagen remodeling.
+
+Study 2 — 2016: Firmness, elasticity, and collagen-related measurements
+A 12-week clinical and instrumental study evaluating the efficacy of a multisource radiofrequency home-use device
+
+Sadick and Harth · Journal of Cosmetic and Laser Therapy · 2016
+45/47
+Completed the study
+12 weeks
+Duration of treatment
+MEASURED OUTCOMES
+
+Instrument-measured skin firmness improved significantly
+
+Instrument-measured elasticity improved significantly
+
+Optical collagen-related measurements improved significantly
+
+Expert assessments found improvements in jawline appearance, marionette lines, and texture
+
+Statistical significance was reported in the published abstract; these findings do not establish the magnitude of clinically noticeable improvement. 
+
+PubMed
+This is the NEWA study I find most persuasive.
+
+Unlike the original photographic study, researchers used two instruments that are particularly relevant to skin remodeling.
+
+Cutometer MPA 580
+
+This instrument applies controlled suction to the skin and measures how the skin deforms and recovers.
+
+Improvements suggest changes in the skin's measurable mechanical properties, including elasticity and firmness.
+
+That's more objective than asking a dermatologist whether someone's jawline looks tighter.
+
+SIAscope
+
+This instrument uses reflected light at multiple wavelengths to estimate optical properties related to dermal collagen, hemoglobin, and pigmentation.
+
+The researchers reported significant improvement in its collagen-related measurement.
+
+However, there's a critical limitation: SIAscope cannot directly count new collagen fibers or prove new collagen synthesis. It's not equivalent to examining a skin biopsy with collagen-specific staining.
+
+So I interpret this study as evidence for improved skin mechanics and an optical change consistent with collagen remodeling—not definitive proof of collagen banking.
+
+The weaknesses remain the lack of a sham-treatment group, small sample size, and relatively short duration.
+
+2. NEWA's professional technology has stronger biological evidence
+I found an especially relevant study that goes beyond the handheld NEWA.
+
+Treatment of skin laxity using multisource phase-controlled RF in Asian patients
+
+Tanaka and colleagues · Dermatologic Surgery · 2014
+Researchers treated one side of the face in 10 patients using a professional multisource phase-controlled RF system.
+
+They compared the treated and untreated sides using 3D imaging, and five patients underwent histological assessment of elastin.
+
+The treated tissue showed significantly increased elastin fiber density compared with controls (p = 0.0013). 
+
+PubMed
+
+This is more compelling biological evidence because researchers examined actual tissue rather than relying entirely on photography or optical estimates.
+
+But there are two qualifications.
+
+First, this concerned elastin, not direct proof of new collagen synthesis.
+
+Second, the professional EndyMed platform uses substantially higher power than the home NEWA. It doesn't demonstrate that the 10 W handheld produces the same tissue changes.
+
+Nevertheless, it strengthens the argument that phase-controlled RF is capable of producing genuine biological remodeling.
+
+3. What about the deeper-penetration research?
+Here's a particularly important distinction.
+
+EndyMed's published technical materials show a comparison where conventional bipolar RF penetrates approximately 1.5 mm and phase-controlled RF approximately 6 mm.
+
+But those illustrative conditions involved hundreds of watts, not the 10 W home NEWA. 
+
+EndyMed
+
+I would not apply those penetration depths to the consumer devices.
+
+There are three progressively stronger claims we could make:
+
+Claim
+
+My assessment
+
+Phase control can alter RF current distribution and potentially drive heating deeper
+
+Well supported physically
+
+EndyMed professional 3DEEP systems produce biological skin remodeling
+
+Supported by clinical and small histological studies
+
+NEWA Classic produces more collagen than Silk’n Titan
+
+Not demonstrated
+
+NEWA still has a plausible advantage. But the size of that advantage, if it exists, is unknown.
+
+4. Independent research: Does home RF work in general?
+This is where my confidence in the category increases.
+
+A randomized trial of another RF device
+A 
+2022 randomized split-face clinical trial
+ enrolled 33 women and compared a home RF device plus gel against an anti-aging cosmetic on opposite sides of their faces.
+
+Thirty-two completed the 12-week trial.
+
+The RF-treated side demonstrated significantly greater improvements in several wrinkle measurements, radiance, skin color, and skin thickness.
+
+This was not NEWA. It used a 1 MHz bipolar ring-electrode device with red light, making it relevant to simpler RF designs, too. The gel and LED contributions were not isolated, and the study had industry support. 
+
+PMC
+
+This is important for the NEWA-versus-Silk’n question: a conventional bipolar RF design can produce positive controlled clinical results. You don't necessarily need 3DEEP architecture to get an effect.
+
+What systematic reviews conclude
+A 
+2021 systematic review of home dermatology devices
+ gave home radiofrequency for wrinkles a Grade B recommendation, while emphasizing that much of the evidence came from smaller, nonrandomized studies.
+
+A more recent 
+2026 evidence review of home dermatologic devices
+ similarly classified home RF evidence for facial rejuvenation as moderate quality. 
+
+PMC
++1
+
+So I would not dismiss the entire category as a gimmick.
+
+5. Is NEWA more likely to work better than Silk’n?
+My assessment after reviewing the studies:
+
+Question
+
+What I believe
+
+Can home RF improve existing fine wrinkles?
+
+Yes, reasonably supported, usually modestly
+
+Does NEWA specifically have evidence of wrinkle reduction?
+
+Yes
+
+Does NEWA have more objective measurements than original Silk’n?
+
+Yes
+
+Does NEWA have a plausible heating-distribution advantage?
+
+Yes
+
+Does that establish superior collagen remodeling?
+
+No
+
+Has long-term preventive collagen banking been demonstrated?
+
+No
+
+NEWA has two clinical studies with different outcome measurements; Silk’n's original HST trial focused primarily on periorbital wrinkle grading. That gives NEWA an advantage in the breadth of outcomes studied, but not enough to establish superior treatment efficacy.
+
+Both brands' pivotal evidence involved manufacturers or manufacturer-affiliated researchers, and neither had an adequate head-to-head comparison.
+
+6. How this affects your purchase decision
+IF THE FACEBOOK SELLER ACCEPTS $90–100
+
+NEWA Classic becomes my preferred technical choice, assuming it's functioning, appropriately labeled for your use, and you can obtain its gel.
+
+I would be paying a premium for the phase-controlled architecture, the clinical evidence on skin mechanics, and shorter treatment sessions—not for a guaranteed superior result.
+
+IF THE SELLER HOLDS AT $130
+
+The $39.90 corded Silk’n BellaVisage is much better value.
+
+It has its own FDA-reviewed effectiveness data and similar nominal RF power. There isn't enough comparative evidence for me to say NEWA is worth more than three times as much.
+
+One final consideration for your particular goal: the original FDA-cleared NEWA population consisted of adult women with mild-to-moderate wrinkles, and the labeling advises against use in men because safety was not established, including potential burns around facial hair. The 2016 study did include men, but that doesn't fully resolve the original labeling restrictions or establish safety for preventive use at age 26. 
+
+Access Data FDA
++1
+
+My overall conclusion: I now have moderately greater confidence in NEWA's engineering and clinical evidence than in Silk’n's, but only low confidence that NEWA actually delivers better results. The strongest evidence supports modest wrinkle and skin-mechanics improvements in people who already have signs of aging, rather than decades-long preservation of collagen in younger skin.
+
+Waiting for the Facebook seller before deciding is sensible. I wouldn't rush into the $130 NEWA purely on the strength of the patent or the collagen-related study.
+
+
+
+
+0 min

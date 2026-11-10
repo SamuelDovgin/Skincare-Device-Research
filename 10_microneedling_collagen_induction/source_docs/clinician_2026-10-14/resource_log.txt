@@ -1,0 +1,554 @@
+MICRONEEDLING CLINICIAN SCOPE / SOURCING / GEOMETRY RESEARCH — 2026-10-14
+Change note: user clarified MD context and physician self-treatment at home. Reframed topic from consumer patient guide to training/sourcing. Older research_resource_log retained as historical source notebook.
+No purchases, codes, messages or supplier authorization checks were submitted. Public seller data are claims, not clinical or regulatory endorsement.
+Full text preserved only through publisher/regulator product material or official open-access Europe PMC XML. PMC7671250 CC-BY-NC-ND4; PMC10833484 CC-BY-NC-SA4. XML kept unaltered; no full restricted textbook copied.
+Earlier supplied Reddit/module/Scribd/Wiley sources remain documented in ../research_resource_log_2026-10-14.txt; relevant unchanged sections cite that notebook.
+
+[C01] A20 FDA K230420
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230420.pdf
+Accessed: 2026-10-14
+Class: primary regulatory
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Single-speed 6300–7700 RPM; 105–128 stamps/sec; 14 pins; facial acne scars age22+. Retail six-speed revision conflict.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: ../fda-k230420-dr-pen-microneedling-system.pdf (sha256 4e44cff5045d718157d8722041eb1cc18f2554f55b0a95a3210aed6496db89d8)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C02] Exceed FDA K180778
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf18/K180778.pdf
+Accessed: 2026-10-14
+Class: primary regulatory
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Six pins;100–150Hz reference. Do not transfer to every newer variant.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: ../fda-k180778-exceed-facial-wrinkles.pdf (sha256 d70bb438708a90ab38cabb7e5de758c1ab1c7a622ea7022943b6f2494a092161)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C03] SkinPen Precision US IFU2021
+URL: https://crownaesthetics.com/wp-content/uploads/2021/04/SkinPen-IFU-User-Manual.pdf
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Historical regional guidance and erythema endpoint; designated hydrogel. Current exact-model revision required.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: ../skinpen-precision-us-ifu-2021.pdf (sha256 3c14e8fdd6f9b1dc5447733b50dff160416cb100eac259451d3c5d178426d6c3)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C04] Dr Pen brand M8S
+URL: https://drpen.com/products/dr-pen/m8s-2
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Six gears,18pin,3slot lock,backflow claim; no loaded Hz map.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: drpen_brand_m8s.html (sha256 adc75dfa64236549b07495deda89062300a76208c82e48ffeaf460c30757f10a)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C05] Dr Pen brand M8
+URL: https://drpen.com/products/dr-pen/m8
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Six gears; wired/wireless; not cleared A20.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C06] Dr Pen brand A6S
+URL: https://drpen.com/products/dr-pen/a6s
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Dual battery six gears; cartridge family needs revision checks.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C07] Dr Pen brand A20
+URL: https://drpen.com/products/dr-pen/a20
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Professional model description; no retailrevision-to-clearance crosswalk.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C08] Dr Pen brand catalog
+URL: https://drpen.com/products/dr-pen
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Model identity and professional/cosmetic marketing split,not brandwideclearance.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C09] Guangzhou Ekai manufacturer
+URL: https://gzekai.com/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Manufacturer/wholesale identity lead,matching FDA applicant. Quote-only; not every seller authorized.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C10] Dr Pen authentic site
+URL: https://www.drpenauthentic.com/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Guangzhou Ekai identity claim. Crosscheck rather than sole authenticity guarantee.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C11] Dr Pen home brand
+URL: https://drpen.com/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Links wholesale to gzekai; independent seller authorization still unresolved.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C12] Dr Pen verify
+URL: https://drpen.com/verify.php
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Authenticity endpoint identified; no code submitted.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C13] M8 A6S cartridge May2026notice
+URL: https://drpen.com/dr-pen-m8-a6s-cartridge-update-important-product-notice
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: M8 springmetal→silicone;bothpackagingpouch→blister. Performance claimsnotindependentvalidation.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: drpen_cartridge_update.html (sha256 12ac1c5ef0fb1f251b8840f7f6fb43402f696d0dd1bf3464713c7523fef0a1a9)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C14] M8 counterfeit Aug2026guide
+URL: https://drpen.com/dr-pen-m8-counterfeit-authentication-guide
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Brand verification guidance; old packagingalone notcounterfeit.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: drpen_counterfeit_alert.html (sha256 ffa2b1332b4cdf80364f61f6613a66cb4a22fce3c3e3c2b56a521208a2575807)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C15] M8S Dr Pen Official
+URL: https://drpenofficial.com/products/dr-pen-m8s-microneedling-pen
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 169 USD available; conflicting2vs12includedtips; seller name not authorization.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: m8s_drpenofficial.html (sha256 7a42475cf0d041aff41219ad5062120fd307e97f212ea67aae6fb99ad6926d5b)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C16] M8S Dr Pen Direct
+URL: https://www.drpendirect.com/products/dr-pen-ultima-m8s-microneedling-pen
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 89.50 USD all plug variants available; web index sold-out conflict; kit9tipsclaim.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: m8s_drpendirect.html (sha256 9b8f0f2d19e907625c7412b8f2d91afa03e4b6704a7044014673bfafa4ebe017)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C17] M8S Dr Pen Store
+URL: https://drpenstore.com/products/dr-pen-m8s-microneedling-pen
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 299 USD; largepricepremium not clinical superiority.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: m8s_drpenstore.html (sha256 21904864f5efdaa5278805df49c4b3e39d26de7cfbc621cf60c9ef56193f0046)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C18] M8S dealer Elite
+URL: https://drpen.us.com/product/dr-pen-m8s/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 249.99 USD webpage; 9–16kRPMsellerclaim; not loaded calibration; Elite not SkinPen.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C19] M8 Official listing
+URL: https://drpenofficial.com/products/dr-pen-m8-microneedling-pen
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 109.90 USD; 15kRPMclaim notusedgearcalibration.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: m8_drpenofficial.html (sha256 00d362888baf6e62304662df867d9079626e977270519551a459eb9851121b29)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C20] A6S Official listing
+URL: https://drpenofficial.com/products/dr-pen-a6s-microneedling-pen
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 199.90 USD; kit10x16pinclaim.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: a6s_drpenofficial.html (sha256 b3c08276cf3cebb0518fab89c4f9e29b563b59508a0d715da13abcb25cc01d82)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C21] A20 Store listing
+URL: https://drpenstore.com/products/new-dr-pen-a20-advanced-miconeedling-pen-for-professionals
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 599 USD versusindexed569; sixgearsversusclearedsingle-speed conflict.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: a20_drpenstore.html (sha256 09f629ac8281ea893dd5afea4d8bb07892f55437286c3f608ff3398724ea89a8)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C22] Store A11 M9 catalog
+URL: https://drpenstore.com/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: CatalogA11 $319,M9 $299; digitalfeatures notoutcomeevidence.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C23] M8S A11 A8S A9 cartridges
+URL: https://drpenofficial.com/products/dr-pen-m8s-a11-a8s-a9-replacement-cartridges
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Live public JSON: 49.90/89.90/124.90/189.90 USD10/20/30/50pack. Sharedfitissellerclaim.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: m8s_cartridges_drpenofficial.html (sha256 12f46297c4475c81f3d55e1fa9d4a28f9958fb5edb0a4a83f87924917124bc2b)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C24] Store M8S cartridges
+URL: https://drpenstore.com/collections/m8s-cartridges
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 10pack49.95 USD; preorder/stockvarybytype,notusedasfirmavailability.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C25] Direct M8S A9 cartridges
+URL: https://www.drpendirect.com/products/dr-pen-ultima-a9-m8s-cartridges
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Catalog27.90 USD10packlead; liveexactvariantnotverified; notrecommendedfirmoffer.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C26] OfficialDrPen42pinlisting
+URL: https://officialdrpen.com/products/dr-pen-m8s-cartridges-42-pin-10-pack
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 29 USDheadline; family/pincountinconsistency; excludedfromshortlist,noaccusationofcounterfeiting.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C27] USdealerM8Stips
+URL: https://drpen.us.com/product/m8s-replacement-needle-cartridges/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 49.99–89.99range; unresolvedpacks; excludedunitcostmatrix.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C28] Reddit saline slip
+URL: https://www.reddit.com/r/Microneedling/comments/1w3p4xh/sterile_saline_as_slip_what_do_you_use_afterwards/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Anecdotal conflict;HAandboosterssuggestionsnot validated; publicJSONread.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C29] Reddit saline experience
+URL: https://www.reddit.com/r/Microneedling/comments/1tf143y/experience_level_required_for_using_saline_for/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Experienceopinionsnotcomparativefrictiontrial.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C30] Reddit saline drag
+URL: https://www.reddit.com/r/Microneedling/comments/1r8az56/microneedle_with_saline/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Dryingandzeroslipreportnot universalsalinefailure.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C31] Reddit injection saline
+URL: https://www.reddit.com/r/Microneedling/comments/1su0cg1/saline_for_injection/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Injectionvsirrigationsterility claims oversimplified;actual route and formulation control.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C32] Bbraun0.9irrigationlabel
+URL: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d59a04a-32e6-485b-b638-a1e6c09e9642
+Accessed: 2026-10-14
+Class: primary regulatory
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Sterile nonpyrogenic isotonic noantimicrobial irrigationnotinjection; promptuse discard. No pen-slipvalidation.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C33] MedexMcK37-6240
+URL: https://medexsupply.com/irrigation-solution-sodium-chloride-0-9-solution-bottle/
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Snapshot1.95each46.95case48; checkexactpacklotexpiryandhistoricalrecall.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C34] McK sterile saline sheet
+URL: https://imgcdn.mckesson.com/CumulusWeb/Click_and_learn/sterile_water_and_saline_tear_sheet_2022-07.pdf
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 100mL37-6240irrigation noninjection;not microneedling glide validation.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: saline_mckesson_product_sheet.pdf (sha256 6341c3c0d718dd494a69d1a63a697baac7b038ccf27a1a59ef93b77f1063f384)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C35] NurseAssistNov2023recall
+URL: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nurse-assist-llc-issues-recall-09-sodium-chloride-irrigation-usp-and-sterile-water-irrigation-usp
+Accessed: 2026-10-14
+Class: primary regulatory
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Sterilityassurance recall includesMcK37-6240; distribution2021–2023;mostexpiry2023–2025;sterilewaterexception2028. Notallcurrentstock.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C36] Bbraunsupplierlead
+URL: https://globemedicalsupply.com/products/b-braun-irrigation-urology-solutions
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Irrigationproducts500mLprofessionalaccountlead; exact saline SKU price unverified.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C37] Exceed operator page
+URL: https://candelamedical.com/resources/aesthetic-blogs/how-to-perform-an-exceed-medical-microneedling-treatment/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Circular motion compatible sterilehydrogel pinpointbleeding. Device-specificnotM8S.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C38] DMC SupraGel
+URL: https://www.dmcmedical.net/supragel-2/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: SterileamorphouswoundhydrogelCMC propylene glycol complexcarbohydrates ultrapurewater. No automatic M8S approval.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C39] ZemitsSupraGel
+URL: https://zemits.us/products/supragel
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Buyingleadprice/volumeunverified;mustmatchactualDMCproduct.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C40] McKgloves
+URL: https://mms.mckesson.com/content/gloves/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Clinicalcatalogrole; examnotnecessarilysterile.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C41] Gloves.comexam
+URL: https://www.gloves.com/collections/nitrile-exam-gloves
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Alternativecatalogleadnotusedrecommendation.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C42] PostMedicalsharps
+URL: https://postmedical.com/product/1-qt-sharps-container/
+Accessed: 2026-10-14
+Class: official product
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 1qtcontainerlead;openinganddisposalplanstillcheck.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C43] Medexsharps
+URL: https://medexsupply.com/sharps-containers/?page=2
+Accessed: 2026-10-14
+Class: marketing/consumer
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Alternativesupplyleadnotpricedrecommendation.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C44] Alam2014scarRCT
+URL: https://jamanetwork.com/journals/jamadermatology/fullarticle/1879091
+Accessed: 2026-10-14
+Class: peer-reviewed human
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 20enrolled15completed3sessionsq2weeks; salinehydrationnotglidecomparison.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C45] InsulinsalineRCTPMID39442178
+URL: https://pubmed.ncbi.nlm.nih.gov/39442178/
+Accessed: 2026-10-14
+Class: peer-reviewed human
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 21patients4sessionsq3weeks; saline postprocedural comparator, not a friction trial; abstractonly.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C46] HAadjunctPMC10833484
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC10833484/
+Accessed: 2026-10-14
+Class: peer-reviewed human
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 60subjects convenience sampling;1.5–2mmstamping3sessionsq3weeks;1%noncrosslinkedHAarm;not retail HA validation.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: PMC10833484.xml (sha256 16bba0dd390d7dba9eafda52b7ed79e46343a2501d9f5a71fd49334e223445bd)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C47] DepthhistologyPMID27530764
+URL: https://pubmed.ncbi.nlm.nih.gov/27530764/
+Accessed: 2026-10-14
+Class: peer-reviewed human
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Abstract: six depth settings;betteragreement≤1mm than1.5–2.5; site-specific, not M8S.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C48] HistologyTEWLPMC7671250
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC7671250/
+Accessed: 2026-10-14
+Class: peer-reviewed human
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: One histology patient; ten TEWL subjects;mechanical0.5→0.6and1.5→2mm; reported110Hz12pin; arithmetic typo, not calibration;48-hour barrier variability.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: PMC7671250.xml (sha256 07e4f26bc740060b189032ef34ced7cb4fa87ee4698c25744a53042554e29378)
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C49] ExvivoSciRep2022
+URL: https://www.nature.com/articles/s41598-022-22481-w
+Accessed: 2026-10-14
+Class: mechanism/preclinical
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: Five-donor molecular study discovery;not used to set clinical dose.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+[C50] Excisedskin2026Dermapen
+URL: https://www.sciencedirect.com/science/article/pii/S0378517326007404
+Accessed: 2026-10-14
+Class: mechanism/preclinical
+Used in: operator chapter07, buying08, glide11, model12 as applicable
+Supports/key record/finding: 450±156µmindexedresult; full text not reviewed;notusedM8Scalibration.
+Limits: These facts are source- and revision-specific. Human studies do not calibrate M8S; seller claims do not establish authenticity/sterility/clearance.
+Local preservation: URL-only — no local full copy preserved; bibliographic/support notes only.
+Status/recheck: public source consulted; product price/stock unstable; obtain current exact-model IFU.
+
+PRESERVED PUBLIC PRODUCT JSON AND HTML CHECKSUM INDEX
+PMC10833484.xml | 62121 bytes | sha256 16bba0dd390d7dba9eafda52b7ed79e46343a2501d9f5a71fd49334e223445bd
+PMC7671250.xml | 67927 bytes | sha256 07e4f26bc740060b189032ef34ced7cb4fa87ee4698c25744a53042554e29378
+a20_drpenstore.html | 1416062 bytes | sha256 09f629ac8281ea893dd5afea4d8bb07892f55437286c3f608ff3398724ea89a8
+a20_store_product.json | 9995 bytes | sha256 21d7dd61c8d328848c9086c0b45eb1df6abeeccaaf3f518e8ec9d6d3851a4d21
+a6s_drpenofficial.html | 830717 bytes | sha256 b3c08276cf3cebb0518fab89c4f9e29b563b59508a0d715da13abcb25cc01d82
+a6s_official_product.json | 10296 bytes | sha256 566335004fff296ad65c28db37bc7bdcb85956deb38314b3f7c9e9466816673f
+drpen_brand_m8s.html | 84263 bytes | sha256 adc75dfa64236549b07495deda89062300a76208c82e48ffeaf460c30757f10a
+drpen_cartridge_update.html | 77742 bytes | sha256 12ac1c5ef0fb1f251b8840f7f6fb43402f696d0dd1bf3464713c7523fef0a1a9
+drpen_counterfeit_alert.html | 82846 bytes | sha256 ffa2b1332b4cdf80364f61f6613a66cb4a22fce3c3e3c2b56a521208a2575807
+m8_drpenofficial.html | 896967 bytes | sha256 00d362888baf6e62304662df867d9079626e977270519551a459eb9851121b29
+m8_official_product.json | 11972 bytes | sha256 aefc9be7e1884c6e45e724405402058a5ae5a0a0989afc5f122651e19c940a3e
+m8s_cartridges_drpenofficial.html | 925885 bytes | sha256 12f46297c4475c81f3d55e1fa9d4a28f9958fb5edb0a4a83f87924917124bc2b
+m8s_cartridges_product.json | 24659 bytes | sha256 a807966dcf72599c9c9ae54d3f89b6d3fec7395a401d2ae95b02407de60b1e7a
+m8s_direct_product.json | 10697 bytes | sha256 22cebf23e8e0661cbd0b77166066beac66b6aba3ae77bb7c6c5aefcd7c89f3f6
+m8s_drpendirect.html | 325352 bytes | sha256 9b8f0f2d19e907625c7412b8f2d91afa03e4b6704a7044014673bfafa4ebe017
+m8s_drpenofficial.html | 967230 bytes | sha256 7a42475cf0d041aff41219ad5062120fd307e97f212ea67aae6fb99ad6926d5b
+m8s_drpenstore.html | 1466830 bytes | sha256 21904864f5efdaa5278805df49c4b3e39d26de7cfbc621cf60c9ef56193f0046
+m8s_official_product.json | 17370 bytes | sha256 222335693babdf60bdf5770481d5e9008100c7fd58fc5f4a9bccce92f70f83c1
+m8s_store_product.json | 8126 bytes | sha256 942e75339f59f425cc7b52f95de806fc2aa666f7695a57065bbc0afcc41e72a0
+offers.json | 5009 bytes | sha256 248ef9cde194b248976995e0448be5b4ef2715d05ff2325cb6b6e9eddb8cac9b
+saline_mckesson_product_sheet.pdf | 292248 bytes | sha256 6341c3c0d718dd494a69d1a63a697baac7b038ccf27a1a59ef93b77f1063f384
+
+[C51] B. Braun US product channel — R5200-01
+URL: https://www.bbraunusa.com/en/products/b0/0-9-sodium-chlorideirrigationusp1000ml.html
+Accessed: 2026-10-14
+Class: official product
+Used in: glide chapter11
+Supports: US 1 L 0.9% irrigation product and manufacturer ordering channel.
+Limits: Not a recommended session volume; smallest appropriate container and device compatibility still need assessment. Price not quoted.
+
+RECHECK NOTE: Globe Medical supplier endpoint returned HTTP503 during direct link verification; removed as the main buying lead and replaced with manufacturer channel. Other checked product links returned200.
+
+Preservation addendum: https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d59a04a-32e6-485b-b638-a1e6c09e9642
+Local capture: braun_irrigation_label.html | HTML | 2026-10-14 | sha256 b327232fed918808a861307b8a2a9af880c339b67750691ba89a67d3a329f25a
+
+Preservation addendum: https://www.bbraunusa.com/en/products/b0/0-9-sodium-chlorideirrigationusp1000ml.html
+Local capture: braun_us_irrigation_product.html | HTML | 2026-10-14 | sha256 6df72ea54a7c277b2c0e1984e3fc899c62cd15c62a8a64e997989c689a08f85f
+
+Capture unavailable: https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nurse-assist-llc-issues-recall-09-sodium-chloride-irrigation-usp-and-sterile-water-irrigation-usp; HTTP/status 404; source previously consulted through web tool; canonical URL and notes retained.
+
+Capture unavailable: https://www.dmcmedical.net/supragel-2/; HTTP/status 403; source previously consulted through web tool; canonical URL and notes retained.
+
+Preservation addendum: https://candelamedical.com/resources/aesthetic-blogs/how-to-perform-an-exceed-medical-microneedling-treatment/
+Local capture: exceed_operator_training.html | HTML | 2026-10-14 | sha256 45e0b1892850c285227084bbd9681d9e95eb5c40f865fa5043cfb4587e592f78
+
+Preservation addendum: https://medexsupply.com/irrigation-solution-sodium-chloride-0-9-solution-bottle/
+Local capture: saline_medex.html | HTML | 2026-10-14 | sha256 770bc3b013a2318b02932f13d80f9adce8c3eba972525ab8dd8e493fa1971a1c

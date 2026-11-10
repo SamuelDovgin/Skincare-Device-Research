@@ -1,0 +1,252 @@
+{
+  "date": "2026-10-14",
+  "documents": [
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 1,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 2,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 7,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 8,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 9,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 10,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 11,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 12,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "served",
+      "n": 13,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 1,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 2,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 7,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 8,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 9,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 10,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 11,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 12,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "n": 13,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 1,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 2,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 7,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 8,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 9,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 10,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 11,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 12,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "n": 13,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 1,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 2,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 7,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 8,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 9,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 10,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 11,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 12,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "n": 13,
+      "passed": true
+    }
+  ],
+  "visualizer": [
+    {
+      "width": 1440,
+      "scheme": "served",
+      "passed": true,
+      "no_overflow": true,
+      "controls_and_export": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "passed": true,
+      "no_overflow": true,
+      "controls_and_export": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "passed": true,
+      "no_overflow": true,
+      "controls_and_export": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "passed": true,
+      "no_overflow": true,
+      "controls_and_export": true
+    }
+  ],
+  "baseline_whole_site_errors": 9
+}

@@ -1,0 +1,285 @@
+{
+  "id": 14741670035828,
+  "title": "Dr. pen Ultima M8S Microneedling Pen",
+  "handle": "dr-pen-ultima-m8s-microneedling-pen",
+  "description": "<p><strong>NEW DEFINED QUALITY: </strong></p>\n<p>Our original Dr. Pen M8S microneedling pen, developed to the highest US standards, with a powerful motor, 6 speeds, a power indicator, a Type-C cable and a high-quality storage box. Can be used with or without cables to meet your different needs.</p>\n<p>\u00a0</p>\n<p><strong>USER-FRIENDLY INNOVATION:\u00a0</strong></p>\n<p>The larger display improves the overall aesthetics and ease of use of the device. Track remaining battery life with the battery indicator. The Type-C power cable provides convenient charging flexibility. Accompanied by an easy-to-store protective case, the M8S ensures convenient transport and storage, while the skin pens and cartridges are neatly organised.</p>\n<p>\u00a0</p>\n<p><strong>UNLEASH YOUR BEAUTY:\u00a0</strong></p>\n<p>The Dr. Pen M8S Microneedling Pen is a cosmetic device for use at home. Enjoy a spa experience in your own home with our Dr.pen M8S and give your skin a smoother, radiant look and feel. Highly appreciated by beauticians and recommended.</p>\n<p>\u00a0</p>\n<p><strong>PREMIUM CARTRIDGES:</strong></p>\n<p>Equipped with a non-slip three-snap structure, our cartridges ensure improved performance and protection of the device. The wavy contact surface and the check valve also protect the device. Maximize potential by pairing with your favorite serum for better absorption.</p>\n<p>\u00a0</p>\n<p><strong>UNIQUE GIFT:</strong></p>\n<p>whether you are shopping for a partner, friend or yourself, our derma pen is an ideal gift for him or her. Achieve a radiant and glowing complexion with our new beauty routine. Pamper yourself, add our Dr.pen M8S microneedling pen to your cart today.</p>\n<p>\u00a0</p>\n<p><strong>PACKAGE INCLUDE:</strong></p>\n<p>1x Dr. Pen M8S + 3Pcs 18Pins + 3Pcs 36Pins + 3Pcs Nano Replacement cartridges<br>1x US wall charger<br>1x USB type C cable<br>1x Manual<br>1x Premium Storage box</p>\n<p><br><strong>Dr. Pen M8S Pen is developed based on the highest American Standards. We are confident in our microneedling pen, and we also offer 30 DAYS 100% RISK-FREE SATISFACTION GUARANTEE AND 365 DAYS WARRANTY.</strong></p>",
+  "published_at": "2025-06-29T22:24:32-04:00",
+  "created_at": "2025-06-27T23:59:36-04:00",
+  "vendor": "Dr Pen Direct",
+  "type": "DR PEN",
+  "tags": [
+    "derma pen",
+    "dr pen",
+    "microneedling pen"
+  ],
+  "price": 8950,
+  "price_min": 8950,
+  "price_max": 8950,
+  "available": true,
+  "price_varies": false,
+  "compare_at_price": null,
+  "compare_at_price_min": 0,
+  "compare_at_price_max": 0,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 52352919863668,
+      "title": "US PLUG",
+      "option1": "US PLUG",
+      "option2": null,
+      "option3": null,
+      "sku": "DR PEN M8S - US PLUS",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. pen Ultima M8S Microneedling Pen - US PLUG",
+      "public_title": "US PLUG",
+      "options": [
+        "US PLUG"
+      ],
+      "price": 8950,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 52352919896436,
+      "title": "UK PLUG",
+      "option1": "UK PLUG",
+      "option2": null,
+      "option3": null,
+      "sku": "DR PEN M8S - UK PLUS",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. pen Ultima M8S Microneedling Pen - UK PLUG",
+      "public_title": "UK PLUG",
+      "options": [
+        "UK PLUG"
+      ],
+      "price": 8950,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 52352919929204,
+      "title": "AU PLUG",
+      "option1": "AU PLUG",
+      "option2": null,
+      "option3": null,
+      "sku": "DR PEN M8S - AU PLUS",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. pen Ultima M8S Microneedling Pen - AU PLUG",
+      "public_title": "AU PLUG",
+      "options": [
+        "AU PLUG"
+      ],
+      "price": 8950,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 52352919961972,
+      "title": "EU PLUG",
+      "option1": "EU PLUG",
+      "option2": null,
+      "option3": null,
+      "sku": "DR PEN M8S - EU PLUS",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. pen Ultima M8S Microneedling Pen - EU PLUG",
+      "public_title": "EU PLUG",
+      "options": [
+        "EU PLUG"
+      ],
+      "price": 8950,
+      "weight": 0,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/1_ae845c09-d5d9-4cb4-8a82-6f777e4e22c8.png?v=1777255615",
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/microneedling_pen_M8s.jpg?v=1751244846",
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/dr_pen_f98441a9-bd61-4f80-96f2-ac2822f850fa.jpg?v=1751244846",
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/dr_pen_M8s.jpg?v=1751244846",
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/01_99da8abf-9701-4282-8de7-e74d8bd3fd0a.jpg?v=1751937840",
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/02_04b28f8b-1f02-4baf-b5c6-1f7235232071.jpg?v=1751937841",
+    "//cdn.shopify.com/s/files/1/0922/9103/9604/files/03.jpg?v=1751937841"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0922/9103/9604/files/1_ae845c09-d5d9-4cb4-8a82-6f777e4e22c8.png?v=1777255615",
+  "options": [
+    {
+      "name": "Size",
+      "position": 1,
+      "values": [
+        "US PLUG",
+        "UK PLUG",
+        "AU PLUG",
+        "EU PLUG"
+      ]
+    }
+  ],
+  "url": "/products/dr-pen-ultima-m8s-microneedling-pen",
+  "media": [
+    {
+      "alt": null,
+      "id": 53683051037044,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1668,
+        "width": 1668,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/1_ae845c09-d5d9-4cb4-8a82-6f777e4e22c8.png?v=1777255615"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1668,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/1_ae845c09-d5d9-4cb4-8a82-6f777e4e22c8.png?v=1777255615",
+      "width": 1668
+    },
+    {
+      "alt": null,
+      "id": 52027284881780,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1500,
+        "width": 1500,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/microneedling_pen_M8s.jpg?v=1751244846"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1500,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/microneedling_pen_M8s.jpg?v=1751244846",
+      "width": 1500
+    },
+    {
+      "alt": null,
+      "id": 52027284980084,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1500,
+        "width": 1500,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/dr_pen_f98441a9-bd61-4f80-96f2-ac2822f850fa.jpg?v=1751244846"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1500,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/dr_pen_f98441a9-bd61-4f80-96f2-ac2822f850fa.jpg?v=1751244846",
+      "width": 1500
+    },
+    {
+      "alt": null,
+      "id": 52027285078388,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1500,
+        "width": 1500,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/dr_pen_M8s.jpg?v=1751244846"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1500,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/dr_pen_M8s.jpg?v=1751244846",
+      "width": 1500
+    },
+    {
+      "alt": null,
+      "id": 52064741982580,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.007,
+        "height": 993,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/01_99da8abf-9701-4282-8de7-e74d8bd3fd0a.jpg?v=1751937840"
+      },
+      "aspect_ratio": 1.007,
+      "height": 993,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/01_99da8abf-9701-4282-8de7-e74d8bd3fd0a.jpg?v=1751937840",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 52064742015348,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/02_04b28f8b-1f02-4baf-b5c6-1f7235232071.jpg?v=1751937841"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/02_04b28f8b-1f02-4baf-b5c6-1f7235232071.jpg?v=1751937841",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 52064742048116,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.415,
+        "height": 2480,
+        "width": 3508,
+        "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/03.jpg?v=1751937841"
+      },
+      "aspect_ratio": 1.415,
+      "height": 2480,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0922/9103/9604/files/03.jpg?v=1751937841",
+      "width": 3508
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

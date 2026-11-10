@@ -1,0 +1,231 @@
+{
+  "id": 7285712388269,
+  "title": "Dr. Pen M8S Microneedling Pen",
+  "handle": "dr-pen-m8s-microneedling-pen",
+  "description": "<p></p>",
+  "published_at": "2024-07-15T20:14:41+01:00",
+  "created_at": "2022-11-29T14:38:02+00:00",
+  "vendor": "Dr. Pen",
+  "type": "Microneedling Pens",
+  "tags": [
+    "collagen therapy",
+    "dr. pen",
+    "drpen",
+    "drpen microneedling pen",
+    "microneedling at home",
+    "microneedling pen",
+    "microneedling therapy",
+    "original drpen"
+  ],
+  "price": 29900,
+  "price_min": 29900,
+  "price_max": 29900,
+  "available": true,
+  "price_varies": false,
+  "compare_at_price": 29900,
+  "compare_at_price_min": 29900,
+  "compare_at_price_max": 29900,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 42012671115437,
+      "title": "Default Title",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "sku": "DPS-M8S",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S Microneedling Pen",
+      "public_title": null,
+      "options": [
+        "Default Title"
+      ],
+      "price": 29900,
+      "weight": 392,
+      "compare_at_price": 29900,
+      "inventory_management": "shopify",
+      "barcode": "9359948002371",
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-2-included-10-extra-sleeve-matching-font-2500x2500.png?v=1791286887",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-m8s-microneedling-pen_2.jpg?v=1782834385",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-01-hero-showcase.png?v=1783941120",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-02-led-display.png?v=1783941120",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-03-connector-3-lock.png?v=1783941121",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-04-backflow-protection.png?v=1783941120",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-06-protective-case.png?v=1783941120",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-m8s-microneedling-pen_16.jpg?v=1782834400",
+    "//cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-trademark-registration-official-copy.jpg?v=1783945248"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-2-included-10-extra-sleeve-matching-font-2500x2500.png?v=1791286887",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "url": "/products/dr-pen-m8s-microneedling-pen",
+  "media": [
+    {
+      "alt": "Dr. Pen M8S with the two cartridges included in the box, ten bonus cartridges and ten protective sleeves",
+      "id": 71510074163574,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2500,
+        "width": 2500,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-2-included-10-extra-sleeve-matching-font-2500x2500.png?v=1791286887"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2500,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-2-included-10-extra-sleeve-matching-font-2500x2500.png?v=1791286887",
+      "width": 2500
+    },
+    {
+      "alt": "Dr. Pen M8S Microneedling Pen",
+      "id": 70685051355510,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2170,
+        "width": 2170,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-m8s-microneedling-pen_2.jpg?v=1782834385"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2170,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-m8s-microneedling-pen_2.jpg?v=1782834385",
+      "width": 2170
+    },
+    {
+      "alt": "Dr. Pen M8S Microneedling Pen shown from the front",
+      "id": 70766584168822,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1254,
+        "width": 1254,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-01-hero-showcase.png?v=1783941120"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1254,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-01-hero-showcase.png?v=1783941120",
+      "width": 1254
+    },
+    {
+      "alt": "Close-up of the Dr. Pen M8S LED display showing the speed and depth settings",
+      "id": 70766584398198,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1254,
+        "width": 1254,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-02-led-display.png?v=1783941120"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1254,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-02-led-display.png?v=1783941120",
+      "width": 1254
+    },
+    {
+      "alt": "The three-point locking connector that holds a cartridge in the Dr. Pen M8S",
+      "id": 70766584463734,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1254,
+        "width": 1254,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-03-connector-3-lock.png?v=1783941121"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1254,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-03-connector-3-lock.png?v=1783941121",
+      "width": 1254
+    },
+    {
+      "alt": "The backflow protection seal inside a Dr. Pen M8S cartridge",
+      "id": 70766584430966,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1254,
+        "width": 1254,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-04-backflow-protection.png?v=1783941120"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1254,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-04-backflow-protection.png?v=1783941120",
+      "width": 1254
+    },
+    {
+      "alt": "The Dr. Pen M8S in its protective storage case",
+      "id": 70766584201590,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1254,
+        "width": 1254,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-06-protective-case.png?v=1783941120"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1254,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/m8s-06-protective-case.png?v=1783941120",
+      "width": 1254
+    },
+    {
+      "alt": "Dr. Pen M8S Microneedling Pen",
+      "id": 70685051650422,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 2000,
+        "width": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-m8s-microneedling-pen_16.jpg?v=1782834400"
+      },
+      "aspect_ratio": 1.0,
+      "height": 2000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-m8s-microneedling-pen_16.jpg?v=1782834400",
+      "width": 2000
+    },
+    {
+      "alt": "Official Dr. Pen trademark registration certificate",
+      "id": 70767365587318,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 0.701,
+        "height": 3437,
+        "width": 2409,
+        "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-trademark-registration-official-copy.jpg?v=1783945248"
+      },
+      "aspect_ratio": 0.701,
+      "height": 3437,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0602/7765/3677/files/dr-pen-trademark-registration-official-copy.jpg?v=1783945248",
+      "width": 2409
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

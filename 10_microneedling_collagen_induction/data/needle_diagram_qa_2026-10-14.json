@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-14",
+  "cases": [
+    {
+      "width": 1440,
+      "scheme": "served",
+      "controls": true,
+      "export": true,
+      "no_overflow": true,
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "controls": true,
+      "export": true,
+      "no_overflow": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "controls": true,
+      "export": true,
+      "no_overflow": true,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "controls": true,
+      "export": true,
+      "no_overflow": true,
+      "passed": true
+    }
+  ],
+  "documents": [
+    {
+      "width": 1440,
+      "scheme": "served",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "scheme": "disk",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "served",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scheme": "disk",
+      "passed": true
+    }
+  ],
+  "baseline_whole_site_errors": 9,
+  "model_tests": {
+    "new_geometry_checks": 519,
+    "existing_geometry_checks": 2435,
+    "passed": true
+  },
+  "status": "passed"
+}

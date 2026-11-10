@@ -1,0 +1,8 @@
+source_id,product,asin,url,access_date,currency,one_time_price,size,size_unit,seller_display_name,shipper,role,displayed_unit_price,cost_per_30mL_if_labeled_mL,status
+S13,Medicube PDRN Booster Gel,B0DNPWYZMT,https://www.amazon.com/dp/B0DNPWYZMT,2026-10-12,USD,19.9,300,mL,Medicube & Aprilskin,Amazon,glide,1.96 / fl oz,1.99,In Stock
+S14,Hada Labo Gokujyun Premium,B013HHJV0C,https://www.amazon.com/dp/B013HHJV0C,2026-10-12,USD,18.99,170,mL,The Mentholatum Company,The Mentholatum Company,base,3.31 / fl oz,3.35,In Stock
+S15,IUNIK Beta-Glucan Power Moisture Serum,B07NNVZNQR,https://www.amazon.com/dp/B07NNVZNQR,2026-10-12,USD,19.17,50,mL,IUNIK Official,Amazon,base,11.34 / fl oz,11.5,In Stock
+S16,COSRX Snail 96 Essence,B00PBX3L7K,https://www.amazon.com/dp/B00PBX3L7K,2026-10-12,USD,18.5,100,mL,COSRX,Amazon,base,5.47 / fl oz,5.55,In Stock
+S17,Medicube original Booster Gel Serum,B0B4S7P792,https://www.amazon.com/dp/B0B4S7P792,2026-10-12,USD,23.49,100,mL,CompassOne,Amazon,glide,6.95 / fl oz,7.05,In Stock
+S18,Aveeno Calm + Restore Oat Gel,B08D9MSGVQ,https://www.amazon.com/dp/B08D9MSGVQ,2026-10-12,USD,14.99,1.7,oz weight,Amazon.com,Amazon.com,gel cream,8.82 / oz,,In Stock
+S19,Vanicream Daily Facial Moisturizer,B08BW46XXK,https://www.amazon.com/dp/B08BW46XXK,2026-10-12,USD,13.97,3,fl oz,Amazon.com,Amazon.com,finish,4.66 / fl oz,,In Stock

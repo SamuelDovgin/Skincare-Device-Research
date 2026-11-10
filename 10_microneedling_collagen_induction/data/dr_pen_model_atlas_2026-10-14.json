@@ -1,0 +1,437 @@
+{
+  "checked": "2026-10-14",
+  "scope": "43 model/name records, not 43 independently validated powered devices; current, legacy, related and document-only names",
+  "generation_method": "feature/revision families; launch dates not inferred",
+  "models": [
+    {
+      "model": "A1",
+      "family": "A-series",
+      "status": "Supplier-listed legacy family",
+      "features": "Exact wired/cordless variant and manual need confirmation.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/tMifTKyHhIcl/A1-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A3",
+      "family": "A-series",
+      "status": "Document-only name",
+      "features": "Named in the 2024 LVD model list; current device, specifications and supply unverified.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A5",
+      "family": "A-series",
+      "status": "Ambiguous historical name",
+      "features": "Named in a 2023 EMC reference list from another applicant; brand/manufacturer identity unconfirmed.",
+      "source_id": "DP37",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/37-40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A6",
+      "family": "A-series",
+      "status": "Current brand page",
+      "features": "5 displayed speeds, dual-battery wireless design; nominal hardware range 0\u20132.5 mm.",
+      "source_id": "DP15",
+      "source_url": "https://drpen.com/products/dr-pen/a6",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A6S",
+      "family": "A-series",
+      "status": "Current brand page; cartridge revision",
+      "features": "6 displayed speeds, dual batteries, 16-pin reference and 3-slot lock; May 2026 packaging update.",
+      "source_id": "DP16",
+      "source_url": "https://drpen.com/products/dr-pen/a6s",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A7",
+      "family": "A-series",
+      "status": "Supplier-listed legacy family",
+      "features": "Separate model entry; exact instructions and cartridge family must be obtained.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/woXGOmEyfITs/A7-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A8",
+      "family": "A-series",
+      "status": "Ambiguous historical name",
+      "features": "2023 EMC reference list uses A8; it does not establish equivalence to A8S.",
+      "source_id": "DP37",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/37-40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A8S",
+      "family": "A-series",
+      "status": "Current brand page",
+      "features": "6 displayed speeds, dual modes and marketed 2D needle-movement design.",
+      "source_id": "DP17",
+      "source_url": "https://drpen.com/products/dr-pen/a8s",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A9",
+      "family": "A-series",
+      "status": "Current brand page; market-specific claim",
+      "features": "6 speeds, wired/wireless; MDL wording requires country/license verification.",
+      "source_id": "DP18",
+      "source_url": "https://drpen.com/products/dr-pen/a9-2",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A10",
+      "family": "A-series",
+      "status": "Current brand page",
+      "features": "5 speeds, wireless operation and Type-C charging.",
+      "source_id": "DP19",
+      "source_url": "https://drpen.com/products/dr-pen/a10",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A11",
+      "family": "A-series",
+      "status": "Current brand page",
+      "features": "6 speeds, touchscreen and control base; MDL wording not treated as US clearance.",
+      "source_id": "DP20",
+      "source_url": "https://drpen.com/products/dr-pen/a11",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A12",
+      "family": "A-series",
+      "status": "Document-only name",
+      "features": "Named in 2024 LVD list; current exact-model specifications/supply unverified.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "A20",
+      "family": "A-series",
+      "status": "Exact FDA system documented",
+      "features": "K230420 acne-scar system; 14 pins and one speed in FDA summary. Retail six-speed conflict remains.",
+      "source_id": "DP43",
+      "source_url": "source_docs/fda-k230420-dr-pen-microneedling-system.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M5",
+      "family": "M-series",
+      "status": "Supplier-listed legacy family",
+      "features": "Separate current supplier category; launch date and current IFU unverified.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/SbLAIJqVCioM/M5-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M6",
+      "family": "M-series",
+      "status": "Ambiguous historical name",
+      "features": "2023 EMC reference list from a different applicant; not a confirmed current EKAI device.",
+      "source_id": "DP37",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/37-40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M7",
+      "family": "M-series",
+      "status": "Supplier-listed legacy family",
+      "features": "Distinct catalog name from M7S; no inferred equivalence.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/obgasJrAqIkn/M7-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M7S",
+      "family": "M-series",
+      "status": "Current brand page",
+      "features": "6 displayed speeds, dual modes, Type-C and battery-status display.",
+      "source_id": "DP22",
+      "source_url": "https://drpen.com/products/dr-pen/m7s-2",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M8",
+      "family": "M-series",
+      "status": "Current brand page; cartridge revision",
+      "features": "6 speeds, wired/wireless and 3-lock design; May 2026 cartridge spring/packaging update.",
+      "source_id": "DP23",
+      "source_url": "https://drpen.com/products/dr-pen/m8",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M8S",
+      "family": "M-series",
+      "status": "Current brand page; your working pen",
+      "features": "6 speeds; 18-pin design, 3-slot lock and marketed anti-backflow; separate from M8.",
+      "source_id": "DP24",
+      "source_url": "https://drpen.com/products/dr-pen/m8s-2",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M9",
+      "family": "M-series",
+      "status": "Current brand page; chip platform",
+      "features": "Chip-recognized tips and electronic depth adjustment; 6 gears. Loaded gear rates unknown.",
+      "source_id": "DP25",
+      "source_url": "https://drpen.com/products/dr-pen/m9",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "M8 Max",
+      "family": "M-series",
+      "status": "Current factory page; chip platform",
+      "features": "6 speeds, rotary 0\u20132.5 mm hardware range, chip recognition, sensing stand and preset timers.",
+      "source_id": "DP29",
+      "source_url": "https://byall.com/dr-pen/m8-max",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "N2",
+      "family": "Legacy / other",
+      "status": "Supplier-listed legacy family",
+      "features": "Current supplier category; exact-model IFU, cartridge and revision unresolved.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/AbHtzvjcEDhs/N2-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "X5",
+      "family": "Legacy / other",
+      "status": "Supplier-listed legacy family",
+      "features": "Current supplier category; exact-model IFU, cartridge and revision unresolved.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/sqHGZBCXPlcM/X5-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "E30",
+      "family": "Legacy / other",
+      "status": "Supplier-listed legacy family",
+      "features": "Current supplier category; exact-model IFU, cartridge and revision unresolved.",
+      "source_id": "DP14",
+      "source_url": "https://byallmedical.en.made-in-china.com/product-group/loLATqPcbIWy/E30-1.html",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "E40",
+      "family": "Legacy / other",
+      "status": "Document-only name",
+      "features": "Named in 2024 LVD list; do not infer release sequence, specifications or compatibility.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "E50",
+      "family": "Legacy / other",
+      "status": "Document-only name",
+      "features": "Named in 2024 LVD list; do not infer release sequence, specifications or compatibility.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "E60",
+      "family": "Legacy / other",
+      "status": "Document-only name",
+      "features": "Named in 2024 LVD list; do not infer release sequence, specifications or compatibility.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "MYM",
+      "family": "Legacy / other",
+      "status": "Ambiguous historical name",
+      "features": "2023 EMC reference name; may represent other/private-label nomenclature, not confirmed as a Dr. Pen platform.",
+      "source_id": "DP37",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/37-40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "MC9",
+      "family": "Professional catalog",
+      "status": "Current brand page; market-specific claim",
+      "features": "Sensing-holder pause/resume and backflow design; MDL claim not independently cross-checked.",
+      "source_id": "DP26",
+      "source_url": "https://drpen.com/products/dr-pen/mc9",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "H2",
+      "family": "Hydra / flow",
+      "status": "Current factory/brand page",
+      "features": "4 speeds, 3 mL reservoir; fixed-length cartridge options in factory table.",
+      "source_id": "DP31",
+      "source_url": "https://byall.com/microneedling-pen/hydra-series/h2",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "H3",
+      "family": "Hydra / flow",
+      "status": "Current factory/brand page",
+      "features": "6 speeds, 3 mL reservoir, 3 flow levels and 0\u20131 mm hardware range.",
+      "source_id": "DP32",
+      "source_url": "https://byall.com/microneedling-pen/hydra-series/h3",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "H5",
+      "family": "Hydra / flow",
+      "status": "Current factory/brand page",
+      "features": "6 speeds, 3 mL reservoir and EMS/flow controls; factory table contains an HS spelling.",
+      "source_id": "DP33",
+      "source_url": "https://byall.com/microneedling-pen/hydra-series/h5",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "H6",
+      "family": "Hydra / flow",
+      "status": "Current factory/brand page",
+      "features": "6 speeds, controlled-flow and light integration; cross-listed in main Dr. Pen catalog.",
+      "source_id": "DP27",
+      "source_url": "https://drpen.com/products/dr-pen/h6",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "H7",
+      "family": "Hydra / flow",
+      "status": "Document-only name",
+      "features": "2024 LVD reference name; current product specifications/supply unverified.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "Q1S",
+      "family": "Bio / combination",
+      "status": "Current factory/brand page",
+      "features": "Microcurrent/electroporation and LED integration marketed; separate combination system.",
+      "source_id": "DP28",
+      "source_url": "https://drpen.com/products/dr-pen/q1s",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "Q2",
+      "family": "Bio / combination",
+      "status": "Current factory/brand page",
+      "features": "Factory table: 5 speeds, 9/14/25-pin tips, EMS and red/blue LEDs.",
+      "source_id": "DP34",
+      "source_url": "https://byall.com/microneedling-pen/bio-series/q2",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "Bio4",
+      "family": "Bio / combination",
+      "status": "Current factory/brand page",
+      "features": "Scalp-oriented interchangeable 120/64-pin head system; not an M8S cartridge.",
+      "source_id": "DP39",
+      "source_url": "https://drpen.com/products/bio-pen/bio4-2",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "Bio6",
+      "family": "Bio / combination",
+      "status": "Current factory/brand page",
+      "features": "Scalp-oriented MTS/EMS and red LED; needle-length options stated on brand page.",
+      "source_id": "DP38",
+      "source_url": "https://drpen.com/products/bio-pen/bio6",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "T5",
+      "family": "Bio / combination",
+      "status": "Document-only name",
+      "features": "2024 LVD reference name; no current exact-model technical record verified.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "T6",
+      "family": "Bio / combination",
+      "status": "Current factory/brand page",
+      "features": "Photoelectric/rotating design and timing marketed; exact delivered modalities need IFU.",
+      "source_id": "DP40",
+      "source_url": "https://drpen.com/products/bio-pen/t6",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "T7",
+      "family": "Bio / combination",
+      "status": "Document-only name",
+      "features": "2024 LVD reference name; no current exact-model technical record verified.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "T9",
+      "family": "Bio / combination",
+      "status": "Document-only name",
+      "features": "2024 LVD reference name; no current exact-model technical record verified.",
+      "source_id": "DP41",
+      "source_url": "source_docs/dr_pen_atlas_2026-10-14/kes-lvd-certificate-2024-model-list.pdf",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    },
+    {
+      "model": "MIS20 / MIS-20",
+      "family": "Related kit, not powered pen",
+      "status": "Current factory kit page",
+      "features": "20-pin, 0.25 mm micro-infusion stamp kit; bundled formulations and exposure require their own assessment.",
+      "source_id": "DP30",
+      "source_url": "https://byall.com/dr-pen/mis20",
+      "cartridge_note": "Exact-model confirmation required",
+      "launch_date": null
+    }
+  ]
+}

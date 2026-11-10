@@ -1,0 +1,147 @@
+
+Can you look up tria blue light the one without cartridge and see how long to use and other blue light research papers and outcomes and come up with duration in each spot
+
+Worked for 2m 24s
+Tria blue light: How long should you treat each spot?
+Tria Positively Clear Acne Clearing Blue Light | LOOKFANTASTIC
+Tria Positively Clear Acne Clearing Blue Light
+
+This appears to be the cartridge-free model you're asking about.
+
+Model: BL2 (2016)
+
+Wavelength: 415 nm
+
+No replacement cartridges
+
+Treatment: 5 minutes per small treatment area, once daily
+
+The official 
+Tria user manual
+ says to glide the device continuously across the selected area for five minutes. It specifically warns against treating the same area more than once in 24 hours. 
+
+ManualsLib
++2
+
+Importantly, that doesn't mean holding the light stationary on one pimple for five minutes. Tria designed it to sweep repeatedly across a small patch of skin.
+
+My starting recommendation is to follow that five-minute moving treatment, once daily, rather than try to achieve a larger dose by holding the device still. The research below helps explain why.
+
+1. What the clinical research shows
+I found several useful studies, including two involving Tria's earlier blue-light technology.
+
+Study
+
+Treatment and dose
+
+Results
+
+Tria physician-supervised trial, reported by company, 2010
+
+5 min over 3 × 3 cm, plus 30 sec on lesions, 5 days/week for 2 weeks
+
+70% reduction in inflammatory papules vs 25% untreated
+
+Wheeland & Koreck, 2012, Tria, 32 participants
+
+~29 J/cm²/day localized vs ~2 J/cm²/day broader treatment for 8 weeks
+
+60% vs 46% median inflammatory-lesion reduction at week 8
+
+Ash et al., 2015, randomized, 41 participants
+
+414 nm, 17.6 J/cm² every other day for 8 weeks
+
+50% lesion reduction vs 2.45% increase in controls, measured at week 12
+
+Papageorgiou et al., 2000, randomized, 107 participants
+
+415 nm blue with or without 660 nm red, 15 min/day for 12 weeks
+
+Combined red/blue achieved 76% improvement in inflammatory lesions
+
+
+March 30, 2012
++3
+The Tria studies are especially relevant, but the newer BL2 was not separately tested in all those efficacy trials. The 2012 trial also lacked a placebo group, so its dose comparison is suggestive rather than definitive.
+
+2. How much light is a 30-second spot treatment?
+This was the most interesting technical finding.
+
+Tria's original Skin Perfecting Blue Light had a manufacturer-reported intensity of 400 mW/cm² at 415 nm. The public BL2 manual specifies 415 nm but doesn't list its irradiance. The FDA's 2016 clearance documentation for Tria's newer Sapphire design says the key technical parameters were identical to its predecessor, although I couldn't independently confirm a measured 400 mW/cm² for your BL2. 
+
+March 30, 2012
++2
+
+At the original device's reported intensity, continuous direct exposure would deliver:
+
+Stationary exposure
+
+Calculated dose
+
+10 seconds
+
+4 J/cm²
+
+20 seconds
+
+8 J/cm²
+
+30 seconds
+
+12 J/cm²
+
+60 seconds
+
+24 J/cm²
+
+120 seconds
+
+48 J/cm²
+
+300 seconds
+
+120 J/cm²
+
+These are illustrative calculations for the earlier device, not verified BL2 doses or recommended stationary treatment times.
+
+One Tria study specifically permitted an additional 12 J/cm² of targeted treatment during its first two weeks, equivalent to approximately 30 seconds at 400 mW/cm². That provides a scientific reason why short exposures were investigated, but it doesn't establish 30 seconds as the optimal dose for your BL2. 
+
+PMC
+
+3. What I'd do for individual pimples
+
+For one pimple or a small cluster
+
+Sweep the head across roughly a 3 × 3 cm patch around the pimple, repeatedly for the full five-minute session.
+
+The 3 × 3 cm size comes from the earlier Tria study; use your BL2's treatment guide when available.
+
+Don't hold the head stationary
+
+Use gentle, steady passes, revisiting the same patch throughout the session. Don't add a second five-minute treatment to that patch the same day.
+
+I would assess the outcome after 2–4 weeks of consistent use rather than increase the dose immediately.
+
+4. Is more blue light necessarily better?
+Not necessarily. An important 2023 review found that 415 nm blue light can produce dose-dependent pigmentation changes, especially in darker skin phototypes. Some experiments observed pigmentation at doses beginning around 10 J/cm², although these findings don't directly establish the risk from normal BL2 use. 
+
+Wiley Online Library
+
+The broader evidence is encouraging: a 2025 JAMA Dermatology meta-analysis of six randomized studies involving 216 participants found that home red and/or blue light significantly improved acne outcomes compared with control treatments. However, it also concluded that the optimal wavelength, fluence and treatment schedule remain uncertain. 
+
+JAMA Network
+
+For safety, avoid the eyes and eyelids, perform the manufacturer's skin test, and stop for pain, uncomfortable heat, or redness lasting over 24 hours. Tria indicates the BL2 for mild-to-moderate inflamed pimples and pustules, not blackheads alone or severe cystic acne. 
+
+ManualsLib
++1
+
+My conclusion: Five minutes of continuous movement over a small acne patch, once daily, is the best-supported practical regimen for your cartridge-free Tria. The older studies make 30 seconds of direct exposure scientifically interesting, but they don't justify holding the BL2 motionless for that long.
+
+The one specification that would improve the dose calculation is a verified optical irradiance measurement for the BL2 itself.
+
+
+
+
+0 min

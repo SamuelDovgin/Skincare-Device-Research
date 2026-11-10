@@ -1,5 +1,7 @@
 # RF Product Lineup and Efficacy-Informed Tier List
 
+> **October 11 supplement:** [Corded Silk’n / NEWA comparison](index.html#doc23), [clinical and geometry limits](index.html#doc24), and [historical price targets](index.html#doc26) preserve the supplied used-device research. Brand-level tiers do not establish a head-to-head collagen advantage.
+
 *Updated October 2, 2026. Editorial recommendations based on human outcomes, exact-model transfer, thermal controls and support. Targeted research synthesis, not an exhaustive systematic review. Tiers are judgments under uncertainty, not measured differences in treatment effect.*
 
 > **Thermage-at-home goal:** [Read the focused home shortlist](index.html#doc18) and [compare delivery features](rf_spec_fit_visualizer.html#home-thermage). CurrentBody remains my practical first choice; original wired NEWA has stronger direct clinical support, but its official U.S. store currently marks it out of stock. AMIRO now has a resolved older-device human study; current S2 transfer remains unproven.

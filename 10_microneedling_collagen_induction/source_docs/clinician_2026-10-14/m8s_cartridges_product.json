@@ -1,0 +1,790 @@
+{
+  "id": 9205921841380,
+  "title": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges",
+  "handle": "dr-pen-m8s-a11-a8s-a9-replacement-cartridges",
+  "description": "<p>Engineered specifically for the Dr. Pen M8S and A11 models, designed with a structured pin layout, they provide a reliable and smooth application to help support your routine home skincare regimen. Ideal for localized skin surface care, these cartridges ensure precise management of your beauty sessions. Please refer to the official selection guide to find the perfect fit for your personal care needs.</p>\n<p><b><span>Here is the\u00a0</span><a rel=\"noopener\" href=\"https://drpenofficial.com/pages/dr-pen-cartridge-comparison\" target=\"_blank\">cartridge selection guide</a><span>\u00a0for more information.</span></b></p>",
+  "published_at": "2026-08-27T04:36:26-03:00",
+  "created_at": "2026-08-27T04:36:26-03:00",
+  "vendor": "Drpen_OfficialGlobal",
+  "type": "",
+  "tags": [
+    "M8S",
+    "m8s needle",
+    "needle"
+  ],
+  "price": 4990,
+  "price_min": 4990,
+  "price_max": 18990,
+  "available": true,
+  "price_varies": true,
+  "compare_at_price": 6990,
+  "compare_at_price_min": 6990,
+  "compare_at_price_max": 6990,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 49728945586404,
+      "title": "12pins / 10pcs",
+      "option1": "12pins",
+      "option2": "10pcs",
+      "option3": null,
+      "sku": "260400M8S-1210",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 12pins / 10pcs",
+      "public_title": "12pins / 10pcs",
+      "options": [
+        "12pins",
+        "10pcs"
+      ],
+      "price": 4990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945619172,
+      "title": "12pins / 20pcs",
+      "option1": "12pins",
+      "option2": "20pcs",
+      "option3": null,
+      "sku": "260400M8S-1220",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 12pins / 20pcs",
+      "public_title": "12pins / 20pcs",
+      "options": [
+        "12pins",
+        "20pcs"
+      ],
+      "price": 8990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945651940,
+      "title": "12pins / 30pcs",
+      "option1": "12pins",
+      "option2": "30pcs",
+      "option3": null,
+      "sku": "260400M8S-1230",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 12pins / 30pcs",
+      "public_title": "12pins / 30pcs",
+      "options": [
+        "12pins",
+        "30pcs"
+      ],
+      "price": 12490,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945684708,
+      "title": "12pins / 50pcs",
+      "option1": "12pins",
+      "option2": "50pcs",
+      "option3": null,
+      "sku": "260400M8S-1250",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 12pins / 50pcs",
+      "public_title": "12pins / 50pcs",
+      "options": [
+        "12pins",
+        "50pcs"
+      ],
+      "price": 18990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945717476,
+      "title": "18pins / 10pcs",
+      "option1": "18pins",
+      "option2": "10pcs",
+      "option3": null,
+      "sku": "260400M8S-1810",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 18pins / 10pcs",
+      "public_title": "18pins / 10pcs",
+      "options": [
+        "18pins",
+        "10pcs"
+      ],
+      "price": 4990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945750244,
+      "title": "18pins / 20pcs",
+      "option1": "18pins",
+      "option2": "20pcs",
+      "option3": null,
+      "sku": "260400M8S-1820",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 18pins / 20pcs",
+      "public_title": "18pins / 20pcs",
+      "options": [
+        "18pins",
+        "20pcs"
+      ],
+      "price": 8990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945783012,
+      "title": "18pins / 30pcs",
+      "option1": "18pins",
+      "option2": "30pcs",
+      "option3": null,
+      "sku": "260400M8S-1830",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 18pins / 30pcs",
+      "public_title": "18pins / 30pcs",
+      "options": [
+        "18pins",
+        "30pcs"
+      ],
+      "price": 12490,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945815780,
+      "title": "18pins / 50pcs",
+      "option1": "18pins",
+      "option2": "50pcs",
+      "option3": null,
+      "sku": "260400M8S-1850",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 18pins / 50pcs",
+      "public_title": "18pins / 50pcs",
+      "options": [
+        "18pins",
+        "50pcs"
+      ],
+      "price": 18990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945848548,
+      "title": "36pins / 10pcs",
+      "option1": "36pins",
+      "option2": "10pcs",
+      "option3": null,
+      "sku": "260400M8S-3610",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 36pins / 10pcs",
+      "public_title": "36pins / 10pcs",
+      "options": [
+        "36pins",
+        "10pcs"
+      ],
+      "price": 4990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945881316,
+      "title": "36pins / 20pcs",
+      "option1": "36pins",
+      "option2": "20pcs",
+      "option3": null,
+      "sku": "260400M8S-3620",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 36pins / 20pcs",
+      "public_title": "36pins / 20pcs",
+      "options": [
+        "36pins",
+        "20pcs"
+      ],
+      "price": 8990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945914084,
+      "title": "36pins / 30pcs",
+      "option1": "36pins",
+      "option2": "30pcs",
+      "option3": null,
+      "sku": "260400M8S-3630",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 36pins / 30pcs",
+      "public_title": "36pins / 30pcs",
+      "options": [
+        "36pins",
+        "30pcs"
+      ],
+      "price": 12490,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945946852,
+      "title": "36pins / 50pcs",
+      "option1": "36pins",
+      "option2": "50pcs",
+      "option3": null,
+      "sku": "260400M8S-3650",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - 36pins / 50pcs",
+      "public_title": "36pins / 50pcs",
+      "options": [
+        "36pins",
+        "50pcs"
+      ],
+      "price": 18990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728945979620,
+      "title": "Round Nano / 10pcs",
+      "option1": "Round Nano",
+      "option2": "10pcs",
+      "option3": null,
+      "sku": "260400M8S-0010",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - Round Nano / 10pcs",
+      "public_title": "Round Nano / 10pcs",
+      "options": [
+        "Round Nano",
+        "10pcs"
+      ],
+      "price": 4990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728946012388,
+      "title": "Round Nano / 20pcs",
+      "option1": "Round Nano",
+      "option2": "20pcs",
+      "option3": null,
+      "sku": "260400M8S-0020",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - Round Nano / 20pcs",
+      "public_title": "Round Nano / 20pcs",
+      "options": [
+        "Round Nano",
+        "20pcs"
+      ],
+      "price": 8990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728946045156,
+      "title": "Round Nano / 30pcs",
+      "option1": "Round Nano",
+      "option2": "30pcs",
+      "option3": null,
+      "sku": "260400M8S-0030",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - Round Nano / 30pcs",
+      "public_title": "Round Nano / 30pcs",
+      "options": [
+        "Round Nano",
+        "30pcs"
+      ],
+      "price": 12490,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 49728946077924,
+      "title": "Round Nano / 50pcs",
+      "option1": "Round Nano",
+      "option2": "50pcs",
+      "option3": null,
+      "sku": "260400M8S-0050",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges - Round Nano / 50pcs",
+      "public_title": "Round Nano / 50pcs",
+      "options": [
+        "Round Nano",
+        "50pcs"
+      ],
+      "price": 18990,
+      "weight": 0,
+      "compare_at_price": 6990,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_d34be8e4-9ea1-4c58-9b95-87717487e473.jpg?v=1785467818",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/A9_a79896e2-0a83-4a45-b859-ce1ff6173bbd.jpg?v=1785467817",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-2.jpg?v=1785467816",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-4_a006805c-f3fe-4255-ae33-a70531008ba1.jpg?v=1785467817",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-4.jpg?v=1785467816",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-3_16dd635c-d309-4443-b81f-4309dd1cb6f8.jpg?v=1785467817",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-3.jpg?v=1785467815",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-1_6c2b6c8f-ba13-483e-8e2c-cef2b3cd8529.jpg?v=1785467817",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/a651d8608cc141a3c9a9344d4934a114_5eec83f7-92e1-4fa9-854b-5e4315c7fa32.jpg?v=1773739770",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1_2_823b88d6-af75-4820-84ee-c4485ee25088.jpg?v=1773739770",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1_f6f1f5c7-67a1-4278-a055-d6996049cd9c.jpg?v=1773739770",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/2_2_949dfb35-c231-4ea5-b854-5355d88adf28.jpg?v=1773739769",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/3_2.jpg?v=1773739770",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/fccafd59caf7bfa45e01d743d3cee9af_acc8aba9-ef16-4297-a484-f694731514b1.jpg?v=1773739769"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_d34be8e4-9ea1-4c58-9b95-87717487e473.jpg?v=1785467818",
+  "options": [
+    {
+      "name": "Size",
+      "position": 1,
+      "values": [
+        "12pins",
+        "18pins",
+        "36pins",
+        "Round Nano"
+      ]
+    },
+    {
+      "name": "Quantity",
+      "position": 2,
+      "values": [
+        "10pcs",
+        "20pcs",
+        "30pcs",
+        "50pcs"
+      ]
+    }
+  ],
+  "url": "/products/dr-pen-m8s-a11-a8s-a9-replacement-cartridges",
+  "media": [
+    {
+      "alt": null,
+      "id": 71550042931428,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_d34be8e4-9ea1-4c58-9b95-87717487e473.jpg?v=1785467818"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_d34be8e4-9ea1-4c58-9b95-87717487e473.jpg?v=1785467818",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71550042505444,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/A9_a79896e2-0a83-4a45-b859-ce1ff6173bbd.jpg?v=1785467817"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/A9_a79896e2-0a83-4a45-b859-ce1ff6173bbd.jpg?v=1785467817",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71550041129188,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-2.jpg?v=1785467816"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-2.jpg?v=1785467816",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 71550042669284,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-4_a006805c-f3fe-4255-ae33-a70531008ba1.jpg?v=1785467817"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-4_a006805c-f3fe-4255-ae33-a70531008ba1.jpg?v=1785467817",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71550041587940,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-4.jpg?v=1785467816"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-4.jpg?v=1785467816",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 71550042702052,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-3_16dd635c-d309-4443-b81f-4309dd1cb6f8.jpg?v=1785467817"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-3_16dd635c-d309-4443-b81f-4309dd1cb6f8.jpg?v=1785467817",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71550041161956,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-3.jpg?v=1785467815"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-M8S-3.jpg?v=1785467815",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 71550042767588,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-1_6c2b6c8f-ba13-483e-8e2c-cef2b3cd8529.jpg?v=1785467817"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-1_6c2b6c8f-ba13-483e-8e2c-cef2b3cd8529.jpg?v=1785467817",
+      "width": 1600
+    },
+    {
+      "alt": "Close up of Dr. Pen M8S A11 18-Pin needle head for professional skin rejuvenation provided by Dr. Pen Official",
+      "id": 69094165545188,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/a651d8608cc141a3c9a9344d4934a114_5eec83f7-92e1-4fa9-854b-5e4315c7fa32.jpg?v=1773739770"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/a651d8608cc141a3c9a9344d4934a114_5eec83f7-92e1-4fa9-854b-5e4315c7fa32.jpg?v=1773739770",
+      "width": 1600
+    },
+    {
+      "alt": "Dr. Pen M8S and A11 18-Pin Replacement Cartridges 10 Pack from Dr. Pen Official",
+      "id": 69094165414116,
+      "position": 10,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1_2_823b88d6-af75-4820-84ee-c4485ee25088.jpg?v=1773739770"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1_2_823b88d6-af75-4820-84ee-c4485ee25088.jpg?v=1773739770",
+      "width": 1600
+    },
+    {
+      "alt": "Dr. Pen M8S and A11 18-Pin Replacement Cartridges 10 Pack from Dr. Pen Official",
+      "id": 69094165446884,
+      "position": 11,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1_f6f1f5c7-67a1-4278-a055-d6996049cd9c.jpg?v=1773739770"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1_f6f1f5c7-67a1-4278-a055-d6996049cd9c.jpg?v=1773739770",
+      "width": 1600
+    },
+    {
+      "alt": "Close up of Dr. Pen M8S A11 18-Pin needle head for professional skin rejuvenation provided by Dr. Pen Official",
+      "id": 69094165479652,
+      "position": 12,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/2_2_949dfb35-c231-4ea5-b854-5355d88adf28.jpg?v=1773739769"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/2_2_949dfb35-c231-4ea5-b854-5355d88adf28.jpg?v=1773739769",
+      "width": 1600
+    },
+    {
+      "alt": "Dr. Pen M8S and A11 18-Pin Replacement Cartridges 10 Pack from Dr. Pen Official",
+      "id": 69094165512420,
+      "position": 13,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/3_2.jpg?v=1773739770"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/3_2.jpg?v=1773739770",
+      "width": 1600
+    },
+    {
+      "alt": "Dr. Pen M8S and A11 18-Pin Replacement Cartridges 10 Pack from Dr. Pen Official",
+      "id": 69094165577956,
+      "position": 14,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/fccafd59caf7bfa45e01d743d3cee9af_acc8aba9-ef16-4297-a484-f694731514b1.jpg?v=1773739769"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/fccafd59caf7bfa45e01d743d3cee9af_acc8aba9-ef16-4297-a484-f694731514b1.jpg?v=1773739769",
+      "width": 1600
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

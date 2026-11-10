@@ -1,0 +1,669 @@
+{
+  "checked": "2026-10-14",
+  "currency": "USD unless specified",
+  "status": "seller snapshots, no purchase; no independently confirmed seller authorization",
+  "sources": [
+    {
+      "id": "P01",
+      "title": "SkinPen Precision US IFU 2021",
+      "url": "../skinpen-precision-us-ifu-2021.pdf",
+      "accessed": "2026-10-14",
+      "class": "local archive",
+      "supports_and_limits": "Historical professional setup, horizontal/vertical pattern and monthly acne-scar study; not an M8S PIH optimum.",
+      "preservation": {
+        "file": "../skinpen-precision-us-ifu-2021.pdf",
+        "sha256": "3c14e8fdd6f9b1dc5447733b50dff160416cb100eac259451d3c5d178426d6c3",
+        "bytes": 2276241
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P02",
+      "title": "Setterfield third medical edition",
+      "url": "../setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf",
+      "accessed": "2026-10-14",
+      "class": "user-supplied expert textbook",
+      "supports_and_limits": "Technique, delayed erythema and interval reasoning; qualified expert proposals, not device calibration.",
+      "preservation": {
+        "file": "../setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf",
+        "sha256": "2a448148fefc1f97cdefcaba95938a529be600eced4124054f3ae4edeff83ae6",
+        "bytes": 23574540
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P04",
+      "title": "M8S reseller-hosted manual",
+      "url": "https://drpen.net/cdn/shop/files/M8S_manual.pdf?v=6543814949741044850",
+      "accessed": "2026-10-14",
+      "class": "seller-hosted manual",
+      "supports_and_limits": "12 pages. Setup, six gears without Hz map; chart forehead .25\u2013.5 mm, cheek/chin .5\u20131.0 mm. Provenance/revision unresolved. Alcohol soak is not sterilization and ordinary trash is not clinical sharps disposal.",
+      "preservation": {
+        "file": "m8s-reseller-hosted-manual.pdf",
+        "sha256": "98c23b73ce8a0334304e118f369cfc5f21cc2138cbd80247e8434192ada55dfb",
+        "bytes": 6385899
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P05",
+      "title": "CDC Chemical Disinfectants",
+      "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html",
+      "accessed": "2026-10-14",
+      "class": "primary public-health guidance",
+      "supports_and_limits": "Alcohol is not sporicidal or a chemical sterilant. Does not name a validated M8S reprocessing method.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P06",
+      "title": "PDI Sani-Cloth AF3",
+      "url": "https://pdihc.com/products/environment-of-care/sani-cloth-af3-germicidal-disposable-wipe/",
+      "accessed": "2026-10-14",
+      "class": "official product",
+      "supports_and_limits": "Hard nonporous surfaces; 3-minute labeled contact. Exact M8S compatibility not established; direct capture 403.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P07",
+      "title": "L.M.X.4 US label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f0e7c92f-8b0b-4045-b659-af9f6e81260f",
+      "accessed": "2026-10-14",
+      "class": "primary drug label",
+      "supports_and_limits": "4% lidocaine; revised December 2025. OTC minor-cut/burn pain/itch indication, not procedural approval. Avoid near eyes/large raw areas; no whole-face dose inferred.",
+      "preservation": {
+        "file": "lmx4_label.pdf",
+        "sha256": "0c34de7b447cd84bf1362bf5b95dd5540531d702ecf61aa1a17010754a1e4437",
+        "bytes": 286984
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P08",
+      "title": "FDA topical analgesic warning 2024",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-consumers-avoid-certain-topical-pain-relief-products-due-potential-dangerous-health",
+      "accessed": "2026-10-14",
+      "class": "primary regulatory",
+      "supports_and_limits": "Absorption risk with inappropriate products, area, duration and disrupted skin. Not a universal prescription concentration cap.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P09",
+      "title": "SkinPen Elite patient label 2024",
+      "url": "../skinpen-elite-us-patient-label-2024.pdf",
+      "accessed": "2026-10-14",
+      "class": "local primary-label archive",
+      "supports_and_limits": "System-specific recovery/activity/UV instructions; not automatically an M8S label.",
+      "preservation": {
+        "file": "../skinpen-elite-us-patient-label-2024.pdf",
+        "sha256": "ce093d24fce6da8fb0205d90cfccc976942c2917a7d071eff2799fedf0e256f4",
+        "bytes": 181331
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P10a",
+      "title": "DMC SupraGel specification",
+      "url": "https://www.dmcmedical.net/supragel-2/",
+      "accessed": "2026-10-14",
+      "class": "official product",
+      "supports_and_limits": "Sterile wound hydrogel with CMC, propylene glycol, complex carbohydrates and water. No M8S compatibility established.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P10b",
+      "title": "Zemits SupraGel offer",
+      "url": "https://zemits.us/products/supragel",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "Public product JSON $9.99 available. Product volume, exact DMC identity and M8S compatibility not verified.",
+      "preservation": {
+        "file": "supragel_offers.json",
+        "sha256": "3c85868ebbc31ec243b0c24b6211e2bf91cca8e8ad4059693ce326593ca11686",
+        "bytes": 3349
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P12",
+      "title": "AAD How to fade dark spots in darker skin tones",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots?pp=1",
+      "accessed": "2026-10-14",
+      "class": "professional society guidance",
+      "supports_and_limits": "Cause control, gentle care and iron-oxide tinted SPF30+ photoprotection; context is darker skin tones. User phototype unknown. No M8S protocol.",
+      "preservation": {
+        "file": "aad-pih.html",
+        "sha256": "a474ca831aa02f7a5542df08f1303c09323fd983854741e679535cfd0e07f517",
+        "bytes": 154850
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P13",
+      "title": "Dr Pen Official M8S offer",
+      "url": "https://drpenofficial.com/products/dr-pen-m8s-microneedling-pen",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "Public product data $169 available. Included-tip descriptions conflict; seller authorization unconfirmed.",
+      "preservation": {
+        "file": "m8s_offers.json",
+        "sha256": "7854e61af0a7ea827308b5982c7f8909c0a38c671ac0d206d7e3a82317b2066c",
+        "bytes": 14587
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P14",
+      "title": "Dr Pen Direct M8S offer",
+      "url": "https://www.drpendirect.com/products/dr-pen-ultima-m8s-microneedling-pen",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "Public product data $89.50 all plug variants available; indexed sold-out wording conflict. Checkout and authorization unresolved.",
+      "preservation": {
+        "file": "m8s_direct_offers.json",
+        "sha256": "87c46eda63af5cb485d6c99c236e5174e0c45a683011f946baa9e5bf567aa47f",
+        "bytes": 9360
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P15",
+      "title": "M8S/A11/A8S/A9 cartridge offer",
+      "url": "https://drpenofficial.com/products/dr-pen-m8s-a11-a8s-a9-replacement-cartridges",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "18-pin/10pcs $49.90; 20 $89.90; 30 $124.90; 50 $189.90. Shared-family claim conflicts with M8S-only manual wording; confirm revision/sterile lot.",
+      "preservation": {
+        "file": "m8s_tip_offers.json",
+        "sha256": "8ab6e0c74e91efd7834a65a04aef3485b59ece1ddd4b08942326456ae17684ab",
+        "bytes": 19179
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P16",
+      "title": "Medline nitrile exam gloves medium 100",
+      "url": "https://ab1supply.com/products/medline-nitrile-exam-gloves-powder-free-medium-100-bx-miimg6112",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "Live data $16.25 available versus indexed $16.75. Nonsterile exam gloves, not sterile gloves.",
+      "preservation": {
+        "file": "gloves_medline_offers.json",
+        "sha256": "167502ffa6744e817b8e59ee5f30767bad038615a401658e0b64663bb1d8af2f",
+        "bytes": 2427
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P17",
+      "title": "McKesson 16-42442 sterile gauze",
+      "url": "https://medexsupply.com/gauze-sponge-mckesson-4-x-4-inch-12-ply-sterile-16-42442-2-per-pack/",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "4x4 inch,12-ply,2/pack; box/case range $13.95\u2013198.95. Quantity ambiguity prevents uniform per-piece pricing.",
+      "preservation": {
+        "file": "gauze_medex.html",
+        "sha256": "ffc39457b94ab3f8aae4ad5ee930bc794ced017f617a5bfc77b5a05646888f2a",
+        "bytes": 434206
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P18",
+      "title": "Dynarex sterile alcohol prep pads",
+      "url": "https://www.binsons.com/product/alcohol-prep-pad",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "70% isopropyl, $6.64 listed box; confirm box count. Conditional skin-prep lead, not a full-face protocol.",
+      "preservation": {
+        "file": "alcohol_binsons.html",
+        "sha256": "5dedf79eeba673f5fd339bdd6be68ffca3df589adb26b8cfc838596aa2a79b05",
+        "bytes": 89600
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P19",
+      "title": "PDI alcohol prep pads",
+      "url": "https://pdihc.com/products/interventional-care/pdi-alcohol-prep-pads/",
+      "accessed": "2026-10-14",
+      "class": "official product",
+      "supports_and_limits": "Sterile 70%v/v isopropyl skin-prep specification; not aftercare or needle sterilization.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P20",
+      "title": "PDI AF3 160 wipes Medex",
+      "url": "https://medexsupply.com/pdi-sani-cloth-af3-alcohol-free-6-x-6-75-wipes-160-wipes-can/",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "Buying lead for work surfaces; no confirmed price or pen compatibility.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P21",
+      "title": "Sterile 15x26 utility drape",
+      "url": "https://medexsupply.com/15x26-sterile-utility-drape/",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "Henry Schein5701684,50/case $96.95 snapshot; optional if clinical protocol requires.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P22",
+      "title": "Post Medical 1qt sharps container",
+      "url": "https://postmedical.com/product/1-qt-sharps-container/",
+      "accessed": "2026-10-14",
+      "class": "official supplier offer",
+      "supports_and_limits": "Price range $9\u2013126.60 across lids/quantities; select option, opening and clinical waste pathway.",
+      "preservation": {
+        "file": "sharps_post.html",
+        "sha256": "8ebb797d605df041523701a53328c4f7e7df2400ab206692c63c6ee809f7b2b4",
+        "bytes": 703191
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P23",
+      "title": "M8S illustrated pen protective sleeve",
+      "url": "https://drpen.com.au/collections/accessories/products/microneedling-pen-protective-sleeve",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "200-piece AU listing, no verified USD price. Exact fit, contamination-control role and US shipping unresolved.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P24",
+      "title": "A20-only sleeve",
+      "url": "https://drpenstore.com/products/dr-pen-a20-microneedling-pen-protective-sleeve-10pcs",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "10pcs $14.95; explicitly A20, not assumed M8S-compatible.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P25",
+      "title": "LMX4 Pearson Dental listing",
+      "url": "https://www.pearsondental.com/catalog/product.asp?catid=16268&majcatid=4995&pid=42306&subcatid=64302",
+      "accessed": "2026-10-14",
+      "class": "seller lead",
+      "supports_and_limits": "Search-indexed 30g listing; live web access failed. No stock/price verification or procedural dose.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P26",
+      "title": "Vanicream cleanser Target",
+      "url": "https://www.target.com/p/-/A-17425434",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "8fl oz $9.99 snapshot; intact-skin cleansing, not sterile procedural glide.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P27",
+      "title": "Vanicream cleanser brand",
+      "url": "https://www.vanicream.com/product/vanicream-facial-cleanser",
+      "accessed": "2026-10-14",
+      "class": "official product",
+      "supports_and_limits": "Gentle cleanser formulation/directions; no immediate channel-use role.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P28",
+      "title": "Vanicream daily moisturizer Target",
+      "url": "https://www.target.com/p/-/A-80038093",
+      "accessed": "2026-10-14",
+      "class": "seller offer",
+      "supports_and_limits": "3fl oz $13.99 snapshot. Nonsterile ordinary cosmetic, later use when permitted.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P29",
+      "title": "Vanicream daily moisturizer brand",
+      "url": "https://www.vanicream.com/product/vanicream-daily-facial-moisturizer",
+      "accessed": "2026-10-14",
+      "class": "official product",
+      "supports_and_limits": "Intact-skin moisturizer context; not sterile early wound product.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P30",
+      "title": "Anthelios mineral tinted sunscreen official shop",
+      "url": "https://www.laroche-posay.us/our-products/sunscreen/tinted-sunscreen/anthelios-mineral-tinted-sunscreen-for-face-with-spf-antheliosmineraltintedsunscreen.html",
+      "accessed": "2026-10-14",
+      "class": "official product",
+      "supports_and_limits": "Current title SPF40\u201350; shade-specific labeling, price at checkout. No quantitative visible-light performance equivalence to a trial inferred.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P31",
+      "title": "McKesson 37-6240 saline irrigation",
+      "url": "https://medexsupply.com/irrigation-solution-sodium-chloride-0-9-solution-bottle/",
+      "accessed": "2026-10-14",
+      "class": "seller offer reused from clinician pass",
+      "supports_and_limits": "100mL sterile0.9% irrigation $1.95 snapshot; verify lot/expiry and historical recall in doc11. Not optimal glide established.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P32",
+      "title": "The Ordinary azelaic10%",
+      "url": "https://theordinary.com/en-us/azelaic-acid-suspension-10-exfoliator-100407.html",
+      "accessed": "2026-10-14",
+      "class": "official product reused",
+      "supports_and_limits": "Cosmetic intact-skin option; not equivalent to20% clinical-study formulation or a channel-use product.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P33",
+      "title": "FDA DP4 K221070",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221070.pdf",
+      "accessed": "2026-10-14",
+      "class": "primary regulatory consulted",
+      "supports_and_limits": "3sessions4weeks apart; DP4 gear4=120Hz only. Not used to map M8S gears; direct download404, no local copy.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P34",
+      "title": "Candela Exceed guidance",
+      "url": "https://candelamedical.com/resources/aesthetic-blogs/how-to-perform-an-exceed-medical-microneedling-treatment/",
+      "accessed": "2026-10-14",
+      "class": "official device guidance reused",
+      "supports_and_limits": "Exact-system treatment protocol, not M8S transferable settings.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P35",
+      "title": "FDA A20 K230420",
+      "url": "../fda-k230420-dr-pen-microneedling-system.pdf",
+      "accessed": "2026-10-14",
+      "class": "local primary regulatory archive",
+      "supports_and_limits": "Cleared14-pin single-speed configuration; retail6-speed discrepancy remains.",
+      "preservation": {
+        "file": "../fda-k230420-dr-pen-microneedling-system.pdf",
+        "sha256": "4e44cff5045d718157d8722041eb1cc18f2554f55b0a95a3210aed6496db89d8",
+        "bytes": 3267854
+      },
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    },
+    {
+      "id": "P36",
+      "title": "Dr Pen M8/A6S cartridge update",
+      "url": "https://drpen.com/dr-pen-m8-a6s-cartridge-update-important-product-notice",
+      "accessed": "2026-10-14",
+      "class": "manufacturer notice reused",
+      "supports_and_limits": "Revision/packaging notice, not independent performance validation.",
+      "preservation": null,
+      "used_in": [
+        "doc14",
+        "doc15"
+      ]
+    }
+  ],
+  "public_product_records": [
+    {
+      "capture": "m8s_offers.json",
+      "title": "Dr. Pen M8S Microneedling Pen",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_minor_units": 16900,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture": "m8s_direct_offers.json",
+      "title": "Dr. pen Ultima M8S Microneedling Pen",
+      "variants": [
+        {
+          "title": "US PLUG",
+          "price_minor_units": 8950,
+          "available": true
+        },
+        {
+          "title": "UK PLUG",
+          "price_minor_units": 8950,
+          "available": true
+        },
+        {
+          "title": "AU PLUG",
+          "price_minor_units": 8950,
+          "available": true
+        },
+        {
+          "title": "EU PLUG",
+          "price_minor_units": 8950,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture": "m8s_tip_offers.json",
+      "title": "Dr. Pen M8S/A11/A8S/A9 Replacement Cartridges",
+      "variants": [
+        {
+          "title": "12pins / 10pcs",
+          "price_minor_units": 4990,
+          "available": true
+        },
+        {
+          "title": "12pins / 20pcs",
+          "price_minor_units": 8990,
+          "available": true
+        },
+        {
+          "title": "12pins / 30pcs",
+          "price_minor_units": 12490,
+          "available": true
+        },
+        {
+          "title": "12pins / 50pcs",
+          "price_minor_units": 18990,
+          "available": true
+        },
+        {
+          "title": "18pins / 10pcs",
+          "price_minor_units": 4990,
+          "available": true
+        },
+        {
+          "title": "18pins / 20pcs",
+          "price_minor_units": 8990,
+          "available": true
+        },
+        {
+          "title": "18pins / 30pcs",
+          "price_minor_units": 12490,
+          "available": true
+        },
+        {
+          "title": "18pins / 50pcs",
+          "price_minor_units": 18990,
+          "available": true
+        },
+        {
+          "title": "36pins / 10pcs",
+          "price_minor_units": 4990,
+          "available": true
+        },
+        {
+          "title": "36pins / 20pcs",
+          "price_minor_units": 8990,
+          "available": true
+        },
+        {
+          "title": "36pins / 30pcs",
+          "price_minor_units": 12490,
+          "available": true
+        },
+        {
+          "title": "36pins / 50pcs",
+          "price_minor_units": 18990,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 10pcs",
+          "price_minor_units": 4990,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 20pcs",
+          "price_minor_units": 8990,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 30pcs",
+          "price_minor_units": 12490,
+          "available": true
+        },
+        {
+          "title": "Round Nano / 50pcs",
+          "price_minor_units": 18990,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture": "gloves_medline_offers.json",
+      "title": "Medline Nitrile Exam Gloves, Powder Free, Medium, 100/BX",
+      "variants": [
+        {
+          "title": "BX (Box of 100)",
+          "price_minor_units": 1625,
+          "available": true
+        }
+      ]
+    },
+    {
+      "capture": "supragel_offers.json",
+      "title": "SUPRAGEL",
+      "variants": [
+        {
+          "title": "Default Title",
+          "price_minor_units": 999,
+          "available": true
+        }
+      ]
+    }
+  ]
+}

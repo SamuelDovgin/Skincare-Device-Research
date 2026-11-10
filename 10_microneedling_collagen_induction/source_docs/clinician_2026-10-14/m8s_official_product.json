@@ -1,0 +1,464 @@
+{
+  "id": 8965006459108,
+  "title": "Dr. Pen M8S Microneedling Pen",
+  "handle": "dr-pen-m8s-microneedling-pen",
+  "description": "<p>Upgrade your skincare routine with the advanced Dr. Pen M8S. Engineered with an upgraded motor and a clear digital LED display, this user-friendly beauty device offers precision and control for a smooth and radiant complexion from the comfort of your home. Includes 12 replacement cartridges (18-pin) for convenient use.</p>",
+  "published_at": "2026-03-13T03:49:00-03:00",
+  "created_at": "2026-03-13T03:48:59-03:00",
+  "vendor": "Drpen_OfficialGlobal",
+  "type": "",
+  "tags": [
+    "M8S",
+    "M8S12",
+    "USA stock"
+  ],
+  "price": 16900,
+  "price_min": 16900,
+  "price_max": 16900,
+  "available": true,
+  "price_varies": false,
+  "compare_at_price": 21900,
+  "compare_at_price_min": 21900,
+  "compare_at_price_max": 21900,
+  "compare_at_price_varies": false,
+  "variants": [
+    {
+      "id": 48270395179236,
+      "title": "Default Title",
+      "option1": "Default Title",
+      "option2": null,
+      "option3": null,
+      "sku": "260400M8S",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": null,
+      "available": true,
+      "name": "Dr. Pen M8S Microneedling Pen",
+      "public_title": null,
+      "options": [
+        "Default Title"
+      ],
+      "price": 16900,
+      "weight": 0,
+      "compare_at_price": 21900,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/9.jpg?v=1773385178",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/A9.jpg?v=1781776567",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_6c2fb8d0-1ce1-41fc-9285-6fc8ccd3bcf4.jpg?v=1780983880",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_2eabe710-2cd5-406a-9fd7-33a5e19e201c.jpg?v=1785227057",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/18_ae94941a-6415-43df-8732-989f4573919c.jpg?v=1785227209",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_9ab1af81-07da-40e7-ac0c-0018e325804c.jpg?v=1785227056",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_f1858f82-7b65-4e57-afd1-ca0c669e1dd0.jpg?v=1785227057",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-4_3c6ca458-8343-4e07-bc8f-4ff31afef666.jpg?v=1785227055",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_91a8da76-9908-4158-ac32-bb35275905d2.jpg?v=1780983880",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_0ca81a78-134d-421a-a8d9-213b8514bc6d.jpg?v=1780901877",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600.jpg?v=1780983880",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_4b98d83e-dd0f-4b0f-88ed-895640ff4675.jpg?v=1785227145",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-3_f2d7eff1-10bf-44c0-bd5b-939b010eb0b8.jpg?v=1785227056",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-2_95f34efb-fcf6-4a62-8650-465cc45df712.jpg?v=1785227057",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/2_21a8fe5d-73d8-425d-9420-a4f74612b7e6.jpg?v=1773373678",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/8_c225cd4f-d17f-48ef-a293-376d7fc858d6.jpg?v=1773373678",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/6_429897e7-6323-4ea4-b5d0-23672be1852c.jpg?v=1773373677",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/4_e21903de-0856-4c7b-aebc-5b29f7def68d.jpg?v=1773373678",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/5.jpg?v=1773373677",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/3_fd4b0cbf-3ca4-40b8-991c-859ef97905b6.jpg?v=1773373678",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/7.jpg?v=1773373677",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/36.jpg?v=1773385178",
+    "//cdn.shopify.com/s/files/1/0799/2285/6164/files/9_ff4f4dff-a0e6-4a2b-8ef8-263781d4f109.jpg?v=1780901980"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0799/2285/6164/files/9.jpg?v=1773385178",
+  "options": [
+    {
+      "name": "Title",
+      "position": 1,
+      "values": [
+        "Default Title"
+      ]
+    }
+  ],
+  "url": "/products/dr-pen-m8s-microneedling-pen",
+  "media": [
+    {
+      "alt": "Genuine Dr. Pen M8S with official authenticity verification label for safety.",
+      "id": 69026531934436,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/9.jpg?v=1773385178"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/9.jpg?v=1773385178",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70555226112228,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/A9.jpg?v=1781776567"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/A9.jpg?v=1781776567",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 70393860358372,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_6c2fb8d0-1ce1-41fc-9285-6fc8ccd3bcf4.jpg?v=1780983880"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_6c2fb8d0-1ce1-41fc-9285-6fc8ccd3bcf4.jpg?v=1780983880",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71458818621668,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_2eabe710-2cd5-406a-9fd7-33a5e19e201c.jpg?v=1785227057"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_2eabe710-2cd5-406a-9fd7-33a5e19e201c.jpg?v=1785227057",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71458860105956,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/18_ae94941a-6415-43df-8732-989f4573919c.jpg?v=1785227209"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/18_ae94941a-6415-43df-8732-989f4573919c.jpg?v=1785227209",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 71458818359524,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_9ab1af81-07da-40e7-ac0c-0018e325804c.jpg?v=1785227056"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_9ab1af81-07da-40e7-ac0c-0018e325804c.jpg?v=1785227056",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71458818425060,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_f1858f82-7b65-4e57-afd1-ca0c669e1dd0.jpg?v=1785227057"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_f1858f82-7b65-4e57-afd1-ca0c669e1dd0.jpg?v=1785227057",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71458817179876,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-4_3c6ca458-8343-4e07-bc8f-4ff31afef666.jpg?v=1785227055"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-4_3c6ca458-8343-4e07-bc8f-4ff31afef666.jpg?v=1785227055",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 70393860325604,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_91a8da76-9908-4158-ac32-bb35275905d2.jpg?v=1780983880"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600_91a8da76-9908-4158-ac32-bb35275905d2.jpg?v=1780983880",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 70375524368612,
+      "position": 10,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_0ca81a78-134d-421a-a8d9-213b8514bc6d.jpg?v=1780901877"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_0ca81a78-134d-421a-a8d9-213b8514bc6d.jpg?v=1780901877",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70393860292836,
+      "position": 11,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600.jpg?v=1780983880"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600.jpg?v=1780983880",
+      "width": 1600
+    },
+    {
+      "alt": null,
+      "id": 71458844803300,
+      "position": 12,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_4b98d83e-dd0f-4b0f-88ed-895640ff4675.jpg?v=1785227145"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1000-4_4b98d83e-dd0f-4b0f-88ed-895640ff4675.jpg?v=1785227145",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 71458817442020,
+      "position": 13,
+      "preview_image": {
+        "aspect_ratio": 1.617,
+        "height": 600,
+        "width": 970,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-3_f2d7eff1-10bf-44c0-bd5b-939b010eb0b8.jpg?v=1785227056"
+      },
+      "aspect_ratio": 1.617,
+      "height": 600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/970-600-3_f2d7eff1-10bf-44c0-bd5b-939b010eb0b8.jpg?v=1785227056",
+      "width": 970
+    },
+    {
+      "alt": null,
+      "id": 71458818326756,
+      "position": 14,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-2_95f34efb-fcf6-4a62-8650-465cc45df712.jpg?v=1785227057"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/1600-2_95f34efb-fcf6-4a62-8650-465cc45df712.jpg?v=1785227057",
+      "width": 1600
+    },
+    {
+      "alt": "Dr. Pen M8S Professional Microneedling Pen with digital display and anti-backflow design.",
+      "id": 69026531999972,
+      "position": 15,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/2_21a8fe5d-73d8-425d-9420-a4f74612b7e6.jpg?v=1773373678"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/2_21a8fe5d-73d8-425d-9420-a4f74612b7e6.jpg?v=1773373678",
+      "width": 1000
+    },
+    {
+      "alt": "Dr. Pen M8S microneedling treatment for hair growth and scalp rejuvenation.",
+      "id": 69026531967204,
+      "position": 16,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/8_c225cd4f-d17f-48ef-a293-376d7fc858d6.jpg?v=1773373678"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/8_c225cd4f-d17f-48ef-a293-376d7fc858d6.jpg?v=1773373678",
+      "width": 1000
+    },
+    {
+      "alt": "Genuine Dr. Pen M8S with official authenticity verification label for safety.",
+      "id": 69026531705060,
+      "position": 17,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/6_429897e7-6323-4ea4-b5d0-23672be1852c.jpg?v=1773373677"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/6_429897e7-6323-4ea4-b5d0-23672be1852c.jpg?v=1773373677",
+      "width": 1000
+    },
+    {
+      "alt": "Dr. Pen M8S Professional Microneedling Pen with digital display and anti-backflow design.",
+      "id": 69026531901668,
+      "position": 18,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/4_e21903de-0856-4c7b-aebc-5b29f7def68d.jpg?v=1773373678"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/4_e21903de-0856-4c7b-aebc-5b29f7def68d.jpg?v=1773373678",
+      "width": 1000
+    },
+    {
+      "alt": "Dr. Pen M8S Professional Microneedling Pen with digital display and anti-backflow design.",
+      "id": 69026531770596,
+      "position": 19,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/5.jpg?v=1773373677"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/5.jpg?v=1773373677",
+      "width": 1000
+    },
+    {
+      "alt": "Dr. Pen M8S Professional Microneedling Pen with digital display and anti-backflow design.",
+      "id": 69026531868900,
+      "position": 20,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/3_fd4b0cbf-3ca4-40b8-991c-859ef97905b6.jpg?v=1773373678"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/3_fd4b0cbf-3ca4-40b8-991c-859ef97905b6.jpg?v=1773373678",
+      "width": 1000
+    },
+    {
+      "alt": "Official Dr. Pen M8S replacement needle cartridges with protective membrane.",
+      "id": 69026531737828,
+      "position": 21,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/7.jpg?v=1773373677"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/7.jpg?v=1773373677",
+      "width": 1000
+    },
+    {
+      "alt": "Dr. Pen M8S Professional Microneedling Pen with digital display and anti-backflow design.",
+      "id": 69028256809188,
+      "position": 22,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/36.jpg?v=1773385178"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/36.jpg?v=1773385178",
+      "width": 1000
+    },
+    {
+      "alt": null,
+      "id": 70375528235236,
+      "position": 23,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1000,
+        "width": 1000,
+        "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/9_ff4f4dff-a0e6-4a2b-8ef8-263781d4f109.jpg?v=1780901980"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1000,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0799/2285/6164/files/9_ff4f4dff-a0e6-4a2b-8ef8-263781d4f109.jpg?v=1780901980",
+      "width": 1000
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

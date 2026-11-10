@@ -1,0 +1,447 @@
+DR. PEN ALL-MODEL / GENERATION ATLAS — 2026-10-14 America/Chicago
+Scope: 43 model/name records; current pages, supplier-listed legacy families, related platforms/kit and document-only identities. Not a complete verified launch ledger. No orders, quotes, form submissions or vendor messages.
+Used in: document16; cross-links from8,14,15; topic/root navigation.
+Source hierarchy: commercial brand/factory/supplier pages establish naming/specification claims, not independent safety or clinical outcomes. Historical certificates identify names but do not establish clinical clearance or full device authenticity.
+
+[DP01] Dr pen – Expert Skin Refinement at Home
+URL: https://drpen.com/products/dr-pen
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 01-dr-pen.html; sha256 0f4f7a01c77a08de22ad1ebfce22fdd220fa05500a6eba95535b21f6bdd33290; 82833 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP02] Bio Pen - Dr Pen
+URL: https://drpen.com/products/bio-pen
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 02-bio-pen.html; sha256 9f3c0a32f41b5679229306177071c85709b0f45dc256ef9ffe7be164a483735c; 73215 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP03] Hydra Pen - Dr Pen
+URL: https://drpen.com/products/hydra-pen
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 03-hydra-pen.html; sha256 37779957ef63d090f2ace2ee99b5eb5f81a2de025ec6f2daaf5bd49dea7d188e; 72160 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP04] Dr. Pen M8 & A6S Cartridge Update – Important Product Notice - Dr Pen
+URL: https://drpen.com/dr-pen-m8-a6s-cartridge-update-important-product-notice
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: May22page / May15signature2026: M8 metal-to-silicone spring change; M8/A6S pouch-to-blister change. Independent backflow/performance validation absent.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 04-dr-pen-m8-a6s-cartridge-update-important-product-notice.html; sha256 12ac1c5ef0fb1f251b8840f7f6fb43402f696d0dd1bf3464713c7523fef0a1a9; 77742 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP05] Dr. Pen M8 Counterfeit Alert & Authentication Guide
+URL: https://drpen.com/dr-pen-m8-counterfeit-authentication-guide
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: M8 counterfeit/authentication guide; visual/code checks do not authenticate all sellers or every tip lot.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 05-dr-pen-m8-counterfeit-authentication-guide.html; sha256 ffa2b1332b4cdf80364f61f6613a66cb4a22fce3c3e3c2b56a521208a2575807; 82846 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP06] Verify – Dr Pen
+URL: https://drpen.com/verify.php
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Public verification pathway inspected; no serial submitted.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 06-verify.php.html; sha256 fe4cc83589fb681fd7552b6c021c0123c305c6f8a7da4b1b5fb3c13a46a58f23; 54842 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP07] Dr.pen, microneedle derma roller, needle cartridge,Derma Pen,PMU Machine,Hydra Needle,Derma Roller,Derma Stamp  Guangzhou Ekai Electronic Technology Co.,Ltd.
+URL: https://www.drpenauthentic.com/
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Legacy EKAI drpenauthentic site: M7/M5/A1/A9 categories and matching historical company address; no complete model chronology.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 07-www.drpenauthentic.com.html; sha256 0eef381b6da36a57e45667bf152dee5a9e01e702ea7b7ef2d44309e78b897a6a; 90021 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP08] Download Technical Files & Product Guides | Byall
+URL: https://byall.com/download
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Download portal requests business details; no form submitted or gated brochure accessed.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 08-download.html; sha256 17253e5791d8c63cab3aec13941c525b0012b5689991dcd4f451435e4ab65294; 111850 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP09] Dr Pen® Microneedling Pen for Professional Use | Byall
+URL: https://byall.com/dr-pen
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 09-dr-pen.html; sha256 eb2f068406d4cfe17e83e1ba5fede0333263fdffb20857cd913a1bd215147df0; 134021 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP10] Bio Series | Professional Microneedling Pens
+URL: https://byall.com/microneedling-pen/bio-series
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 10-bio-series.html; sha256 6f788449ed8164743d720b78223fd1fad0194a753009d20bb8b96ec86e1f8c92; 126223 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP11] Hydra Series | Microneedling Pens for Serum Use
+URL: https://byall.com/microneedling-pen/hydra-series
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 11-hydra-series.html; sha256 5e98865d0c97b9b4dbf444c651ae9e3949c07cd7ec6b5f9a711c825a7a09161f; 127232 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP12] Ekai: Microneedling Pen Brand for Global Distributors
+URL: https://gzekai.com/
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 12-gzekai.com.html; sha256 62e5f87f10733391f76870ab2c95feac5b5029711a2feb826c7d8d27b639ec6a; 130797 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP13] Microneedling Pen Manufacturer | Dr Pen Supplier | Byall
+URL: https://byall.com/
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 13-byall.com.html; sha256 74fefafd966fb0a5ea0b0906aa4e0267037db1dfe835ab43639675c11a66b45b; 170086 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP14] 2026 Dr.pen - Guangdong Byall Medical Technology Co., Ltd. - page 1.
+URL: https://byallmedical.en.made-in-china.com/product-group/YMvTfZIjAlty/Dr-pen-catalog-1.html
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A1: Exact wired/cordless variant and manual need confirmation. A7: Separate model entry; exact instructions and cartridge family must be obtained. M5: Separate current supplier category; launch date and current IFU unverified. M7: Distinct catalog name from M7S; no inferred equivalence. N2: Current supplier category; exact-model IFU, cartridge and revision unresolved. X5: Current supplier category; exact-model IFU, cartridge and revision unresolved. E30: Current supplier category; exact-model IFU, cartridge and revision unresolved.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 14-Dr-pen-catalog-1.html.html; sha256 366669eac2af67825381c69a666eeabbcaae51022591c4e9751937ef3ab49b90; 207749 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP15] A6 - Dr Pen
+URL: https://drpen.com/products/dr-pen/a6
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A6: 5 displayed speeds, dual-battery wireless design; nominal hardware range 0–2.5 mm.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 15-a6.html; sha256 111f93ab30027c7773ea0d0b36ac39722f956cb10da5b49aea15563461df1522; 84036 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP16] A6S - Dr Pen
+URL: https://drpen.com/products/dr-pen/a6s
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A6S: 6 displayed speeds, dual batteries, 16-pin reference and 3-slot lock; May 2026 packaging update.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 16-a6s.html; sha256 b9748c61c0b54516a0287034fe2290c5d1d39303d684baa10a392eaa3464d805; 84248 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP17] A8S - Dr Pen
+URL: https://drpen.com/products/dr-pen/a8s
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A8S: 6 displayed speeds, dual modes and marketed 2D needle-movement design.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 17-a8s.html; sha256 5f5205dbbc281bc832eaea5734df078fbdd111b8fe18d9c7d5156b712949f697; 84158 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP18] A9 - Dr Pen
+URL: https://drpen.com/products/dr-pen/a9-2
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A9: 6 speeds, wired/wireless; MDL wording requires country/license verification.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 18-a9-2.html; sha256 70234c73e21ddf219e498af2e74f7ea5e6f4e7e5e54014ba60f6518893a75e08; 83750 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP19] A10 - Dr Pen
+URL: https://drpen.com/products/dr-pen/a10
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A10: 5 speeds, wireless operation and Type-C charging.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 19-a10.html; sha256 090fbcc07d409581e1a4650f6640c163f4ae7cbce5d3ed27124230f97d4e2d43; 84168 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP20] A11 - Dr Pen
+URL: https://drpen.com/products/dr-pen/a11
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: A11: 6 speeds, touchscreen and control base; MDL wording not treated as US clearance.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 20-a11.html; sha256 77457e201d18e2eeee483c242e18351980024b1c9dafed40522b3a050b61af35; 85374 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP21] A20 - Dr Pen
+URL: https://drpen.com/products/dr-pen/a20
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 21-a20.html; sha256 fea23622c401b048422d142a74109804d9690bd1ecf3beba9b41c1a40a71f7bf; 85832 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP22] M7S - Dr Pen
+URL: https://drpen.com/products/dr-pen/m7s-2
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: M7S: 6 displayed speeds, dual modes, Type-C and battery-status display.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 22-m7s-2.html; sha256 ee5fada98e5fc4a9a9113d646f4cddb46a996eb4f1bd402824d83f29d9205059; 84172 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP23] M8 - Dr Pen
+URL: https://drpen.com/products/dr-pen/m8
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: M8: 6 speeds, wired/wireless and 3-lock design; May 2026 cartridge spring/packaging update.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 23-m8.html; sha256 e9f571850af663ea1f658a7021f0f8a58f0fc4f0b59d9e7294ccb05be146bd70; 84013 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP24] M8S - Dr Pen
+URL: https://drpen.com/products/dr-pen/m8s-2
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: M8S: 6 speeds; 18-pin design, 3-slot lock and marketed anti-backflow; separate from M8.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 24-m8s-2.html; sha256 adc75dfa64236549b07495deda89062300a76208c82e48ffeaf460c30757f10a; 84263 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP25] M9 - Dr Pen
+URL: https://drpen.com/products/dr-pen/m9
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: M9: Chip-recognized tips and electronic depth adjustment; 6 gears. Loaded gear rates unknown.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 25-m9.html; sha256 5eb4891697eb902504ca47ada1fdbe8c3b2f2f638d2ad1d7f331fbfe9b79e2f0; 90075 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP26] MC9 - Dr Pen
+URL: https://drpen.com/products/dr-pen/mc9
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: MC9: Sensing-holder pause/resume and backflow design; MDL claim not independently cross-checked.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 26-mc9.html; sha256 55c64fab2756785716175928004b5012da0caee4fdced3a6c1d123aa7b11f3cc; 82546 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP27] h6 - Dr Pen
+URL: https://drpen.com/products/dr-pen/h6
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: H6: 6 speeds, controlled-flow and light integration; cross-listed in main Dr. Pen catalog.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 27-h6.html; sha256 1c12efa0e714671719fd4d9150bb902788d5ba6a65739c4e49ed3d07d969fc4e; 87927 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP28] Q1S - Dr Pen
+URL: https://drpen.com/products/dr-pen/q1s
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Q1S: Microcurrent/electroporation and LED integration marketed; separate combination system.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 28-q1s.html; sha256 ef83fef3705b2f91711140c0468c6b32db65601b7f70ff7fa8d7505100341656; 84158 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP29] Dr.pen M8 Max Microneedling Pen
+URL: https://byall.com/dr-pen/m8-max
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: M8 Max: 6 speeds, rotary 0–2.5 mm hardware range, chip recognition, sensing stand and preset timers.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 29-m8-max.html; sha256 9b680aabcab17ff0d744de21d6a4f824d733f060af613bb229649b1078a08356; 105482 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP30] Dr pen MIS20 Microneedling Kit | Byall
+URL: https://byall.com/dr-pen/mis20
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: MIS20 / MIS-20: 20-pin, 0.25 mm micro-infusion stamp kit; bundled formulations and exposure require their own assessment.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 30-mis20.html; sha256 6d3f69ca31931dd1c8375251ef703f972abe11e8871bd451042b4a604d7bb93a; 169956 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP31] Hydra Pen H2 | Microneedling Pen for Serum Use
+URL: https://byall.com/microneedling-pen/hydra-series/h2
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: H2: 4 speeds, 3 mL reservoir; fixed-length cartridge options in factory table.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 31-h2.html; sha256 55cfb30808575a8721e42b1dffc76c8209e4cc7e04d3ab6dc960cf06b6721302; 172802 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP32] Hydra Pen H3 | Hydrating-Style Microneedling Pen
+URL: https://byall.com/microneedling-pen/hydra-series/h3
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: H3: 6 speeds, 3 mL reservoir, 3 flow levels and 0–1 mm hardware range.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 32-h3.html; sha256 84fd0f625fb6d784ab21afb8799685dd1fd149ced52148e628b9ae2147bee8f5; 176819 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP33] Hydra Pen H5 | Microneedling Pen for Even Serum Use
+URL: https://byall.com/microneedling-pen/hydra-series/h5
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: H5: 6 speeds, 3 mL reservoir and EMS/flow controls; factory table contains an HS spelling.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 33-h5.html; sha256 19c91ee1f1af6b9fead6e660e907f5fd8472884eece29afaf33cb6190cefafce; 170498 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP34] Bio Pen Q2 | Compact Microneedling Cosmetic Pen
+URL: https://byall.com/microneedling-pen/bio-series/q2
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Q2: Factory table: 5 speeds, 9/14/25-pin tips, EMS and red/blue LEDs.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 34-q2.html; sha256 8192960b7d482e8436c788c211bad44816072129065d707ce64992c018c32e95; 172483 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP35] Bio Pen T6 | Advanced Cosmetic Microneedling Pen
+URL: https://byall.com/microneedling-pen/bio-series/t6
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 35-t6.html; sha256 075bcc17ba778655eb6738cdf9ea7c5e4a0b44f2e422cc6d947ac670dd0db217; 172863 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP36] Bio Pen BIO4 | Cosmetic Microneedling Stamp Pen
+URL: https://byall.com/microneedling-pen/bio-series/bio4
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Catalog/support/navigation context. No independent clinical comparison; exact-model revision/stock not established.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 36-bio4.html; sha256 3407e83f385165d5ed42fac48f06d177c805c97a4c7d9f87a6b4d32a85877760; 172487 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP37] 40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf
+URL: https://cdn.lojasonlinectt.pt/usercontent/crioestetica/media/files/40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: AT18250EC300055 EMC list; Shanghai Smart applicant, Feb23,2023. A5/A8/M6/MYM ambiguous identity; no independent certificate-authenticity check.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 37-40cb8df-160322-4a4d16dedd53af88f0f886242626e0ca.pdf; sha256 f635fe88551c4be53fb7b58bbdc821ce335ef6e1e5cc98af42ba9b3fbc9f4ec9; 126263 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP38] Bio6 - Dr Pen
+URL: https://drpen.com/products/bio-pen/bio6
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Bio6: Scalp-oriented MTS/EMS and red LED; needle-length options stated on brand page.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 38-bio6.html; sha256 0812ad6c1356ca5b6fe0d6b3b01d19c8c04aa456d2d8555ca3226edba3a8b8bd; 84534 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP39] Bio4 - Dr Pen
+URL: https://drpen.com/products/bio-pen/bio4-2
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Bio4: Scalp-oriented interchangeable 120/64-pin head system; not an M8S cartridge.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 39-bio4-2.html; sha256 6d8ccdcf9549d6fe37d2a18c51c4a659d09b6a953ddfd2888fd9d26668ef7bff; 84428 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP40] T6 - Dr Pen
+URL: https://drpen.com/products/bio-pen/t6
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: T6: Photoelectric/rotating design and timing marketed; exact delivered modalities need IFU.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: 40-t6.html; sha256 b859af9ba0bace183a7282e0e9dc09fdfb6258b21d77fefac45a3ee25928c5f3; 84891 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP41] 71nC9jWShKL.pdf
+URL: https://m.media-amazon.com/images/I/71nC9jWShKL.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: 00440KES5025S LVD list; EKAI applicant, Jun11,2024. Names only, no current supply/per-model specifications/clinical authorization. Visual first-page inspection performed.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: kes-lvd-certificate-2024-model-list.pdf; sha256 89f4a9845692a99c1a61504a8a2149005e41b6c03f180f69603b066dc53514f7; 150909 bytes
+Status/recheck: 200; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP42] ff7aba0b6529d2623205b5686064195d99e418708e17ea1d3bd4b42d126de57b.pdf
+URL: https://device.report/m/ff7aba0b6529d2623205b5686064195d99e418708e17ea1d3bd4b42d126de57b.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: 70-page mirrored2024brochure web reference consulted; direct download blocked. No brochure-specific detailed specifications adopted.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: URL-only — no durable local copy available; direct retrieval blocked.
+Status/recheck: Web reference accessible; direct HTTP download blocked; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP43] K230420.pdf
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230420.pdf
+Accessed: 2026-10-14 America/Chicago
+Class: primary regulatory / local archive
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Previously preserved FDAK230420 exact14-pin single-speedA20 system. SummarypreparedJuly14,2023; retailsix-speedcrosswalk unresolved.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: ../fda-k230420-dr-pen-microneedling-system.pdf; sha256 4e44cff5045d718157d8722041eb1cc18f2554f55b0a95a3210aed6496db89d8; 3267854 bytes
+Status/recheck: Previously preserved primary FDA PDF reused; volatile catalog/supply claims should be rechecked before procurement.
+
+[DP44] M8S_manual.pdf?v=6543814949741044850
+URL: https://drpen.net/cdn/shop/files/M8S_manual.pdf?v=6543814949741044850
+Accessed: 2026-10-14 America/Chicago
+Class: commercial primary product or supplier / historical identification document
+Used in: doc16 inventory, family/revision, cartridge, procurement or source-access sections
+Supports / key record / finding: Previously preserved resellerM8Smanual withM8S-onlytipwording; provenance/currentUSrevision unresolved; alcoholsterilization/trashwording notadopted.
+Limits: Page presence and commercial feature claims are not clinical validation; launch date, calibration and exact-market compliance require separate evidence. Certificate-only names are not confirmed current devices.
+Local preservation: ../self_session_2026-10-14/m8s-reseller-hosted-manual.pdf; sha256 98c23b73ce8a0334304e118f369cfc5f21cc2138cbd80247e8434192ada55dfb; 6385899 bytes
+Status/recheck: Previously preserved reseller-hosted PDF reused; volatile catalog/supply claims should be rechecked before procurement.
+
+Search orientation notes: retail collections/drpen.io and Reddit comparison discussions were returned by search; no Reddit advice or retailer rpm-to-Hz conversion was adopted as specifications. Searches forA2/A4 yielded no established device identity and many irrelevant results; gaps were not filled.2023HUTLVDmirrors were search orientation; the2024KEScopy was the retained broader model-name record.
+Change note: new exactfactoryM8Maxpage supportsdistinctchip/timer/rotaryplatform. ExistingM8Srecommendation retained; no newclinicalprotocol orcoveragecalibration introduced.

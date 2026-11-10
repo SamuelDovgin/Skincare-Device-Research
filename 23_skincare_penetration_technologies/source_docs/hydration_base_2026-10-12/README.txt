@@ -1,0 +1,1 @@
+Public official HTML captures, October 12, 2026. Consult capture_manifest.json for URLs/checksums. SkinCeuticals returned 403 and is URL-only. Amazon offers are transcribed in the CSV ledger; they are not captured HTML. These snapshots may require external assets; use the rendered guide for the conclusions.

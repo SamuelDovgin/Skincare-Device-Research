@@ -1,5 +1,7 @@
 # Skincare penetration: company and device research
 
+**October 12: already own the Booster Pro?** Read [hydrating bases, slip and Amazon value buys](index.html#booster_base): ten formulas, seven directly inspected Amazon offers, simple-start routine, premium comparisons, and a source-linked Reddit owner-report supplement. [Research recovery log](source_docs/research_resource_log_2026-10-12.txt) · [Offer ledger](data/booster_hydration_offers_2026-10-12.csv).
+
 **For your routine, my overall paid pick is Medicube Booster Pro around $110 used.** Mini Plus around $77 is the simpler budget experiment; Panasonic SS85 around $350–400 used is the higher-budget dedicated vitamin-C preference. None is proven clinically superior for your actual formulas. [Read the final recommendation and decision chart](index.html#decision).
 
 ## Company directories

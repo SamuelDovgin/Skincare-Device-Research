@@ -46,11 +46,13 @@ This is why a one-session "glow" is not the collagen result. The collagen result
 
 ### 3.2 Depth is not just an efficacy knob
 
+*October 14 correction:* short nominal settings do not certify avoidance of living skin. Use the [current pigment/texture guide](index.html#doc7) for the practical recommendation.
+
 Needle depth changes both possible benefit and risk:
 
 | Approximate depth band | Likely tissue target | Plausible use | Safety interpretation |
 |---|---|---|---|
-| 0.1-0.2 mm | Stratum corneum / very superficial epidermal contact | Exfoliation, transient glow, product-spread ritual | Not a medical scar treatment; lower injury but still contamination/irritation risk |
+| 0.1-0.2 mm nominal setting | Actual penetration varies and may reach living epidermis | Cosmetic appearance marketing, not established scar remodeling | No numeric safe-home/non-medical cutoff is established; contamination and pigment risks remain |
 | 0.25-0.5 mm | Epidermal/superficial microchanneling | Cosmetic "absorption" claims, mild texture claims | FDA says medical-device status depends on penetration/design/claims; not FDA-authorized OTC for scar/wrinkle treatment |
 | Up to 1.5 mm | Dermis for scars in FDA SkinPen acne-scar study | Professional acne-scar treatment | The SkinPen De Novo evaluated up to 1.5 mm for facial acne scars [[2]](source_docs/fda-den160029-skinpen-precision-system-de-novo-summary.pdf) |
 | 1.5-2.5 mm | Deeper dermal injury depending on site | Some professional wrinkle/neck protocols and device-specific clearances | Must be device-, area-, and provider-specific; SkinPen acne-scar clearance did not evaluate >1.5 mm [[2]](source_docs/fda-den160029-skinpen-precision-system-de-novo-summary.pdf)[[8]](source_docs/fda-k202243-skinpen-neck-wrinkles.pdf) |
@@ -99,6 +101,12 @@ Marketing often treats all needles as equivalent. They are not.
 - Optimal depth and interval are not standardized across scar type, face region, Fitzpatrick type, or age.
 - Long-term repeated home microchanneling plus actives has unresolved irritation, allergy, contamination, and PIH risk.
 
+## Setterfield book integration · October14
+
+Setterfield’s third edition emphasizes epidermal/dermal communication and minimizing excessive inflammation, with fetal wound healing used as a conceptual comparison. Treat this as a mechanistic framework: it does not establish that needling recreates fetal scarless repair or that puncture count is linearly proportional to inflammation. The book’s linear-array example strengthens the lab’s arithmetic/unit check; it supplies no measured cytokine, collagen or pigment coefficient. [[9]](source_docs/setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf)
+
+Read the [full book analysis](index.html#doc13) and [claim/page map](data/setterfield_book_claim_map_2026-10-14.json) for evidence classification and implications for technique, actives and the exposure model.
+
 ## Sources
 
 1. Iriarte C, Awosika O, Rengifo-Pardo M, Ehrlich A. Review of applications of microneedling in dermatology. *Clinical, Cosmetic and Investigational Dermatology*. 2017. https://doi.org/10.2147/CCID.S142450 - review source for wound-healing cascade, topical-delivery interest, and evidence gaps.
@@ -109,3 +117,5 @@ Marketing often treats all needles as equivalent. They are not.
 6. FDA Guidance, Regulatory Considerations for Microneedling Products. [Local PDF](source_docs/fda-guidance-regulatory-considerations-microneedling-products-2020.pdf) - primary source for stratum-corneum vs living-skin boundary and device-claim examples.
 7. StackedSkincare Microneedling Face Refining Tool page, accessed 2026-07-06. https://stackedskincare.com/products/microneedling-face-refining-tool-2-0 - product-source example of 0.2 mm at-home cosmetic positioning and "not designed for" deeper treatment.
 8. FDA K202243, SkinPen Precision System neck-wrinkle 510(k). [Local PDF](source_docs/fda-k202243-skinpen-neck-wrinkles.pdf) - primary source for neck wrinkle indication, Fitzpatrick II-IV limits, up-to-2.5 mm neck study language, and common treatment responses.
+
+9. Lance Setterfield, third medical edition, publication2017, supplied300-page scan. [Book source](source_docs/setterfield_2026-10-14/setterfield-third-medical-edition-user-supplied.pdf) — B01; expert synthesis and historical cases, with selected primary checks in document13.
