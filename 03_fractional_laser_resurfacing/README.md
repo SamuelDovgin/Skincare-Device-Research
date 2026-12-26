@@ -15,6 +15,8 @@ Research thread: finding an **at-home device that improves skin quality — pigm
 
 ## Documents
 
+[Professional laser power & buying](index.html#doc17) compares exact optical specs, qualified used listings and China suppliers for US acquisition. [Professional laser source log](source_docs/professional_lasers/research_resource_log_2026-12-26.txt).
+
 | # | File | What it covers |
 |---|------|----------------|
 | 01 | [Laser resurfacing science](01_laser_resurfacing_science.md) | Device taxonomy (ablative/fractional/setting), water-as-chromophore physics, 1450 vs 1927nm, fractional vs warming, efficacy specs, the unit traps, PIH safety |
@@ -34,6 +36,7 @@ Research thread: finding an **at-home device that improves skin quality — pigm
 | 15 | [Tria company research, patents & future](15_tria_company_research_patents_and_future.md) | **Comprehensive Tria dossier:** 2024 acquisition by The Beauty Tech Group, 2025 Aesthete patent assignments, FRX/4X clinical evidence, legacy patent families, 2026 second-generation relaunch, parent-company signals, and an evidence-labeled release forecast |
 | 16 | [Tria vs IPL for pigmentation and redness](16_tria_vs_ipl_pigmentation_redness.md) | **Direct answer to the photofacial question:** current FRX dyschromia evidence, FDA/manual boundary, why it is not a vascular-redness substitute for IPL, and pigment-type safety distinctions |
 | 17 | [Fractional-laser clinical evidence map](index.html#doc16) | Study-level home vs professional outcomes, design grades, durability, pigment-risk signals, and a decision matrix |
+| 18 | [Professional laser power & buying](index.html#doc17) | Optical W vs pulse mJ, US used-system asking prices, China manufacturer profiles, service and landed cost |
 
 ## Supporting material
 

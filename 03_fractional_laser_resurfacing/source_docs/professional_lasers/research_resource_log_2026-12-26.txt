@@ -1,0 +1,584 @@
+Professional laser power and buying · source preservation log
+Reviewed December 26, 2026. Public offers need rechecking before purchase.
+Source IDs correspond to numbered citations in the rendered research tab.
+
+[S01] FDA K223647 · Solta Clear + Brilliant Touch
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223647.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: Original/Touch comparison, 2.5 and 0.9 W labeled peak, 110–240 V, tracked density and SmartCard vs Credit Key.
+Limits: Regulatory table conflicts with the study protocol's power definition. Neither establishes used-unit condition.
+Local preservation: FDA_K223647.pdf (PDF; checked 2026-12-26; SHA-256 689b77db854dd48f1e43a08e02ace9c673884cd254268e7e91adc3e9150d67de)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S02] ClinicalTrials.gov NCT05027282 · Solta Touch protocol
+URL: https://cdn.clinicaltrials.gov/large-docs/82/NCT05027282/Prot_SAP_000.pdf#page=13
+Accessed: 2026-12-26
+Class: sponsor technical protocol
+Used in: Output specs by model
+Key record: Handpiece technical tables on PDF page 13 report 2.5/0.9 W maximum average, 9/5 mJ maximum and 3/5 ms maximum.
+Limits: Protocol specification, with no results inferred from this record.
+Local preservation: NCT05027282_Touch_protocol.pdf (PDF; checked 2026-12-26; SHA-256 f0c0c8a4974f7b3f079259a6a56fbf4edd8e01e4fdb438cf291b83898832c21c)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S03] FDA K130193 · Fraxel DUAL
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf13/K130193.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: Names Solta's 1550/1927 platform and indications with a scanning fiber design.
+Limits: Model record, independent of service status or price.
+Local preservation: FDA_K130193.pdf (PDF; checked 2026-12-26; SHA-256 ad3691654bd68114cb3c14d40e7998a47be00fb161c0676b3d9ef7838120930a)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S04] Solta Fraxel DUAL product brochure
+URL: https://dansysgroup.com/dan/pdf/Fraxel-Dual-Product-Brochure.pdf#page=6
+Accessed: 2026-12-26
+Class: manufacturer technical brochure
+Used in: Output specs by model
+Key record: Technical label gives 30/12 W max and spec table gives 4–70/5–20 mJ per MTZ plus 100–240 V AC.
+Limits: Distributor mirror of OEM brochure. Limits need not coincide at one setting.
+Local preservation: ../../quantified_gap_source_docs/fraxel-dual-product-brochure.pdf (PDF; checked 2026-12-26; SHA-256 7ac880c0487acacc580688d828ad6c5c6a0ab436a83d39f466f32aff7dafb9cf)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S05] FDA K242142 · Fraxel FTX
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242142.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model
+Key record: Identifies the distinct FTX model.
+Limits: Does not establish listed serial configuration, current price or transfer support.
+Local preservation: FDA_K242142.pdf (PDF; checked 2026-12-26; SHA-256 f8032a6a1176d373819f71f14183ca017b9efdeff3f9622b6df857bce513e658)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S06] FDA K221770 · Shanghai Apolo HS-230
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf22/K221770.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: 1550 nm, 15 W, 1–70 mJ, 10 ms, 110 µm and 25–484 dots/cm² in cited table.
+Limits: US filing differs from company's export marketplace specifications.
+Local preservation: FDA_K221770.pdf (PDF; checked 2026-12-26; SHA-256 54f089d6e847094e5997fffa71267bada9bd0382a2d839125928cf29c0b7c1ed)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S07] FDA K251031 · Apolo HS-232/233
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251031.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: What I would shortlist, Output specs by model, Company and service diligence, Price and US delivery ledger
+Key record: 2025 clearance for two exact models. 1550 and 1927 independently selected, 1927 coagulation label, 15 W in 1927 narrative.
+Limits: OEM 120/100 mJ catalog limits not established by this filing. No independent head-to-head outcomes.
+Local preservation: FDA_K251031.pdf (PDF; checked 2026-12-26; SHA-256 53a7973df9bba2d0abf8375744d1195ac6d08f130cf8092540c84673627b8b52)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S08] Apolo global HS-232 catalog
+URL: https://global.apolomed.com/1550nm-1927nm-er-yag-laser-fractional-erbium-fiber-laser.html
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Output specs by model
+Key record: 15 W per channel, 1–120 and 1–100 mJ/dot, 100–240 V AC, and separately listed 700 W cooler.
+Limits: Export catalog on a page with several configurations. Exact US IFU and optical limits require confirmation.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S09] FDA K252732 · Zhengzhou PZ DJG75
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252732.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: What I would shortlist, Output specs by model, Company and service diligence
+Key record: 1927 nm DJG75-01/-02, 10 W, 20 mJ max, 300 µm, 45–445 Hz and prescription indications.
+Limits: No tested used serial or support commitment shown.
+Local preservation: FDA_K252732.pdf (PDF; checked 2026-12-26; SHA-256 1057c20c215ab733cb2a3ded313d922fda47f180feb73c6a461a74a3653f5df3)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S10] FDA K261589 · Zhengzhou PZ DJG85
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261589.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: What I would shortlist, Output specs by model, Company and service diligence
+Key record: DJG85-01/-02, 1927 nm, 20 mJ maximum and 0.2–20 ms. Same prescription pigment/AK/coagulation indications.
+Limits: Exact optical wattage not published in cited table.
+Local preservation: FDA_K261589.pdf (PDF; checked 2026-12-26; SHA-256 0e018a0ca471bc4cc02d4fd0f4696559a448247977086071b476140c5e0afc0a)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S11] FDA K192331 · Lutronic LaseMD LEO
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf19/K192331.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model
+Key record: LEO vs original comparison gives 20 versus 5 W, both 20 mJ max, and LEO tip sizes and electrical requirements.
+Limits: Trade branding and actual listed serial must match the IFU.
+Local preservation: FDA_K192331.pdf (PDF; checked 2026-12-26; SHA-256 c7560fbe9117c2ae2c6548f9bb2423f7ef7b1cb0a4316f0f229d886a2c0d376f)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S12] Cynosure Lutronic EMEA · LaseMD Ultra
+URL: https://www.cynosurelutronicemea.com/product/lasemd-ultra/
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Output specs by model
+Key record: 1927 nm thulium and 20 W advertised.
+Limits: Regional marketing. Does not confirm serial compatibility with any US clearance.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S13] FDA K223727 · Wontech Lavieen
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223727.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: 1927 nm, 10 W, 300 µm, 0.1–20 ms. Daejeon applicant and predicate comparison.
+Limits: No additional clinical study required in this filing. International support unresolved.
+Local preservation: FDA_K223727.pdf (PDF; checked 2026-12-26; SHA-256 2ede2eac084fafa0e94005c9c3861259db0f8a568023e7becabcfe966e3613db)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S14] Sciton mJOULE brochure
+URL: https://sciton.com/downloads/mJoule_bySciton.pdf#page=16
+Accessed: 2026-12-26
+Class: manufacturer technical brochure
+Used in: Output specs by model
+Key record: MOXI listed at 1927 nm, 12 W and 1–20 mJ.
+Limits: OEM comparison page publishes a narrower lower bound for MOXI. Check revision.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S15] Sciton · Super MOXI vs MOXI
+URL: https://sciton.com/super-moxi-vs-moxi/
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Output specs by model
+Key record: 16 W diode and 3.5–40 mJ Super MOXI, 5–20 mJ Original in comparison.
+Limits: Marketing power definitions differ by source. Ratio at tissue not established.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S16] Sciton · MOXI
+URL: https://sciton.com/moxi/
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Output specs by model, Company and service diligence
+Key record: Identifies 1927 nm diode platform and 110 V / 20 A electrical requirement.
+Limits: Electrical rating, not optical output.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S17] FDA K233550 · Lutronic Mosaic 3D
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K233550.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: 1550 nm, 4–70 mJ per MTZ and 100 µm for Mosaic 3D/HP, with different density and tips. Filing reports 15 subjects with histology and short-term erythema/edema.
+Limits: Regulatory study supports technical/safety context. Does not compare durability or validate a used serial.
+Local preservation: FDA_K233550.pdf (PDF; checked 2026-12-26; SHA-256 5e5c22cb6eb0f78ae2be67971c539442c7d8cb1fc30234d13341abf65e699e3b)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S18] FDA K170060 · Lumenis ResurFX
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf17/K170060.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: 1565 nm, 40/70 mJ standalone tip-specific maximum, 70 mJ module maximum and different electrical ratings.
+Limits: Exact optical W not established.
+Local preservation: FDA_K170060.pdf (PDF; checked 2026-12-26; SHA-256 a70bebb8bfbf34d9f09255b425b23be3554df1788067edbaf941eafba7c1b3ad)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S19] FDA K230077 · LaserME / Palomar Emerge predicate
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230077.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: 1470 nm LaserME, 2 W, 5–50 mJ, AC input. Predicate Emerge 1410 nm, 10–30 mJ.
+Limits: Comparator technical specifications do not port to Huamei.
+Local preservation: FDA_K230077.pdf (PDF; checked 2026-12-26; SHA-256 197285ecdc06f0bcc2284da0b53a613f47affac128924556cbf7d557613fb88c)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S20] Neauvia US · LaserME
+URL: https://www.neauvia-us.com/product/laserme/
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Output specs by model, Company and service diligence
+Key record: US product channel, 2 W, 3–30 ms and professional use.
+Limits: Quote, local service and inventory unresolved.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S21] FDA K111840 · Palomar Emerge
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf11/K111840.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model, Company and service diligence
+Key record: Legacy Palomar Emerge model record.
+Limits: No assurance of parts or transfer.
+Local preservation: FDA_K111840.pdf (PDF; checked 2026-12-26; SHA-256 431c5cd3b9950b77e54408bca0fd04de5346029886f10038ce9f64ad6e229aaa)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S22] The Laser Agent · 2012 C+B · TLA4076
+URL: https://www.thelaseragent.com/product/2012-solta-clear-and-brilliant/
+Accessed: 2026-12-26
+Class: dealer listing
+Used in: What I would shortlist, Price and US delivery ledger
+Key record: Starting $4,995, one handpiece, used, dealer service and delivery advertised.
+Limits: Confirm credits, tips, exact configuration, stock and warranty. Recheck before payment.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S23] The Laser Agent · Solta inventory
+URL: https://www.thelaseragent.com/solta-medical-lasers/
+Accessed: 2026-12-26
+Class: dealer catalog
+Used in: What I would shortlist, Output specs by model, Price and US delivery ledger
+Key record: Fraxel 1500 $7,900, DUAL $19,900 and dealer's independent pre-owned channel.
+Limits: Catalog pricing, no verified serial or complete delivery quote.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S24] The Laser Source · Fraxel SR1500
+URL: https://www.thelasersource.com/inventory/fraxel-sr1500-restore-fractional-1550-erbium-laser-system-fully-serviced-excellent-cond-and-patient-ready-chiller-available-by-request/
+Accessed: 2026-12-26
+Class: dealer listing
+Used in: What I would shortlist, Output specs by model, Price and US delivery ledger
+Key record: Advertised $9,450 for serviced 1550, chiller by request.
+Limits: Seller statement, not a verified calibration or included cooling.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S25] Made-in-China · Huamei 1470 category
+URL: https://m.made-in-china.com/company-huameilaser/product-group/vbjtfsuGazrA/1470nm-Laser-Wrinkle-Removal-Machine-1.html
+Accessed: 2026-12-26
+Class: supplier marketplace
+Used in: Price and US delivery ledger
+Key record: One-piece $899–999 FOB examples in the 1470 category.
+Limits: Listings mix models. Exact current US bundle and delivered price unverified.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S26] Huamei · DLF-F20
+URL: https://huameibeauty.com/product/1470nm-laser-dlf-f20/
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: The Huamei 4 mJ question, Company and service diligence
+Key record: 1470 fractional diode and 6×6 in 9×9 mm. MOQ one and Weifang address.
+Limits: Factory depth and fluence claims lack published test geometry.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S27] Made-in-China · Huamei F20
+URL: https://huameilaser.en.made-in-china.com/product/DfUpqOPvChcl/China-Huamei-1470nm-Laser-Wrinkle-Removal-Machine-Rejuvenation-Bio-Microcurrent-Skin-Lifting-Anti-Ageing-Machine.html
+Accessed: 2026-12-26
+Class: supplier marketplace
+Used in: The Huamei 4 mJ question, Company and service diligence
+Key record: 0–4 mJ seller label, 10×10 mm field, air cooling, 2012 establishment and Weifang manufacturer/trader profile.
+Limits: Measurement basis absent, inconsistent footprint and no US service for exact model verified.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S28] Huamei · DLF-1470
+URL: https://huameibeauty.com/product/household-1470-nm-diode-laser-for-skin-rejuvenation-dlf-1470/
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: The Huamei 4 mJ question, Company and service diligence, Price and US delivery ledger
+Key record: Household-marketed 1470, 110/220 VAC, 1–100 ms, 20–200 J/cm², 36-spot matrix and global shipping claim.
+Limits: No actual microbeam diameter, power, or US delivery confirmation.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S29] QM Medical · dual 1550/1927
+URL: https://www.qmmedical.com/products/1927-1550nm-laser.html
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Company and service diligence, Price and US delivery ledger
+Key record: Beijing seller's direct page advertises 30 W and both non- and micro-ablative modes.
+Limits: No exact model clearance or channel-resolved power verification. Historical quote reference came from supplied report.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S30] Oriental Wison · product catalog
+URL: https://www.orientalwison.com/products.html
+Accessed: 2026-12-26
+Class: manufacturer product
+Used in: Company and service diligence
+Key record: Beijing supplier and advertised Er:glass/thulium dual line.
+Limits: Manufacturer identity claim and system spec lack independent verification.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S31] Kubik et al. · LaserME human histology · PMID 42872251
+URL: https://pubmed.ncbi.nlm.nih.gov/42872251/
+Accessed: 2026-12-26
+Class: peer-reviewed human mechanism
+Used in: The Huamei 4 mJ question
+Key record: 18 healthy adults, LaserME fractional 1470 nm, 28/50 mJ analyzed, 5 mJ excluded after no measurable histological response. Biopsies through day 10 showed localized change and restoration of epidermal continuity.
+Limits: Short-term tissue response only. Outcomes, long-term safety and Huamei extrapolation unsupported.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S32] FDA · Importing Medical Devices and Radiation-Emitting Electronic Products
+URL: https://www.fda.gov/medical-devices/importing-and-exporting-medical-devices/importing-medical-devices-and-radiation-emitting-electronic-products-us
+Accessed: 2026-12-26
+Class: regulatory guidance
+Used in: When an offer is ready for inspection
+Key record: Medical and radiation-emitting product entry requirements and FDA 2877 where applicable.
+Limits: Actual admissibility depends on product and entry documentation.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S33] Illinois · 68 Ill. Adm. Code 1285.336
+URL: https://www.ilga.gov/commission/jcar/admincode/068/068012850C03360R.html
+Accessed: 2026-12-26
+Class: regulatory
+Used in: When an offer is ready for inspection
+Key record: State laser practice and delegation rule used for Illinois clinical setting.
+Limits: Consult exact law and professional context. The archived state medspa memo below is related guidance.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S34] Bausch Health · SEC June 2026 quarterly filing
+URL: https://www.sec.gov/Archives/edgar/data/885590/000088559026000107/bhc-20260630.htm
+Accessed: 2026-12-26
+Class: company regulatory disclosure
+Used in: Company and service diligence
+Key record: Solta portfolio/distribution and corporate context.
+Limits: Does not confirm legacy serial service.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S35] Apolomed · About Us
+URL: https://www.apolomed.com/about-us/
+Accessed: 2026-12-26
+Class: manufacturer corporate
+Used in: Company and service diligence
+Key record: Company history, Shanghai manufacturer and international network claims.
+Limits: No independently verified US service terms or performance warranties.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S36] Made-in-China · Apolo 1550
+URL: https://www.made-in-china.com/video-channel/apolo-ipl_kZitMheDfaIs_Apolo-1550nm-Fractional-Laser-Machine-Professional-Laser-Erbium-Fiber-Fractional-Laser.html
+Accessed: 2026-12-26
+Class: supplier marketplace
+Used in: Company and service diligence, Price and US delivery ledger
+Key record: One-piece $9,400–18,800 FOB. 15 W, 120 mJ/dot and density up to 3025 claimed, references K221770.
+Limits: Different from K221770 filing specs. Exact configuration and shipment unconfirmed.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S37] Cynosure Lutronic · About Us
+URL: https://www.cynosure.com/about-us/
+Accessed: 2026-12-26
+Class: manufacturer corporate
+Used in: Company and service diligence
+Key record: Company reports 2024 merger.
+Limits: No legacy service entitlement implied.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S38] Cynosure Lutronic · US service
+URL: https://www.cynosure.com/for-providers/partnership-information/service/
+Accessed: 2026-12-26
+Class: manufacturer corporate
+Used in: Company and service diligence
+Key record: US service network and response targets for contract customers.
+Limits: Specific serial, hours and parts need written verification.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S39] Rudiz · skin rejuvenation catalog
+URL: https://rudizbeauty.com/skin-rejuvenation-devices-exporter-exporters/
+Accessed: 2026-12-26
+Class: supplier catalog
+Used in: Company and service diligence, Price and US delivery ledger
+Key record: Shenzhen company and an advertised 1470 device.
+Limits: Original OEM and its exact FDA status unverified. $999 is historical from pasted discussion.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S40] SolMed · SR1500 · SKU 20200813_FRAXELSR1500
+URL: https://www.hksolmed.com/product/2008-reliant-fraxel-restore-sr1500-re-store-sr-1500-fractional-solta-laser/
+Accessed: 2026-12-26
+Class: dealer listing
+Used in: Price and US delivery ledger
+Key record: $6,495 and stock/delivery claims for 2008 SR1500.
+Limits: International lead with no buyer-specific stock, provenance or service verification.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S41] eBay · Emerge · 168167112455
+URL: https://www.ebay.com/itm/168167112455
+Accessed: 2026-12-26
+Class: marketplace listing
+Used in: Price and US delivery ledger
+Key record: $7,500 OBO, two handpieces, as-is.
+Limits: No calibrated performance or warranty established.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S42] Lencana · Clear + Brilliant Touch
+URL: https://www.lencanamedicallaser.com/product/solta-clear-brilliant-touch-laser/
+Accessed: 2026-12-26
+Class: dealer listing
+Used in: Price and US delivery ledger
+Key record: $12,500, two handpieces and seven tips claimed.
+Limits: Serial, stock, terms, credit access and US fulfillment unverified.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S43] Made-in-China · Apolo HS-233 dual
+URL: https://www.made-in-china.com/video-channel/apolo-ipl_IGqYiZDcgTWR_Fiber-Laser-1550nm-1927nm-Dual-Wave-Machine.html
+Accessed: 2026-12-26
+Class: supplier marketplace
+Used in: Price and US delivery ledger
+Key record: One-piece $15,400–30,800 FOB, model HS-233, 100–240 V AC advertised.
+Limits: Not a landed quote or US label, warranty or availability verification.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S44] The Laser Agent · Fraxel DUAL · TLA5452
+URL: https://www.thelaseragent.com/product/2021-solta-fraxel-dual/
+Accessed: 2026-12-26
+Class: dealer listing
+Used in: Price and US delivery ledger
+Key record: 2011 in listing and serial year field, $19,900 starting, 2021 in URL slug.
+Limits: Itemization does not explicitly include handpiece. Confirm serial, cooling and tips.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S45] Low Energy, Low Density 1927 nm · PMID 26580875
+URL: https://pubmed.ncbi.nlm.nih.gov/26580875/
+Accessed: 2026-12-26
+Class: peer-reviewed human
+Used in: When an offer is ready for inspection
+Key record: 23 participants, mixed photodamage, PIH and melasma, photos assessed through 3 months, only one Fitzpatrick VI.
+Limits: Cannot transfer across models or predict response by diagnosis from this small mixed cohort.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S46] Trivedi et al. · Melasma laser/light review · PMC5418955
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC5418955/
+Accessed: 2026-12-26
+Class: peer-reviewed review
+Used in: When an offer is ready for inspection
+Key record: Studies show recurrence and PIH risks across laser approaches.
+Limits: Heterogeneous methods and follow-up. No basis to predict outcome from optical watts.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S47] FDA · Medical Lasers
+URL: https://www.fda.gov/radiation-emitting-products/surgical-and-therapeutic-products/medical-lasers
+Accessed: 2026-12-26
+Class: regulatory patient information
+Used in: When an offer is ready for inspection
+Key record: Laser risks include scarring and skin color change. Medical and radiation regulations apply.
+Limits: Broad class information, no specific clearance conclusion.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S48] Dr’s Toy Store · Reliant Fraxel SR1500
+URL: https://www.drstoystore.com/product/reliant-fraxel-sr1500-laser/
+Accessed: 2026-12-26
+Class: reseller technical listing
+Used in: Output specs by model
+Key record: Dealer publishes 30 W and 40 mJ maximum for SR1500.
+Limits: Exact vintage and serial-specific calibration unverified. Separate from the later Fraxel 1550 and DUAL spec.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S49] FDA K070284 · Reliant Fraxel SR1500
+URL: https://www.accessdata.fda.gov/cdrh_docs/pdf7/K070284.pdf
+Accessed: 2026-12-26
+Class: regulatory
+Used in: Output specs by model
+Key record: Primary regulatory identity for the legacy SR1500 fiber laser system.
+Limits: Specific reseller or serial power maximum requires vintage manual and inspection.
+Local preservation: FDA_K070284.pdf (PDF; checked 2026-12-26; SHA-256 de3d73c824e0b3a054b8f68ccdd774765b56e6c8ef719b409440fcaa702d249f)
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S50] Solta Fraxel FTX brochure
+URL: https://www.fraxel.com/siteassets/hcp/pdf/fraxel-ftx-brochure.pdf
+Accessed: 2026-12-26
+Class: manufacturer technical brochure
+Used in: Output specs by model
+Key record: Two channels, single-use tips and energy credit key, integrated handpiece cooling.
+Limits: Brochure does not establish an exact FTX optical maximum or offered serial.
+Local preservation: URL-only — no lawful local copy available in the archive. Key claims preserved above.
+Status/recheck: Public record or indexed page reviewed; recheck offer and supplier details before purchase.
+
+[S51] Illinois IDFPR/IDPH medical-spa memo
+URL: https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/dpr/idfpr-medspa-memo.pdf
+Accessed: 2026-12-26
+Class: regulator guidance
+Used in: Clinical fit and intended setting
+Key record: Illinois medspa and clinician scope. Read with 68 Ill. Adm. Code 1285.336.
+Limits: Guidance for practice settings, not an individual eligibility determination.
+Local preservation: IDFPR_IDPH_Medspa_memo.pdf; SHA-256 d6cdd66e804a8a8fd073723873f26b902432eaa837464cb14d570f85a401f3be
+
+[S52] Global_Nonablative_Fractional_Laser_Market_Research.md
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Global manufacturer and historical offer discovery, including Apolo, PZ, compact 1470, used Solta and legacy clinic leads.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S53] 4 mJ LCD discussion
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: User-reported 4 mJ display and microbeam measurement question. Referenced image names were present in the text.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S54] Wall plug and DLF-1470 discussion
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Wall-power requirement and earlier conditional fluence conversion.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S55] US delivery and model identity discussion
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Single-unit US delivery requirement and the distinction between DLF-F20 and DLF-1470.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S56] Under-$1,000 discussion
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Historical 1470 pricing and Rudiz lead. Owner anecdotes lack exact model validation.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S57] Global used-device discussion
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Preferred under-$10,000 acquisition budget, used/refurbished options and dual preference.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S58] Local fractional archive · overview, quantified gap and clinical evidence map
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Existing reader topic, coverage comparisons and indication-specific evidence. Comparisons in this tab use the exact technical sources listed above.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.
+
+[S59] Local RF topic · device comparison navigation
+URL: none, local material
+Accessed: 2026-12-26
+Class: user-supplied context or local archive
+Used in: Scope and prior claims
+Key record: Reference for placement of a new buying/technical comparison within an existing topic viewer.
+Limits: Historical lead and scope context.
+Local preservation: Original attachment or repository source retained in place.

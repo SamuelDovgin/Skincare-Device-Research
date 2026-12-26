@@ -74,6 +74,7 @@ Every current topic now has one focused gap-closer. Evidence additions separate 
 |---|---|---|
 | 01 · IPL | [Preflight safety and patch-test gate](01_ipl_hair_removal/index.html#doc18) | A stop/proceed/escalate screen before the cadence or thermal tools are used |
 | 02 · Tria diode | [Treatment protocol and progress audit](02_diode_laser_hair_removal/index.html#doc8) | A body-area workflow, photo/logging method, plateau check, and battery-aware stop rules |
+| 03 · Fractional laser | [Professional laser power & buying](03_fractional_laser_resurfacing/index.html#doc17) | Clinical optical output, used offers, China OEM verification and US purchase diligence |
 | 03 · Fractional laser | [Clinical evidence map](03_fractional_laser_resurfacing/index.html#doc16) | Human outcomes separated by wavelength, setting, endpoint, and home-versus-clinic translation |
 | 04 · Red/NIR PBM | [Localized-pain evidence and N-of-1 protocol](04_red_light_therapy_handheld/index.html#doc7) | Endpoint-specific evidence plus a conservative way to test whether a device helps one person |
 | 05 · Market and patents | [FDA multimodal clearance register](05_market_patent_intelligence/index.html#doc7) | A structured register that distinguishes cleared combinations from patent or marketing signals |

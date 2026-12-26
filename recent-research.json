@@ -388,6 +388,15 @@
       "date": "2026-08-24",
       "sha256": "0a233cb82dfc27ff4fae20abdb828aeec86ed88e13406d791d7e029c88a0c12e"
     },
+    "03_fractional_laser_resurfacing/18_professional_laser_power_and_buying.md": {
+      "title": "Professional laser power & buying",
+      "topic": "Home Laser Resurfacing Research",
+      "href": "03_fractional_laser_resurfacing/index.html#doc17",
+      "timestamp": 1798303806,
+      "status": "Added",
+      "date": "2026-12-26",
+      "sha256": "854006c633073e7c1ceceba59d9abaf6bccf0ac7dd84b7825ffb2a82be478c37"
+    },
     "04_red_light_therapy_handheld/01_handheld_rlt_spec_comparison.md": {
       "title": "Handheld Red Light Therapy (RLT) Devices — Spec Comparison & Ranking",
       "topic": "04 — Handheld Red Light Therapy (RLT) Devices",
@@ -2118,10 +2127,10 @@
     }
   },
   "latest": [
+    "03_fractional_laser_resurfacing/18_professional_laser_power_and_buying.md",
     "19_diy_topical_formulation/06_hypochlorous_acid_water_and_generator_planner.md",
     "21_hypochlorous_acid_generation/01_acidified_brine_reference_and_qc.md",
     "10_microneedling_collagen_induction/12_coverage_depth_model_and_technique_evidence.md",
-    "10_microneedling_collagen_induction/13_setterfield_book_analysis_and_protocol_crosswalk.md",
-    "10_microneedling_collagen_induction/14_self_session_plan_and_stepwise_buying_list.md"
+    "10_microneedling_collagen_induction/13_setterfield_book_analysis_and_protocol_crosswalk.md"
   ]
 }
